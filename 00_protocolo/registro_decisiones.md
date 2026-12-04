@@ -28,6 +28,7 @@ Decisiones tomadas **antes** de la compuerta G1. Desde que el protocolo se regis
 | 2026-12-04 | Ventana sin límite inferior; sin filtro de idioma con resumen en inglés; literatura gris: actas ORC Seminar, Purdue, IIR y ECOS, tesis solo vía snowballing | Aceptadas por el investigador según la propuesta del protocolo v0.2. |
 | 2026-12-04 | PRESS por el investigador y por un agente de IA independiente sin historial, ambos con la lista PRESS 2015 | No hay especialista en información disponible. Los dos evaluadores son distintos de quien redacta las ecuaciones. Se declara como limitación. |
 | 2026-12-04 | Autoría: Jesús García, único autor por ahora. Claude no es autor; su participación se declara en los métodos | Decisión del investigador. |
+| 2026-12-04 | Autoría inicial: Jesús García, Rodrigo Barraza e Iván González. Reemplaza la decisión de autor único. La lista puede ampliarse | Decisión del investigador. La ejecución sigue siendo unipersonal y la consulta a los coautores, oportunista. Faltan afiliaciones y roles. |
 
 ## Borrador de pregunta PCC (superado por el protocolo v0.2)
 
