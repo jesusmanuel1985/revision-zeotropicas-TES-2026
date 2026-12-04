@@ -1,0 +1,11 @@
+id_piloto,decision,subpregunta,codigo_exclusion,duda,comentario
+P01,excluir,,E2,no,"Fluido de trabajo puro (buteno). El resumen no menciona mezclas."
+P02,excluir,,E2,no,"Fluidos puros (n-pentano, butano, R1233zd(E), R1336mzz(Z)). Tampoco hay almacenamiento."
+P03,incluir,SP1,,sí,"Batería de Carnot con almacenamiento sensible, pero el resumen no dice el fluido. Se incluye por la regla de duda. Los criterios no dicen qué hacer cuando el resumen no indica el fluido."
+P04,incluir,SP4,,no,"ORC experimental con mezclas R245fa/R123."
+P05,incluir,SP4,,sí,"Bomba de calor experimental con BY-5, que el resumen llama casi azeotrópica. E3 exige deslizamiento menor a 1 K y el resumen no lo informa. Se incluye por la regla de duda."
+P06,excluir,,E4,no,"ORC con mezclas, solo simulación y sin almacenamiento."
+P07,excluir,,E4,sí,"No se sabe si evalúa mezclas (E2 incierto). Sin almacenamiento y solo teórico (E4 cierto). Los criterios no dicen qué código usar cuando el primero del orden es incierto."
+P08,excluir,,E1,no,"Revisión de mezclas en ORC, no de transferencia de calor. Fuente para snowballing y prueba 5."
+P09,excluir,,E4,sí,"Estudio primario experimental de condensación de mezclas con modelo de película. Por criterio queda fuera (SP3 solo revisiones). Duda de alcance: es justo el tipo de estudio que interesa para la transferencia de calor."
+P10,incluir,SP1,,no,"Batería de Carnot Rankine con mezclas zeotrópicas y almacenamiento de agua caliente. También aporta a SP2."
