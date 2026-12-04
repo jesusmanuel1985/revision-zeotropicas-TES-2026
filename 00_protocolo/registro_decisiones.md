@@ -29,6 +29,7 @@ Decisiones tomadas **antes** de la compuerta G1. Desde que el protocolo se regis
 | 2026-12-04 | PRESS por el investigador y por un agente de IA independiente sin historial, ambos con la lista PRESS 2015 | No hay especialista en información disponible. Los dos evaluadores son distintos de quien redacta las ecuaciones. Se declara como limitación. |
 | 2026-12-04 | Autoría: Jesús García, único autor por ahora. Claude no es autor; su participación se declara en los métodos | Decisión del investigador. |
 | 2026-12-04 | Autoría inicial: Jesús García, Rodrigo Barraza e Iván González. Reemplaza la decisión de autor único. La lista puede ampliarse | Decisión del investigador. La ejecución sigue siendo unipersonal y la consulta a los coautores, oportunista. Faltan afiliaciones y roles. |
+| 2026-12-04 | El protocolo se registra solo con Jesús García como autor. Rodrigo Barraza e Iván González quedan como **coautores previstos** del producto final, sujeto a invitación cuando el trabajo esté maduro. Reemplaza la decisión anterior de autoría | El investigador quiere presentarles un trabajo sólido antes de comprometerlos, y la revisión puede quedar como documento de aprendizaje. Los autores del registro no tienen que coincidir con los del artículo. Registro en OSF con embargo, al cerrar G1. |
 
 ## Borrador de pregunta PCC (superado por el protocolo v0.2)
 
