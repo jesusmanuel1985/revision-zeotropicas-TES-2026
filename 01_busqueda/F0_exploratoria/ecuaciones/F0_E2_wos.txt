@@ -1,0 +1,27 @@
+TS=(
+  zeotrop* OR "non-azeotrop*" OR nonazeotrop* OR "temperature glide*" OR "glide match*"
+  OR ( ( mixture* OR blend* ) NEAR/6 ( refrigerant* OR "working fluid*" OR "organic Rankine" OR orc
+        OR "heat pump*" OR "Rankine cycle*" OR refrigerat* OR "air condition*" ) )
+  OR ( mixed NEAR/2 ( refrigerant* OR "working fluid*" ) )
+  OR ( ( "binary mixture*" OR "multicomponent mixture*" OR "multi-component mixture*" )
+        NEAR/5 ( boiling OR condens* OR evaporat* OR "heat transfer" ) )
+)
+AND TS=(
+  "energy storage" OR "thermal storage" OR "heat storage" OR "storage tank*"
+  OR "Carnot batter*" OR "pumped thermal" OR "pumped heat"
+  OR "thermo-mechanical energy storage" OR "thermomechanical energy storage"
+  OR "electro-thermal energy storage" OR "electrothermal energy storage"
+  OR "compressed heat energy storage" OR "power-to-heat-to-power" OR "power to heat to power"
+  OR "thermally integrated"
+)
+AND (
+  DT=(Review)
+  OR TI=( review OR overview OR "state of the art" OR "state-of-the-art" OR survey
+        OR "systematic mapping" OR "scoping review" OR "meta-analys*" OR bibliometric*
+        OR "research progress" OR "recent progress" OR "recent advances" OR "recent developments" )
+  OR AK=( review* OR "state of the art" OR "state-of-the-art" OR bibliometric* )
+  OR AB=( "this review" OR "this paper reviews" OR "this article reviews" OR "this work reviews"
+        OR "we review" OR "literature review" OR "comprehensive review" OR "critical review"
+        OR "systematic review" OR "scoping review" )
+)
+AND PY=(2021-2026)

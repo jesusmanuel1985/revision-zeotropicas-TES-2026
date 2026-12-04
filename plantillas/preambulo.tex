@@ -1,0 +1,27 @@
+% Preámbulo común de la revisión (protocolo, inventarios, informe).
+% Uso: \input{<ruta relativa>/plantillas/preambulo.tex} y luego \addbibresource{...}.
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-nodecimaldot,es-tabla]{babel}
+\usepackage{lmodern}
+\usepackage[a4paper,margin=2.2cm]{geometry}
+\usepackage{microtype}
+\usepackage{amsmath}
+\usepackage{graphicx}
+\usepackage[table]{xcolor}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{siunitx}
+\usepackage{csquotes}
+\usepackage{enumitem}
+\usepackage[backend=biber,style=numeric-comp,sorting=none,maxbibnames=6,giveninits=true]{biblatex}
+\usepackage[colorlinks=true,linkcolor=blue!60!black,citecolor=green!40!black,urlcolor=blue!60!black]{hyperref}
+
+\sisetup{output-decimal-marker={,}}
+\setlist{itemsep=2pt,topsep=4pt}
+\setlength{\emergencystretch}{3em}
+
+% Marcas de trabajo
+\newcommand{\pendiente}[1]{\textcolor{orange!80!black}{\textbf{[Pendiente]} #1}}
+\newcommand{\fase}[1]{\textsf{\small[#1]}}

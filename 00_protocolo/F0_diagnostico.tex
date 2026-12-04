@@ -1,0 +1,220 @@
+\documentclass[11pt]{article}
+\input{../plantillas/preambulo.tex}
+\usepackage{pdflscape}
+\usepackage{amssymb}
+\addbibresource{../01_busqueda/F0_exploratoria/solapamiento/f0_revisiones.bib}
+\addbibresource{../01_busqueda/coleccion_inicial/coleccion_inicial.bib}
+\input{../01_busqueda/F0_exploratoria/solapamiento/generado/conteos.tex}
+\input{../01_busqueda/F0_exploratoria/solapamiento/generado/tabla_C.tex}
+\input{../01_busqueda/F0_exploratoria/solapamiento/generado/tabla_AB.tex}
+\input{../01_busqueda/F0_exploratoria/solapamiento/generado/lista_N3.tex}
+
+\title{Diagnóstico de revisiones previas (fase 0)\\[2pt]
+\large Mezclas zeotrópicas en sistemas de almacenamiento térmico}
+\author{Revisión de estado del arte · Marco ESR-Ingeniería v1.3}
+\date{4 de diciembre de 2026 · versión 1.0 · compuerta G0 aprobada}
+
+\begin{document}
+\maketitle
+
+\section{Propósito}
+
+La fase 0 identifica las revisiones de literatura que ya existen sobre el tema.
+Con ellas se decide si la revisión propuesta es nueva, una actualización o una extensión de alguna previa.
+Para el perfil cartográfico basta una tabla de solapamiento.
+La tabla registra el objetivo, el método, la ventana temporal y el tamaño del corpus de cada revisión previa.
+
+\section{Cómo se hizo}
+
+\begin{enumerate}
+  \item \textbf{Búsqueda.} Tres ecuaciones exploratorias en Scopus y Web of Science, con ventana 2021--2026 y sin filtro de idioma.
+  La primera busca revisiones sobre mezclas zeotrópicas, la segunda las cruza con almacenamiento y la tercera busca revisiones de baterías de Carnot.
+  Los cuatro controles definidos se recuperaron en ambas bases.
+  \item \textbf{Deduplicación.} De 382 registros quedaron 225 únicos.
+  \item \textbf{Cribado.} Se aplicaron criterios fijados antes de cribar y refinados después de la verificación (versión 1.1).
+  Se incluyeron \NIncluidas{} revisiones: \NNivelDos{} de nivel 2 (el eje es el tema central) y \NNivelTres{} de nivel 3 (el eje es una sección).
+  Ninguna quedó en nivel 1, que exige cruzar las mezclas con el almacenamiento.
+  \item \textbf{Verificación.} El investigador revisó a ciegas el 20\,\% de las decisiones.
+  La kappa fue 0,87 para incluir o excluir y 0,67 para la categoría completa.
+  Los desacuerdos se concentraron en el límite entre el nivel 3 y la exclusión y en el nivel de algunas revisiones del eje C. Ninguno involucró al nivel 1.
+  \item \textbf{Lectura.} Las \NNivelDos{} revisiones de nivel 2 se leyeron a texto completo de forma dirigida, salvo \NSoloResumen{} que no estaban disponibles y se registran con su resumen.
+  La lectura cubrió el objetivo, el método y todas las frases donde la revisión cruza el otro eje.
+  En las revisiones de baterías de Carnot se buscaron las menciones de mezclas y deslizamiento.
+  En las de mezclas se buscaron las menciones de almacenamiento.
+\end{enumerate}
+
+El cribado y la extracción los hizo Claude, un asistente de inteligencia artificial, a pedido del investigador.
+El detalle está en \texttt{01\_busqueda/F0\_exploratoria/}.
+
+\paragraph{Profundidad del cruce.}
+La última columna de las tablas indica cuánto trata cada revisión el otro eje.
+\emph{Subsección} significa una sección propia.
+\emph{Párrafos} significa varios párrafos dispersos.
+\emph{Mención} significa entre una y tres frases.
+\emph{Ninguna} significa que no lo trata.
+
+\begin{landscape}
+\section{Revisiones de baterías de Carnot y PTES (eje C)}
+
+\begingroup
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{longtable}{@{}l l l p{4.6cm} p{2.2cm} p{4.6cm} r p{5.6cm}@{}}
+\caption{Revisiones de nivel 2 sobre baterías de Carnot y PTES, ordenadas por profundidad del tratamiento de las mezclas. $^{\ast}$ datos del resumen; texto completo no disponible.}\label{tab:C}\\
+\toprule
+ID & Ref. & Año & Objetivo & Tipo & Método declarado & Ref.\,n & Tratamiento de las mezclas \\
+\midrule
+\endfirsthead
+\toprule
+ID & Ref. & Año & Objetivo & Tipo & Método declarado & Ref.\,n & Tratamiento de las mezclas \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\FilasC
+\end{longtable}
+\endgroup
+
+\section{Revisiones de mezclas zeotrópicas (ejes A y B)}
+
+\begingroup
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{longtable}{@{}l l l p{4.6cm} p{2.2cm} p{4.6cm} r p{5.6cm}@{}}
+\caption{Revisiones de nivel 2 sobre mezclas como fluido de trabajo (A) y sus fenómenos (B). $^{\ast}$ datos del resumen; texto completo no disponible.}\label{tab:AB}\\
+\toprule
+ID & Ref. & Año & Objetivo & Tipo & Método declarado & Ref.\,n & Tratamiento del almacenamiento \\
+\endfirsthead
+\toprule
+ID & Ref. & Año & Objetivo & Tipo & Método declarado & Ref.\,n & Tratamiento del almacenamiento \\
+\endhead
+\bottomrule
+\endfoot
+\FilasAB
+\end{longtable}
+\endgroup
+\end{landscape}
+
+\section{Revisiones anteriores a la ventana}
+
+La búsqueda cubrió 2021--2026.
+Hay revisiones relevantes anteriores que conviene registrar.
+Cuatro están en la colección inicial y tratan mezclas zeotrópicas en ORC y bombas de calor \parencite{Modi2017Review,BamorovatAbadi2017Investigation,Bamigbetan2017Review,Abas2018Natural}.
+La quinta es la revisión de Dumont et al.\ (2020) sobre baterías de Carnot (DOI 10.1016/j.est.2020.101756), que es una referencia central del eje C.
+Ninguna de ellas cruza las mezclas con el almacenamiento.
+Esto último se basa en su título y resumen y se debe confirmar a texto completo en la fase 2.
+
+\section{Qué muestra el solapamiento}
+
+\subsection{Las revisiones de baterías de Carnot}
+
+De las \NEjeC{} revisiones del eje C, solo tres tratan las mezclas zeotrópicas con algún detalle.
+\begin{itemize}
+  \item \textcite{F0-155} dedica una subsección de cerca de una página a las mezclas en baterías de Carnot basadas en ORC.
+  Resume unos seis estudios de simulación.
+  Todos evalúan la eficiencia de ida y vuelta y buscan el par de fluidos óptimo según la temperatura de almacenamiento.
+  Uno propone ajustar la composición durante la operación.
+  \item \textcite{F0-195} y \textcite{F0-218} tratan el tema en varios párrafos dispersos.
+  Mencionan el ciclo de deslizamiento, el sistema ZeoPTES con amoníaco-agua y el acople entre el deslizamiento del fluido y el medio de almacenamiento.
+\end{itemize}
+Otras \NCMencion{} revisiones lo mencionan en una a tres frases y \NCNinguna{} no lo tratan.
+Las \NCNoEval{} restantes no se pudieron evaluar porque solo se tuvo acceso al resumen.
+
+\subsection{Las revisiones de mezclas}
+
+Las revisiones de mezclas zeotrópicas se concentran en ORC, bombas de calor, cascada automática, ciclos con CO\textsubscript{2} y transferencia de calor.
+Ninguna trata el almacenamiento como tema.
+\NABAlmacen{} lo mencionan de paso, por ejemplo citando una batería de Carnot o señalando el almacenamiento como trabajo futuro.
+
+\subsection{Calidad del método de las revisiones previas}
+
+Casi todas las revisiones previas son narrativas y no declaran cómo buscaron la literatura.
+Solo cuatro informan bases, consulta y número de estudios \parencite{F0-019,F0-158,F0-187,F0-199}.
+Por eso la tabla registra muchos campos como no declarados.
+Esto no impide el diagnóstico, pero limita la comparación de ventanas y corpus.
+
+\subsection{Vacío identificado}
+
+No existe una revisión dedicada a las mezclas zeotrópicas en sistemas de almacenamiento térmico.
+El cruce aparece solo como sección breve dentro de revisiones de baterías de Carnot.
+Esa sección se centra en estudios de simulación y en la eficiencia de ida y vuelta.
+En la lectura dirigida no se encontró un tratamiento sistemático de estos aspectos.
+\begin{itemize}
+  \item La transferencia de calor de las mezclas en los intercambiadores de carga y descarga.
+  \item El acople del deslizamiento con distintos medios de almacenamiento, que \textcite{F0-218} solo esboza.
+  \item La validación experimental.
+  \item El control de la composición durante la operación, más allá de un estudio.
+\end{itemize}
+Esta lista es preliminar.
+Se convertirá en preguntas de la revisión en la fase 1 y se verificará con el corpus en la fase 4.
+
+\section{Decisión de la fase 0}
+
+\subsection{Tipo de revisión}
+
+Se decide una \textbf{revisión nueva}.
+Ninguna revisión previa tiene la misma pregunta.
+Las secciones de \textcite{F0-155}, \textcite{F0-195} y \textcite{F0-218} se declararán como solapamiento parcial.
+Sus estudios citados se usarán como candidatos al conjunto de control de la fase 2, con procedencia semi-externa.
+
+\subsection{Perfil}
+
+Se mantiene el perfil cartográfico.
+El cruce entre mezclas zeotrópicas y almacenamiento parece ser un campo emergente.
+Las revisiones previas sugieren que hay pocos estudios primarios y que casi todos son de simulación.
+Esto es una hipótesis, porque se apoya en lo que citan las revisiones y no en una búsqueda de estudios primarios.
+Se verificará con la búsqueda de la fase 2.
+El conocimiento útil parece repartido en tres comunidades: ciclos con mezclas, transferencia de calor de mezclas y baterías de Carnot.
+Las revisiones de cada comunidad rara vez tratan a las otras (tablas \ref{tab:C} y \ref{tab:AB}).
+No se hizo un análisis de citas que confirme esa separación. Se puede hacer en la fase 4 con el corpus.
+Una revisión de alcance permite mapear ese territorio y sus vacíos.
+Una revisión comparativa no es posible todavía, porque no hay suficientes estudios comparables bajo una pregunta acotada.
+
+\subsection{Compuerta G0}
+
+\begin{itemize}[label={}]
+  \item $\boxtimes$ Tabla de revisiones previas según el perfil (tablas \ref{tab:C} y \ref{tab:AB}).
+  \item $\boxtimes$ Tipo y perfil justificados (sección anterior).
+  \item $\boxtimes$ Decisión de revisión nueva confirmada por el investigador (4 de diciembre de 2026).
+\end{itemize}
+
+\section{Limitaciones}
+
+\begin{itemize}
+  \item La lectura fue dirigida y no de principio a fin.
+  Se buscaron frases con términos en inglés.
+  En las dos revisiones en chino disponibles pueden haber quedado menciones sin detectar.
+  \item Tres revisiones de nivel 2 no estaban disponibles a texto completo y se registran con su resumen.
+  \item La búsqueda exploratoria cubre 2021--2026.
+  Las revisiones anteriores se agregaron desde la colección inicial y no por búsqueda.
+  \item El cribado y la extracción los hizo un asistente de inteligencia artificial.
+  El cribado se verificó con una muestra humana.
+  La extracción no se verificó, por decisión del investigador.
+  La conclusión de que no existe una revisión dedicada se apoya en el cribado verificado.
+  La profundidad del cruce de cada revisión es una estimación del asistente y debe leerse así.
+\end{itemize}
+
+\section{Revisiones de nivel 3}
+
+Estas revisiones tratan alguno de los ejes como una sección dentro de un tema más amplio.
+Se registran con los datos del título y del resumen.
+
+\begingroup
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{longtable}{@{}l l l p{12cm}@{}}
+\caption{Revisiones de nivel 3 por eje.}\label{tab:N3}\\
+\toprule
+ID & Ref. & Año & Tema \\
+\endfirsthead
+\toprule
+ID & Ref. & Año & Tema \\
+\endhead
+\bottomrule
+\endfoot
+\FilasNTres
+\end{longtable}
+\endgroup
+
+\printbibliography[title={Referencias}]
+\end{document}

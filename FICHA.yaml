@@ -1,0 +1,49 @@
+# FICHA — Marco ESR-Ingeniería v1.3 (diseño congelado)
+# Estado: BORRADOR v0.2 (2026-12-04). G0 aprobada. Se cierra en la compuerta G1, antes de ejecutar la búsqueda.
+# Los valores marcados PENDIENTE se fijan en la fase 1. Cambios después de G1 = enmienda en 07_enmiendas.md.
+
+tema:            Mezclas zeotrópicas en sistemas de almacenamiento térmico
+rama:            mecánica / energía (termodinámica aplicada, transferencia de calor)
+perfil:          cartografico                     # decidido 2026-12-04
+alcance_afirmaciones: descriptivo-mapeo           # consecuencia del perfil (§0, regla de alcance)
+pregunta:        PCC en 00_protocolo/protocolo.tex §4 (v0.2)
+subpreguntas:    [SP1 mapa del núcleo, SP2 transferencia de calor en aplicación, SP3 transferencia de calor fundamental (desde revisiones), SP4 experimentales de HP y ORC]
+ventana:         PROPUESTA sin límite inferior hasta la fecha de búsqueda; ESCI solo desde 2021 (limitación). Confirmar
+idiomas:         PROPUESTA sin filtro; resumen en inglés; traducción automática marcada. Confirmar
+bases:           [Scopus, Web of Science]         # acceso confirmado vía UACh, 2026-12-04
+literatura_gris: PROPUESTA actas ORC Seminar, Purdue, IIR (ICR, Gustav Lorentzen), ECOS; tesis solo vía snowballing. Confirmar
+golden_set:
+  via:           B                                # sin red de colegas a ciegas por ahora
+  procedencia:   {externo: PENDIENTE, previas: PENDIENTE, propio: PENDIENTE}
+  p1_antisesgo:  PENDIENTE                        # completo solo si externo ≥ 2/3
+  p5_dependiente: PENDIENTE                       # true si previas > 1/3
+  nota:          La colección inicial (87 PDFs) es de procedencia propia. Ver inventario.
+snowballing:
+  parada:        disyuntiva (default)
+  N_rondas:      3
+  diversidad_semillas: PENDIENTE
+  tercios_vacios: PENDIENTE                       # probable en el núcleo (tema emergente); verificar E16
+tasacion:
+  modulo:        bandera_4cat                     # perfil cartográfico
+  regla:         pondera
+umbrales:        # defaults §0.4; desviaciones solo a priori
+  recall: 0.90
+  kappa: 0.60
+  saturacion: 0.05
+  piloto_bandera: 0.80
+  f5_min_corpus: 50
+  bandas_calidad: {alta: 0.75, media: 0.50}
+  justificacion_desviaciones: ninguna
+venues_top:      proxy Scimago Q1–Q2 + lista para barrido (J Energy Storage, Energy, ECM, Appl Therm Eng, Int J Refrig)
+indicadores_frontera: F1–F6 con umbrales en protocolo §12; F5 solo si corpus ≥ 50
+visualizacion:   [V1, V2, V3, V4]                 # mínimo obligatorio del perfil cartográfico
+equipo:
+  modo:          unipersonal (por ahora)          # 2026-12-04; segunda persona en etapa posterior
+  adaptaciones:  re-cribado diferido a ciegas 10–20 % + validación externa de muestra cuando se sume la segunda persona (§3.1)
+  press:         PENDIENTE (requiere segundo revisor; registrar fecha o declarar limitación)
+esfuerzo_estimado: ~2.5–4.5 meses (perfil cartográfico, primer uso, §0.3)
+registro:        PENDIENTE (OSF o INPLASY)
+actualizacion:   24 meses después de la búsqueda definitiva
+relacion_otros_productos: >
+  Verifica como hipótesis las brechas P1–P5 de la propuesta Fondecyt 2026. A1 es un
+  borrador incipiente sin decisión; el mapa puede ayudar a decidir si vale la pena.

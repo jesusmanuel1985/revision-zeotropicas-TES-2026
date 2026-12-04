@@ -1,0 +1,190 @@
+\documentclass[11pt]{article}
+\input{../../plantillas/preambulo.tex}
+\usepackage{listings}
+\lstset{basicstyle=\ttfamily\footnotesize,breaklines=true,columns=fullflexible,
+  frame=single,framesep=4pt,rulecolor=\color{black!30},backgroundcolor=\color{black!3}}
+\addbibresource{../coleccion_inicial/coleccion_inicial.bib}
+
+\title{Búsqueda exploratoria de revisiones previas\\[2pt]
+\large Fase 0 · Mezclas zeotrópicas y almacenamiento térmico}
+\author{Revisión de estado del arte · Marco ESR-Ingeniería v1.3}
+\date{4 de diciembre de 2026 · versión 0.1}
+
+\begin{document}
+\maketitle
+
+\section{Propósito}
+
+La fase 0 busca revisiones de literatura publicadas en los últimos cinco años sobre el tema.
+Con ellas se arma la tabla de solapamiento que exige el perfil cartográfico.
+La tabla registra la pregunta, la ventana temporal, el tamaño del corpus y la fecha de búsqueda de cada revisión previa.
+Con esa tabla se decide si la revisión es nueva, una actualización o una extensión.
+
+Esta búsqueda no es la búsqueda sistemática de la fase 2.
+Aquí basta con encontrar las revisiones relevantes.
+No se calcula el recall ni se hace revisión PRESS.
+
+\section{Estructura de las ecuaciones}
+
+El marco propone la forma general \enquote{tipo de revisión AND términos semilla}.
+Las ecuaciones combinan cuatro bloques.
+
+\begin{description}[style=nextline]
+  \item[Mezclas] Términos para mezclas zeotrópicas.
+  Incluye \texttt{zeotrop*}, sus variantes y el deslizamiento de temperatura (\emph{glide}).
+  Incluye también las palabras \emph{mixture} o \emph{blend} cerca de refrigerante, fluido de trabajo, ORC, bomba de calor o aire acondicionado.
+  Además cubre las mezclas binarias cerca de ebullición, condensación o transferencia de calor.
+  \item[Almacenamiento] Almacenamiento de energía en general y baterías de Carnot en particular.
+  \item[Baterías de Carnot] Solo los términos propios de baterías de Carnot, PTES y bomba de calor con ORC acoplados a almacenamiento.
+  \item[Revisión] Filtro de tipo de documento. Se explica en la sección~\ref{sec:filtro}.
+\end{description}
+
+Se ejecutan tres ecuaciones en cada base.
+
+\begin{center}
+\small
+\begin{tabular}{l p{5.2cm} p{6.6cm}}
+\toprule
+Ecuación & Bloques & Qué busca \\
+\midrule
+E1 & Mezclas AND Revisión & Revisiones sobre mezclas zeotrópicas en cualquier aplicación \\
+E2 & Mezclas AND Almacenamiento AND Revisión & Subconjunto de E1 ligado al almacenamiento \\
+E3 & Baterías de Carnot AND Revisión & Revisiones de baterías de Carnot, con o sin mezclas \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+E3 es necesaria porque una revisión de baterías de Carnot puede tratar las mezclas solo en el texto completo.
+En ese caso E1 y E2 no la encuentran.
+
+\subsection{Filtro de revisiones}\label{sec:filtro}
+
+El marco sugiere buscar las frases \emph{systematic review}, \emph{scoping review}, \emph{systematic mapping} o \emph{survey}.
+En energía casi todas las revisiones son narrativas y no usan esas frases.
+Por ejemplo, \textcite{Xu2021Zeotropic} se presenta como \enquote{data-based review} solo en las palabras clave.
+Por eso el filtro se amplió.
+Acepta un registro si cumple cualquiera de estas condiciones.
+\begin{itemize}
+  \item La base lo clasifica como revisión.
+  \item El título contiene \emph{review}, \emph{overview}, \emph{state of the art}, \emph{research progress} u otras expresiones similares.
+  \item Las palabras clave de autor contienen \emph{review} o \emph{state of the art}.
+  \item El resumen contiene frases como \emph{this review} o \emph{literature review}.
+\end{itemize}
+Esta decisión queda en el registro de decisiones previas al protocolo.
+
+\subsection{Prueba del vocabulario}
+
+El bloque de mezclas se probó contra los 65 estudios de la colección inicial que evalúan mezclas.
+Para ello se buscaron sus términos en el título, el resumen y las palabras clave extraídos del PDF.
+La primera versión recuperó 58 de 65.
+Se amplió la proximidad a seis palabras y se agregaron ORC, bomba de calor, refrigeración y aire acondicionado como anclas.
+Con eso la versión final recupera 62 de 65.
+Los tres restantes se explican así.
+\begin{itemize}
+  \item \textcite{Li2015Experimental}. El fallo es de la prueba y no de la ecuación. El PDF escribe \enquote{working fluids} con una ligadura tipográfica que la prueba no reconoce.
+  \item \textcite{Gant2011Flammability}. Trata la inflamabilidad de mezclas en general y no como fluido de trabajo. Queda fuera de alcance.
+  \item \textcite{Bahrami2022Low}. Es una revisión de fluidos para ORC que no menciona mezclas en el resumen. Si es relevante, entra a la tabla de solapamiento desde la colección.
+\end{itemize}
+Esta prueba es aproximada.
+Usa el texto del PDF y no los campos indexados de cada base, que pueden diferir.
+
+\section{Ecuaciones para Scopus}
+
+Se pegan en \emph{Advanced document search}.
+Si la base no acepta saltos de línea, se pueden unir en una sola línea sin cambiar nada más.
+
+\subsection*{E1 · Scopus}
+\lstinputlisting{ecuaciones/F0_E1_scopus.txt}
+\subsection*{E2 · Scopus}
+\lstinputlisting{ecuaciones/F0_E2_scopus.txt}
+\subsection*{E3 · Scopus}
+\lstinputlisting{ecuaciones/F0_E3_scopus.txt}
+
+\section{Ecuaciones para Web of Science}
+
+Se pegan en \emph{Advanced search} de la Core Collection.
+La traducción cambia los campos (\texttt{TS}, \texttt{TI}, \texttt{AK}, \texttt{AB}, \texttt{DT}, \texttt{PY}) y el operador de proximidad (\texttt{W/n} pasa a \texttt{NEAR/n}).
+
+Hay dos diferencias con Scopus que conviene registrar.
+\texttt{TS} también busca en \emph{Keywords Plus}, que son términos asignados por la base.
+Eso puede traer más registros que no son pertinentes.
+Además, si la base rechaza una frase entre comillas junto a \texttt{NEAR}, se reemplaza la frase por sus palabras unidas con \texttt{NEAR/0}.
+Por ejemplo, \texttt{"working fluid*"} pasa a
+\begin{center}\texttt{(working NEAR/0 fluid*)}.\end{center}
+Ese cambio se anota en la bitácora.
+
+\subsection*{E1 · Web of Science}
+\lstinputlisting{ecuaciones/F0_E1_wos.txt}
+\subsection*{E2 · Web of Science}
+\lstinputlisting{ecuaciones/F0_E2_wos.txt}
+\subsection*{E3 · Web of Science}
+\lstinputlisting{ecuaciones/F0_E3_wos.txt}
+
+\section{Controles}
+
+Después de cada ejecución se comprueba que aparezcan las revisiones conocidas.
+Para eso se combina la búsqueda con el DOI desde el historial de búsquedas.
+\begin{center}\small
+\begin{tabular}{ll}
+Scopus & \texttt{\#1 AND DOI(10.1016/j.rser.2021.111267)} \\
+Web of Science & \texttt{\#1 AND DO=(10.1016/j.rser.2021.111267)} \\
+\end{tabular}
+\end{center}
+
+\begin{center}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{l p{3.4cm} l l}
+\toprule
+Ecuación & Revisión & DOI & Procedencia \\
+\midrule
+E1 & \textcite{Xu2021Review} & 10.1016/j.ijheatmasstransfer.2020.120570 & propia \\
+E1 & \textcite{Xu2021Zeotropic} & 10.1016/j.rser.2021.111267 & propia \\
+E3 & Novotny et al. (2022) & 10.3390/en15020647 & externa \\
+E3 & Vecchi et al. (2022) & 10.1016/j.est.2022.105782 & externa \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Novotny et al. y Vecchi et al. son revisiones de baterías de Carnot que no están en la colección inicial.
+Se confirmaron en Crossref el 4 de diciembre de 2026.
+La revisión de Dumont et al. (2020, DOI 10.1016/j.est.2020.101756) es anterior a la ventana.
+Igual se agregará a mano a la tabla de solapamiento por ser una referencia central del tema.
+
+Si un control no aparece, se anota en la bitácora y se revisa la causa antes de seguir.
+La causa puede ser un término, un campo o el filtro de revisiones.
+Para E2 no hay controles conocidos.
+Si E2 no devuelve revisiones pertinentes, ese resultado es un hallazgo y se registra como tal.
+
+\section{Ejecución y registro}
+
+\begin{enumerate}
+  \item Ejecutar las seis ecuaciones el mismo día, sin filtros adicionales de idioma ni de área.
+  \item Llenar una fila de \texttt{log\_busquedas.csv} por ejecución.
+  Registrar la fecha, la base, los índices o ediciones consultados (en Web of Science, por ejemplo SCI-EXPANDED, ESCI o CPCI-S), el número de resultados y los controles recuperados.
+  Si se cambió la ecuación, copiar la versión ejecutada tal cual en \texttt{observaciones}.
+  \item Exportar todos los registros a la carpeta \texttt{exportaciones\_crudas}.
+  El nombre sugerido para cada archivo es
+  \begin{center}\texttt{F0\_E1\_scopus\_AAAA-MM-DD.csv}\end{center}
+  \begin{itemize}
+    \item Scopus. Formato CSV, con información de citación, información bibliográfica, resumen y palabras clave, e incluyendo las referencias.
+    \item Web of Science. Formato \emph{Plain text}, con \emph{Full Record and Cited References}, en lotes de hasta 500 registros.
+  \end{itemize}
+  Las referencias citadas se piden desde ahora porque las redes de co-citación y de acoplamiento de la fase 4 las necesitan.
+  \item No borrar ni editar las exportaciones crudas.
+\end{enumerate}
+
+Si E1 supera unos 600 registros en alguna base, conviene avisar antes de exportar.
+En ese caso se revisa el ruido del bloque de mezclas.
+El candidato más probable es \texttt{mixed W/2 refrigerant*}, que trae procesos criogénicos de gas natural licuado.
+
+\section{Lo que sigue con los resultados}
+
+Con las exportaciones se deduplican los registros entre bases.
+Luego se criban títulos y resúmenes para quedarse con las revisiones cuyo alcance se cruza con el tema.
+Con ellas se arma la tabla de solapamiento y se redacta la justificación del perfil.
+Las revisiones encontradas también aportan candidatos al conjunto de control de la fase 2.
+Esos candidatos cuentan como semi-externos, con una cuota máxima de un tercio del conjunto.
+
+\printbibliography[title={Referencias citadas}]
+\end{document}

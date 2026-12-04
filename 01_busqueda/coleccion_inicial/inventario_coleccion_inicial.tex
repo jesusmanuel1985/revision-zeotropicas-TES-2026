@@ -1,0 +1,157 @@
+\documentclass[11pt]{article}
+\input{../../plantillas/preambulo.tex}
+\addbibresource{coleccion_inicial.bib}
+\input{generado/resumen_conteos.tex}
+\input{generado/tabla_inventario.tex}
+
+\title{Inventario de la colección inicial de estudios\\[2pt]
+\large Mezclas zeotrópicas y almacenamiento térmico}
+\author{Revisión de estado del arte · Marco ESR-Ingeniería v1.3}
+\date{4 de diciembre de 2026 · versión 0.1}
+
+\begin{document}
+\maketitle
+
+\section{Propósito}
+
+Este documento ordena los \NColeccion{} estudios en PDF reunidos antes de escribir el protocolo de la revisión.
+La colección se armó a mano.
+Por eso no es el corpus de la revisión.
+El corpus saldrá de la búsqueda sistemática en Scopus y Web of Science de la fase 2.
+
+La colección cumple tres funciones dentro del marco metodológico.
+\begin{enumerate}
+  \item Aporta las revisiones previas que alimentan el diagnóstico de la fase 0 (F0).
+  \item Ofrece candidatos para el conjunto de control (\emph{golden set}) de la fase 2.
+  Estos candidatos son de procedencia propia, porque los eligió el investigador.
+  \item Sirve para cosechar los términos de búsqueda (títulos, palabras clave y sinónimos).
+\end{enumerate}
+
+\section{Cómo se hizo el inventario}
+
+Se extrajo el DOI de cada PDF con \texttt{pdftotext}.
+Con el DOI se obtuvieron los metadatos desde Crossref el 4 de diciembre de 2026.
+Cuatro PDFs no tenían DOI.
+En los cuatro casos el PDF resultó ser una versión previa (manuscrito, preprint o ponencia) de un artículo ya publicado.
+Siguiendo la regla del marco, se registra la versión publicada y la versión previa queda anotada.
+En total hay \NNoPublicada{} PDFs que no son la versión publicada.
+En la tabla larga se marcan con $\dagger$.
+No hay DOIs repetidos.
+
+La clasificación es preliminar y la hizo una sola persona a partir del título, del resumen y de un conteo de términos en el texto completo.
+Está en el archivo \texttt{clasificacion\_manual.csv}, que se puede corregir a mano.
+Todas las tablas de este documento se regeneran con
+\begin{center}
+\footnotesize\texttt{python3 -I herramientas/inventario\_coleccion.py "<carpeta PDF>" 01\_busqueda/coleccion\_inicial}
+\end{center}
+
+\subsection{Categorías}
+
+El \emph{rol preliminar} indica para qué sirve cada estudio en esta etapa.
+\begin{description}[style=nextline]
+  \item[Revisión previa (F0)] Revisión de literatura que entra a la tabla de solapamiento de la fase 0.
+  \item[Núcleo] Estudio que evalúa mezclas zeotrópicas dentro de un sistema de almacenamiento (batería de Carnot o PTES).
+  \item[Componente] Estudio que evalúa mezclas zeotrópicas en una bomba de calor o en un ORC.
+  Estos ciclos son las etapas de carga y descarga de una batería de Carnot de baja temperatura.
+  \item[Fenómeno] Estudio sobre transferencia de calor con mezclas o sobre el acople del deslizamiento de temperatura con el fluido secundario.
+  \item[Contexto] Estudio sobre almacenamiento térmico o baterías de Carnot que no evalúa mezclas.
+  \item[Periférico] Estudio fuera del eje central (refrigeración doméstica, seguridad, software, ciclos sin mezclas).
+\end{description}
+
+La columna \emph{mezcla} indica si el estudio evalúa mezclas zeotrópicas (Eval), solo las menciona (Menc), trata una mezcla azeotrópica (Azeo) o no las trata (No).
+
+\section{Resumen de la colección}
+
+Los estudios van de \AnioMin{} a \AnioMax{}.
+Hay \NPrevias{} revisiones previas y \NNucleo{} estudios de núcleo.
+En total, \NConMezcla{} estudios evalúan mezclas y \NExperimental{} tienen componente experimental.
+
+\begin{table}[h]
+\centering
+\begin{minipage}[t]{0.55\textwidth}\centering
+\caption{Estudios por rol preliminar.}\label{tab:rol}
+\small\TablaRol
+\end{minipage}\hfill
+\begin{minipage}[t]{0.4\textwidth}\centering
+\caption{Estudios por período.}\label{tab:periodo}
+\small\TablaPeriodo
+\end{minipage}
+\end{table}
+
+\begin{table}[h]
+\centering
+\caption{Sistema estudiado y método. Exp es experimental, Sim es simulación, Conc es conceptual y Rev es revisión.}\label{tab:sistema-metodo}
+\small\TablaSistemaMetodo
+\end{table}
+
+\begin{table}[h]
+\centering
+\caption{Sistema estudiado y tratamiento de las mezclas. Eval es evaluada, Menc es solo mencionada, Azeo es azeotrópica.}\label{tab:sistema-mezcla}
+\small\TablaSistemaMezcla
+\end{table}
+
+\section{Observaciones para las fases siguientes}
+
+Estas observaciones describen la colección.
+No describen el campo, porque la colección no viene de una búsqueda sistemática.
+
+\begin{enumerate}
+  \item \textbf{Núcleo pequeño y reciente.}
+  Solo \NNucleo{} estudios evalúan mezclas zeotrópicas dentro de una batería de Carnot \ListaNucleo.
+  Los tres son simulaciones publicadas desde 2022.
+  Además, \textcite{Laterre2024Extended} proponen las mezclas zeotrópicas como línea futura.
+  Esto sugiere un tema emergente.
+  La búsqueda de la fase 2 debe confirmarlo o descartarlo.
+  Si se confirma, los tercios antiguos de la ventana temporal podrían quedar vacíos para el núcleo.
+  En ese caso el marco exige verificarlo a mano antes de declararlo (regla E16).
+
+  \item \textbf{La mayor parte del conocimiento está en los componentes.}
+  La colección se concentra en ORC y bombas de calor con mezclas.
+  La pregunta de la revisión debe decidir si estos estudios entran al corpus.
+  Dado que se busca un panorama amplio, se recomienda incluirlos y marcar su vínculo con el almacenamiento como una faceta de la matriz.
+
+  \item \textbf{Revisiones previas.}
+  Hay \NPrevias{} revisiones \ListaPrevias.
+  Todas tratan ORC, bombas de calor, ebullición o refrigerantes.
+  Ninguna trata mezclas zeotrópicas en almacenamiento.
+  Esto se debe confirmar en la fase 0 con una búsqueda exploratoria de revisiones de los últimos cinco años.
+
+  \item \textbf{Procedencia del conjunto de control.}
+  Todos los candidatos que salgan de esta colección son de procedencia propia.
+  Uno de ellos tiene coautoría del director del proyecto \parencite{Barraza2016Measured}.
+  Para que la prueba de recall no quede marcada como parcial, al menos dos tercios del conjunto deben venir de fuentes externas.
+  Las fuentes externas pueden ser colegas que propongan estudios sin ver esta lista o un barrido manual de números recientes de revistas.
+
+  \item \textbf{Validación en sistemas reales.}
+  Los estudios de almacenamiento de la colección son todos simulaciones, salvo el de \textcite{Li2016Dynamic}, que no usa mezclas.
+  Los estudios experimentales con mezclas están en ORC, bombas de calor y transferencia de calor.
+  Es una pista para el indicador F4 (brecha entre laboratorio y aplicación), que se verificará con el corpus.
+
+  \item \textbf{Clasificaciones por verificar.}
+  Hay tres estudios con la nota \enquote{verificar} en la columna de notas del CSV.
+\end{enumerate}
+
+\section{Tabla completa}
+
+\begingroup
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{longtable}{@{}r p{3.2cm} p{8.2cm} l l l@{}}
+\caption{Inventario de la colección inicial. $\dagger$ indica que el PDF local no es la versión publicada.}\label{tab:inventario}\\
+\toprule
+N.º & Estudio & Título & Sist. & Mét. & Mezcla \\
+\endfirsthead
+\toprule
+N.º & Estudio & Título & Sist. & Mét. & Mezcla \\
+\endhead
+\bottomrule
+\endfoot
+\FilasInventario
+\end{longtable}
+\endgroup
+
+El número N.º corresponde a la columna \texttt{n} de \texttt{inventario.csv}.
+
+\printbibliography[title={Referencias de la colección}]
+
+\end{document}

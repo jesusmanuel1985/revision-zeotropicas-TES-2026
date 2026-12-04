@@ -1,0 +1,21 @@
+# Auxiliares de LaTeX
+*.aux
+*.log
+*.out
+*.toc
+*.bbl
+*.blg
+*.bcf
+*.run.xml
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.lof
+*.lot
+
+# Bloqueos y temporales de editores
+.~lock*#
+*~
+
+# PDFs de artículos de terceros (derechos de autor). Se versionan solo los PDFs que genera el proyecto.
+01_busqueda/F0_exploratoria/revisiones_previas_pdf/*.pdf
