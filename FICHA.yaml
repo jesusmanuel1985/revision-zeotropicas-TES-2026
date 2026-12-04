@@ -1,5 +1,5 @@
 # FICHA — Marco ESR-Ingeniería v1.3 (diseño congelado)
-# Estado: BORRADOR v0.2 (2026-12-04). G0 aprobada. Se cierra en la compuerta G1, antes de ejecutar la búsqueda.
+# Estado: BORRADOR v0.3 (2026-12-04). G0 aprobada. Se cierra en la compuerta G1, antes de ejecutar la búsqueda.
 # Los valores marcados PENDIENTE se fijan en la fase 1. Cambios después de G1 = enmienda en 07_enmiendas.md.
 
 tema:            Mezclas zeotrópicas en sistemas de almacenamiento térmico
@@ -8,10 +8,10 @@ perfil:          cartografico                     # decidido 2026-12-04
 alcance_afirmaciones: descriptivo-mapeo           # consecuencia del perfil (§0, regla de alcance)
 pregunta:        PCC en 00_protocolo/protocolo.tex §4 (v0.2)
 subpreguntas:    [SP1 mapa del núcleo, SP2 transferencia de calor en aplicación, SP3 transferencia de calor fundamental (desde revisiones), SP4 experimentales de HP y ORC]
-ventana:         PROPUESTA sin límite inferior hasta la fecha de búsqueda; ESCI solo desde 2021 (limitación). Confirmar
-idiomas:         PROPUESTA sin filtro; resumen en inglés; traducción automática marcada. Confirmar
+ventana:         sin límite inferior hasta la fecha de búsqueda; ESCI solo desde 2021 (limitación)   # 2026-12-04
+idiomas:         sin filtro; resumen en inglés; traducción automática marcada   # 2026-12-04
 bases:           [Scopus, Web of Science]         # acceso confirmado vía UACh, 2026-12-04
-literatura_gris: PROPUESTA actas ORC Seminar, Purdue, IIR (ICR, Gustav Lorentzen), ECOS; tesis solo vía snowballing. Confirmar
+literatura_gris: actas ORC Seminar, Purdue, IIR (ICR, Gustav Lorentzen), ECOS; tesis solo vía snowballing   # 2026-12-04
 golden_set:
   via:           B                                # sin red de colegas a ciegas por ahora
   procedencia:   {externo: PENDIENTE, previas: PENDIENTE, propio: PENDIENTE}
@@ -40,7 +40,7 @@ visualizacion:   [V1, V2, V3, V4]                 # mínimo obligatorio del perf
 equipo:
   modo:          unipersonal (por ahora)          # 2026-12-04; segunda persona en etapa posterior
   adaptaciones:  re-cribado diferido a ciegas 10–20 % + validación externa de muestra cuando se sume la segunda persona (§3.1)
-  press:         PENDIENTE (requiere segundo revisor; registrar fecha o declarar limitación)
+  press:         investigador + agente IA independiente, ambos con lista PRESS 2015; sin especialista humano (limitación)
 esfuerzo_estimado: ~2.5–4.5 meses (perfil cartográfico, primer uso, §0.3)
 registro:        PENDIENTE (OSF o INPLASY)
 actualizacion:   24 meses después de la búsqueda definitiva

@@ -25,6 +25,9 @@ Decisiones tomadas **antes** de la compuerta G1. Desde que el protocolo se regis
 | 2026-12-04 | Transferencia de calor en sus dos formas: de aplicación (modelo usado por cada estudio del corpus) y fundamental (modelos y rango de validez de las correlaciones, desde revisiones especializadas) | Brecha P2 de la propuesta Fondecyt, reunión del equipo e insumo sobre modelos. |
 | 2026-12-04 | Las cinco brechas de la propuesta (P1–P5) entran como hipótesis a verificar, junto con las candidatas que no están en ella y los conceptos inductivos de F4 | Evita que la propuesta limite el alcance y permite confirmarlas o refutarlas. |
 | 2026-12-04 | Contexto ampliado: bombas de calor que cargan almacenamiento térmico sin reconversión a electricidad. Subpregunta de estudios experimentales de ORC y bombas de calor con mezclas en cualquier aplicación | Más intercambiadores reales con mezclas y medio de almacenamiento. Las tablas 1 y 2 de la propuesta muestran que el proyecto necesita ese mapa. Si el corpus supera ~500 tras el cribado, se divide (B.6). |
+| 2026-12-04 | Ventana sin límite inferior; sin filtro de idioma con resumen en inglés; literatura gris: actas ORC Seminar, Purdue, IIR y ECOS, tesis solo vía snowballing | Aceptadas por el investigador según la propuesta del protocolo v0.2. |
+| 2026-12-04 | PRESS por el investigador y por un agente de IA independiente sin historial, ambos con la lista PRESS 2015 | No hay especialista en información disponible. Los dos evaluadores son distintos de quien redacta las ecuaciones. Se declara como limitación. |
+| 2026-12-04 | Autoría: Jesús García, único autor por ahora. Claude no es autor; su participación se declara en los métodos | Decisión del investigador. |
 
 ## Borrador de pregunta PCC (superado por el protocolo v0.2)
 

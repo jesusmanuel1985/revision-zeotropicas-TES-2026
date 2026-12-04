@@ -6,8 +6,8 @@
 
 \title{Protocolo de revisión de alcance\\[2pt]
 \large Mezclas zeotrópicas en almacenamiento térmico\\ y en bombas de calor y ciclos Rankine orgánicos}
-\author{\pendiente{autores y roles}}
-\date{Borrador v0.2 · 4 de diciembre de 2026 · previo al registro}
+\author{Jesús García\\\small Universidad Austral de Chile}
+\date{Borrador v0.3 · 4 de diciembre de 2026 · previo al registro}
 
 \begin{document}
 \maketitle
@@ -27,7 +27,8 @@ Versión 0.2, borrador previo al registro.
 Revisión unipersonal en esta etapa.
 Una segunda persona se sumará más adelante.
 El cribado, la extracción y la asignación de banderas los ejecuta Claude, un asistente de inteligencia artificial, con criterios fijados antes y verificación humana de muestras.
-\pendiente{nombres, afiliación y roles.}
+Jesús García es el autor y responsable de la revisión. Concibe la pregunta, fija los criterios, verifica las muestras y toma las decisiones.
+Claude no es autor. Su participación se declara en los métodos del informe.
 
 \section{Justificación y diagnóstico previo}
 
@@ -104,16 +105,16 @@ Cada exclusión a texto completo lleva exactamente un código, aplicado en este 
 \subsection{Ventana e idiomas}
 
 \begin{description}
-  \item[Ventana.] Desde el inicio de cada base hasta la fecha de búsqueda. El núcleo es emergente y los estudios experimentales de SP4 incluyen trabajos antiguos. En Web of Science el índice ESCI solo cubre desde 2021 en la suscripción de la UACh. Se declara como limitación y se compensa con Scopus. \pendiente{confirmar.}
-  \item[Idiomas.] Sin filtro de idioma en la búsqueda. Se incluyen estudios en cualquier idioma con resumen en inglés. La extracción de textos que no estén en inglés, español o portugués se hace con traducción automática y se marca en la matriz. \pendiente{confirmar.}
+  \item[Ventana.] Desde el inicio de cada base hasta la fecha de búsqueda. El núcleo es emergente y los estudios experimentales de SP4 incluyen trabajos antiguos. En Web of Science el índice ESCI solo cubre desde 2021 en la suscripción de la UACh. Se declara como limitación y se compensa con Scopus.
+  \item[Idiomas.] Sin filtro de idioma en la búsqueda. Se incluyen estudios en cualquier idioma con resumen en inglés. La extracción de textos que no estén en inglés, español o portugués se hace con traducción automática y se marca en la matriz.
 \end{description}
 
 \section{Fuentes de información}
 
 \begin{itemize}
   \item Bases: Scopus y Web of Science Core Collection (SCI-EXPANDED, SSCI, AHCI, CPCI-S, CPCI-SSH, ESCI).
-  \item Actas de congresos especializados no indexados, revisadas a mano: International Seminar on ORC Power Systems, Purdue Conferences (Compressor, Refrigeration and Air Conditioning, High Performance Buildings), congresos del IIR (ICR, Gustav Lorentzen) y ECOS. \pendiente{confirmar la lista.}
-  \item Tesis doctorales: no se buscan de forma sistemática. Las que aparezcan en el snowballing se registran. \pendiente{confirmar.}
+  \item Actas de congresos especializados no indexados, revisadas a mano: International Seminar on ORC Power Systems, Purdue Conferences (Compressor, Refrigeration and Air Conditioning, High Performance Buildings), congresos del IIR (ICR, Gustav Lorentzen) y ECOS.
+  \item Tesis doctorales: no se buscan de forma sistemática. Las que aparezcan en el snowballing se registran.
   \item Snowballing hacia atrás y hacia adelante (sección~\ref{sec:snow}).
 \end{itemize}
 
@@ -146,6 +147,15 @@ Cada estudio del conjunto de control debe recuperarse en al menos una base.
 Los cambios de términos que resulten de este procedimiento son parte del protocolo y no enmiendas.
 Cualquier otro cambio es enmienda.
 La ecuación preliminar de Scopus está en el anexo~\ref{sec:ecuacion}.
+
+\paragraph{Revisión de la estrategia (PRESS).}
+No hay un especialista en información disponible.
+Las ecuaciones las redacta el asistente.
+Las revisan dos evaluadores distintos de quien las redactó, cada uno con la lista de verificación PRESS 2015.
+El primero es el investigador.
+El segundo es un agente de inteligencia artificial independiente, que recibe solo la pregunta, los criterios y las ecuaciones, sin el historial de trabajo.
+Las observaciones y correcciones se registran.
+La falta de un especialista humano se declara como limitación.
 
 \subsection{Conjunto de control}
 
@@ -283,7 +293,7 @@ Las brechas solo se afirman con referencia a celdas de la matriz.
 
 \begin{itemize}
   \item Revisión unipersonal con cribado y extracción asistidos por inteligencia artificial, verificados por muestras.
-  \item \pendiente{PRESS: segundo revisor de la estrategia de búsqueda, o declararlo como limitación.}
+  \item PRESS sin especialista en información humano (sección 7).
   \item Cobertura de ESCI en Web of Science solo desde 2021.
   \item SP3 depende de la cobertura de las revisiones especializadas.
   \item Consulta a expertos oportunista, no formal.
