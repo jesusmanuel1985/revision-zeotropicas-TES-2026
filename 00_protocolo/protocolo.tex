@@ -8,7 +8,7 @@
 \title{Protocolo de revisión de alcance\\[2pt]
 \large Mezclas zeotrópicas en almacenamiento térmico\\ y en bombas de calor y ciclos Rankine orgánicos}
 \author{Jesús García\\\small Universidad Austral de Chile}
-\date{Borrador v0.6 · 10 de diciembre de 2026 · previo al registro}
+\date{Versión 1.0 · 10 de diciembre de 2026 · para registro}
 
 \begin{document}
 \maketitle
@@ -16,7 +16,6 @@
 \noindent Protocolo según PRISMA-P, adaptado al Marco ESR-Ingeniería v1.3 (anexo B.2).
 Perfil cartográfico. El informe seguirá PRISMA-ScR.
 Cada sección corresponde a un ítem del anexo B.2.
-Las marcas \pendiente{} señalan lo que falta decidir antes de la compuerta G1.
 
 \section{Título}
 
@@ -24,7 +23,7 @@ Mezclas zeotrópicas como fluido de trabajo en almacenamiento térmico y en bomb
 
 \section{Versión y roles}
 
-Versión 0.2, borrador previo al registro.
+Versión 1.0, lista para registro en OSF.
 Revisión unipersonal en esta etapa.
 Una segunda persona se sumará más adelante.
 El cribado, la extracción y la asignación de banderas los ejecuta Claude, un asistente de inteligencia artificial, con criterios fijados antes y verificación humana de muestras.
@@ -90,18 +89,22 @@ Esta forma reemplaza a la versión 0.4, que no superó el piloto de criterios (s
 
 \begin{enumerate}
   \item \textbf{¿Es una revisión de literatura?}
-  Si trata la transferencia de calor o la caída de presión en cambio de fase de mezclas, se incluye en SP3.
+  Si la transferencia de calor o la caída de presión en cambio de fase de mezclas es un tema declarado en su título, palabras clave u objetivo, se incluye en SP3. Una mención de paso no basta.
   Si trata otro tema, se excluye con E1 y se guarda para el snowballing y la prueba 5.
   \item \textbf{¿Es un estudio primario de transferencia de calor o caída de presión en cambio de fase de mezclas zeotrópicas, con datos medidos o con un modelo de coeficiente local?}
+  Cuentan los estudios cuyo objeto principal es el coeficiente, la caída de presión o el diseño de un intercambiador para mezclas, con mediciones, correlaciones o modelos.
   Si se publicó después del año de corte de su fenómeno (ver abajo), se incluye en SP3.
   Si se publicó antes, se excluye con E4.
   \item \textbf{¿Al menos un caso usa una mezcla zeotrópica como fluido de trabajo de un ciclo de compresión de vapor o de potencia?}
   Si todos los fluidos son puros, azeotrópicos, pares de absorción o la mezcla es solo fluido secundario, se excluye con E2.
-  Si el resumen no informa el fluido, se sigue a la pregunta 4 por la regla de duda.
+  Para responder \enquote{no}, el resumen debe nombrar los fluidos y todos deben ser puros, azeotrópicos o pares de absorción. No se usa conocimiento externo a la ficha.
+  Si el resumen no nombra el fluido, se sigue a la pregunta 4. Este caso está previsto y no cuenta como duda.
+  Una mezcla que los autores llaman azeotrópica se trata como zeotrópica si al menos una composición estudiada no es la azeotrópica o si analizan efectos de mezcla.
   \item \textbf{¿El sistema tiene almacenamiento térmico conectado al ciclo con mezcla, en la carga, la descarga o ambas?}
   Si sí, se incluye en SP1. Los estudios de SP1 también responden SP2.
   \item \textbf{¿Es una bomba de calor o un ORC con datos medidos en un banco de ensayo o una instalación?}
   Si sí, se incluye en SP4. Los estudios solo simulados o teóricos no entran.
+  Las bombas de calor cuentan si su función es calefacción, agua caliente o calor de proceso. Refrigeradores, congeladores y aire acondicionado sin función de calefacción se excluyen con E4.
   \item Si ninguna respuesta lleva a una inclusión, se excluye con E4.
 \end{enumerate}
 
@@ -329,7 +332,7 @@ Sin desviaciones.
 
 Entre 2,5 y 4,5 meses para el perfil cartográfico en su primer uso (§0.3).
 F1 de una a dos semanas, F2 de dos a cuatro, F3 de dos a tres, F4 de tres a cinco más tres a cinco días de figuras, F5 de una a dos.
-\pendiente{calendario con fechas, considerando enero y febrero.}
+No se fija un calendario con fechas. Se usan las duraciones por fase como referencia y se registra en el registro de decisiones la fecha de cierre de cada compuerta.
 
 \section{Alcance de las afirmaciones}
 
@@ -361,7 +364,12 @@ El desacuerdo fue sistemático: elegir la subpregunta al comienzo confundía, y 
 Se reescribieron los criterios como árbol de decisión (v0.5).
 Detalle en \texttt{02\_cribado/piloto\_criterios/}\allowbreak\texttt{informe\_piloto\_criterios.md}.
 
-\paragraph{Piloto de criterios 2.} Diez estudios distintos, con los criterios v0.5 y un año de corte provisional (2021) para SP3. \pendiente{resultado.}
+\paragraph{Piloto de criterios 2.} Diez estudios distintos, con los criterios v0.5 y un año de corte provisional (2021) para SP3.
+El acuerdo en incluir o excluir fue de 9 en 10 ($\kappa = 0{,}80$), con cinco dudas declaradas.
+El único desacuerdo fue un resumen sin fluido que el investigador asumió puro.
+Las dudas correspondieron a cinco casos frontera, que se resolvieron con aclaraciones al árbol (v0.6): resumen sin fluido, refrigeración y aire acondicionado, revisiones que tocan la transferencia de calor de paso, mezclas llamadas azeotrópicas y estudios de diseño de intercambiadores.
+No se hizo un tercer piloto porque el desacuerdo fue mínimo y las aclaraciones atienden casos concretos. Se declara como decisión del investigador.
+Detalle en \texttt{02\_cribado/piloto\_criterios\_2/}\allowbreak\texttt{informe\_piloto\_criterios\_2.md}.
 
 \paragraph{Piloto del formulario de extracción.} Cinco estudios completos. Se detectaron once problemas, todos aplicados en la versión 0.2.
 El detalle está en \texttt{04\_extraccion/piloto/}\allowbreak\texttt{informe\_piloto\_formulario.md}.
