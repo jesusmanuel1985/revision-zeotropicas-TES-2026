@@ -1,0 +1,11 @@
+id_piloto,decision,subpregunta,codigo_exclusion,duda,comentario
+Q01,excluir,,E1,no,Revisión de ORC con mezclas; no trata transferencia de calor.
+Q02,excluir,,E4,no,"ORC con mezclas, solo simulado y sin almacenamiento."
+Q03,incluir,SP1,,no,Mezcla R365mfc/R1234ze(Z) y almacenamiento con agua.
+Q04,incluir,SP4,,no,ORC experimental con R245fa/R365mfc.
+Q05,incluir,SP4,,no,"ORC experimental con R245fa/R141b, sin almacenamiento."
+Q06,excluir,,E4,sí,"Ebullición en flujo, estudio primario de 2018 (antes del corte). El título la llama azeotrópica, pero estudia varias composiciones e incluye resistencia de transferencia de masa: E2 no es cierto, E4 sí."
+Q07,excluir,,E4,no,Refrigerador doméstico experimental con mezclas de hidrocarburos. No es bomba de calor ni ORC.
+Q08,incluir,SP1,,no,"Bomba de calor, ORC y tanque de agua caliente. El resumen no dice el fluido; entra por la regla de resumen sin fluido."
+Q09,incluir,SP1,,no,PTES con almacenamiento; el resumen no dice el fluido; regla de resumen sin fluido. Actas del ORC Seminar.
+Q10,incluir,SP3,,sí,"Evaporador con ajuste de líquido para mezclas; calcula coeficientes locales; 2025. Duda: es un estudio de diseño que usa correlaciones, no un modelo nuevo de coeficiente; la pregunta 2 no aclara si eso cuenta."
