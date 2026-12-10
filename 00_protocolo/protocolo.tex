@@ -8,7 +8,7 @@
 \title{Protocolo de revisión de alcance\\[2pt]
 \large Mezclas zeotrópicas en almacenamiento térmico\\ y en bombas de calor y ciclos Rankine orgánicos}
 \author{Jesús García\\\small Universidad Austral de Chile}
-\date{Versión 1.0 · 10 de diciembre de 2026 · para registro}
+\date{Versión 1.1 · 10 de diciembre de 2026 · para registro}
 
 \begin{document}
 \maketitle
@@ -23,20 +23,31 @@ Mezclas zeotrópicas como fluido de trabajo en almacenamiento térmico y en bomb
 
 \section{Versión y roles}
 
-Versión 1.0, lista para registro en OSF.
+Versión 1.1, lista para registro en OSF. Incorpora una revisión externa del protocolo hecha con otro modelo de lenguaje (\texttt{insumos/}\allowbreak\texttt{insumo\_revision\_externa\_LLM\_2026-12-10.md}).
+Contacto: Jesús García, Universidad Austral de Chile, \texttt{jesus.garciagarcia@uach.cl}.
 Revisión unipersonal en esta etapa.
 Una segunda persona se sumará más adelante.
-El cribado, la extracción y la asignación de banderas los ejecuta Claude, un asistente de inteligencia artificial, con criterios fijados antes y verificación humana de muestras.
+El cribado, la extracción y la asignación de banderas los ejecuta Claude, un asistente de inteligencia artificial, con criterios fijados antes. La verificación la hace un segundo modelo de lenguaje de otro proveedor, y el investigador adjudica los desacuerdos (sección~\ref{sec:ia}).
 Jesús García es el autor y responsable de la revisión. Concibe la pregunta, fija los criterios, verifica las muestras y toma las decisiones.
 La autoría del informe final puede ampliarse a otros participantes del proyecto.
 Claude no es autor. Su participación se declara en los métodos del informe.
+
+\section{Financiamiento, patrocinio y conflictos de interés}
+
+La revisión se financia con un proyecto del concurso Fondecyt Regular (ANID, Chile). \pendiente{código del proyecto e investigador responsable.}
+El financiador no participa en el diseño, la búsqueda, la selección, la extracción, la síntesis ni la redacción.
+
+Cinco conceptos del formulario (P1 a P5) provienen de las brechas que afirma la propuesta Fondecyt del proyecto.
+Se tratan como hipótesis a verificar, con un criterio de refutación explícito para cada una (sección~\ref{sec:falsacion}), y se acompañan de conceptos inductivos que no dependen de la propuesta.
+El autor declara este vínculo como interés no financiero: los resultados de la revisión pueden respaldar o debilitar la propuesta.
+No hay intereses financieros ni no financieros respecto de los sistemas de inteligencia artificial usados.
 
 \section{Justificación y diagnóstico previo}
 
 La fase 0 buscó revisiones publicadas entre 2021 y 2026 en Scopus y Web of Science.
 De 225 registros únicos se incluyeron 97 revisiones.
 Ninguna cruza las mezclas zeotrópicas con el almacenamiento térmico como tema central.
-El cruce aparece solo como sección breve en revisiones de baterías de Carnot \parencite{F0-155,F0-195,F0-218}.
+El cruce aparece solo como sección breve en revisiones de baterías de Carnot \parencite{F0-155,F0-195,F0-218}. La más extensa es la revisión de baterías de Carnot basadas en ORC de \textcite{F0-155}, de 2025.
 Ese tratamiento se centra en simulación y en la eficiencia de ida y vuelta.
 Las revisiones de mezclas no tratan el almacenamiento.
 Por eso se decidió una revisión nueva.
@@ -60,7 +71,7 @@ La propuesta no limita el alcance.
 \begin{description}
   \item[Población.] Mezclas zeotrópicas, binarias o multicomponentes, usadas como fluido de trabajo en ciclos de compresión de vapor o de potencia.
   \item[Concepto.] Desempeño termodinámico, transferencia de calor y caída de presión en cambio de fase, acople del deslizamiento con fuentes, sumideros y medios de almacenamiento, ajuste y control de composición, propiedades de mezcla, confiabilidad, costo y los conceptos de la sección~\ref{sec:conceptos}.
-  \item[Contexto.] Almacenamiento térmico cargado o descargado por un ciclo con mezcla. Incluye baterías de Carnot y PTES, bombas de calor que cargan un acumulador térmico sin reconversión a electricidad, y ciclos de potencia alimentados desde almacenamiento térmico. La subpregunta 4 amplía el contexto a estudios experimentales de bombas de calor y ORC en cualquier aplicación.
+  \item[Contexto.] Almacenamiento térmico cargado o descargado por un ciclo con mezcla. Incluye baterías de Carnot y PTES, bombas de calor que cargan un acumulador térmico sin reconversión a electricidad, y ciclos de potencia alimentados desde almacenamiento térmico. Los medios pueden ser sensibles, latentes o termoquímicos. El almacenamiento criogénico (LAES) queda fuera. La subpregunta 4 amplía el contexto a estudios experimentales de bombas de calor y ORC en cualquier aplicación.
 \end{description}
 
 \subsection{Subpreguntas}
@@ -69,7 +80,7 @@ La propuesta no limita el alcance.
   \item[SP1 · Mapa del núcleo.] ¿Qué sistemas de almacenamiento térmico con mezclas zeotrópicas se han estudiado? Interesan las configuraciones, las mezclas, los medios de almacenamiento, los rangos de temperatura, los métodos, los indicadores y el grado de validación.
   \item[SP2 · Transferencia de calor en aplicación.] En los estudios de SP1, ¿cómo se modela o se mide la transferencia de calor de la mezcla en los intercambiadores de carga y descarga?
   \item[SP3 · Transferencia de calor fundamental.] ¿Qué modelos y bases de datos experimentales existen para la ebullición y la condensación de mezclas zeotrópicas? ¿Para qué rango de deslizamiento se validaron? Se responde desde revisiones especializadas, complementadas con los estudios primarios publicados después de la revisión más reciente de cada fenómeno.
-  \item[SP4 · Estudios experimentales de ciclos.] ¿Qué estudios experimentales de bombas de calor y ORC con mezclas zeotrópicas existen, en cualquier aplicación? Interesan las mezclas, los deslizamientos, las temperaturas, el control de composición y los indicadores.
+  \item[SP4 · Estudios experimentales de ciclos.] ¿Qué estudios experimentales de bombas de calor y ORC con mezclas zeotrópicas existen, en cualquier aplicación? Interesan las mezclas, los deslizamientos, las temperaturas, el control de composición y los indicadores. Los estudios experimentales de bombas de calor hasta 2024 se toman de la revisión de \textcite{F0-166}, cuya ventana llega a 2024. La búsqueda cubre los de 2025 en adelante. Los de ORC se buscan en toda la ventana.
 \end{description}
 
 \paragraph{Prueba de acotamiento.}
@@ -77,7 +88,17 @@ La respuesta de cada subpregunta cabe en una tabla o un mapa finito.
 SP2 es un subconjunto de SP1.
 SP3 tiene como corpus revisiones, del orden de decenas, y los estudios primarios posteriores a la revisión más reciente, acotados por fecha.
 SP4 es el riesgo de crecimiento, porque en refrigeración hay muchos ensayos con mezclas.
-Si el corpus total supera unos 500 estudios después del cribado, SP4 se separa como sub-corpus o se acota por aplicación, como enmienda fechada (caso borde B.6).
+La prueba de volumen del anexo~\ref{sec:conteos} da los conteos por bloque antes del registro.
+
+\paragraph{Presupuesto y escalera de recorte de SP4.}
+Presupuesto: hasta 6000 registros en título y resumen, 400 textos completos y 250 estudios extraídos.
+Si SP4 hace superar el presupuesto, se aplican en orden los pasos siguientes, hasta volver al presupuesto. Cada paso se registra con fecha y conteos.
+\begin{enumerate}
+  \item Restringir el bloque experimental al título y a términos fuertes (test rig, test bench, experimental setup, prototype, pilot plant).
+  \item Restringir la búsqueda a las aplicaciones del árbol (calefacción, agua caliente, calor de proceso, ORC), declarado como límite.
+  \item Dividir SP4 por aplicación en sub-corpus reportados por separado, con prioridad: ORC, bombas de calor de alta temperatura, otras bombas de calor.
+  \item Muestreo aleatorio sistemático con marco muestral declarado, como último recurso y como limitación.
+\end{enumerate}
 
 \section{Criterios de elegibilidad}
 
@@ -89,24 +110,29 @@ Esta forma reemplaza a la versión 0.4, que no superó el piloto de criterios (s
 
 \begin{enumerate}
   \item \textbf{¿Es una revisión de literatura?}
+  Si su tema declarado es el cruce entre mezclas zeotrópicas y almacenamiento térmico, baterías de Carnot o PTES, se registra como \enquote{R-contexto}. No se excluye. Se extrae con el formulario reducido y sirve para actualizar el diagnóstico de la fase 0.
   Si la transferencia de calor o la caída de presión en cambio de fase de mezclas es un tema declarado en su título, palabras clave u objetivo, se incluye en SP3. Una mención de paso no basta.
   Si trata otro tema, se excluye con E1 y se guarda para el snowballing y la prueba 5.
   \item \textbf{¿Es un estudio primario de transferencia de calor o caída de presión en cambio de fase de mezclas zeotrópicas, con datos medidos o con un modelo de coeficiente local?}
   Cuentan los estudios cuyo objeto principal es el coeficiente, la caída de presión o el diseño de un intercambiador para mezclas, con mediciones, correlaciones o modelos.
   Si se publicó después del año de corte de su fenómeno (ver abajo), se incluye en SP3.
-  Si se publicó antes, se excluye con E4.
+  Si se publicó antes, se excluye con E7.
   \item \textbf{¿Al menos un caso usa una mezcla zeotrópica como fluido de trabajo de un ciclo de compresión de vapor o de potencia?}
   Si todos los fluidos son puros, azeotrópicos, pares de absorción o la mezcla es solo fluido secundario, se excluye con E2.
   Para responder \enquote{no}, el resumen debe nombrar los fluidos y todos deben ser puros, azeotrópicos o pares de absorción. No se usa conocimiento externo a la ficha.
   Si el resumen no nombra el fluido, se sigue a la pregunta 4. Este caso está previsto y no cuenta como duda.
-  Una mezcla que los autores llaman azeotrópica se trata como zeotrópica si al menos una composición estudiada no es la azeotrópica o si analizan efectos de mezcla.
+  La naturaleza de la mezcla se juzga por la composición estudiada y no por la etiqueta de los autores. Una mezcla llamada azeotrópica se trata como zeotrópica si al menos una composición no es la azeotrópica o si se analizan efectos de mezcla. Una mezcla llamada zeotrópica pero casi azeotrópica se evalúa con E3 a texto completo.
+  Un código de la serie R4xx basta para considerar que hay mezcla, aunque el resumen no use la palabra.
   \item \textbf{¿El sistema tiene almacenamiento térmico conectado al ciclo con mezcla, en la carga, la descarga o ambas?}
-  Si sí, se incluye en SP1. Los estudios de SP1 también responden SP2.
+  Si sí, se incluye en SP1. Los estudios de SP1 también responden SP2. El almacenamiento criogénico (LAES) se excluye con E6.
   \item \textbf{¿Es una bomba de calor o un ORC con datos medidos en un banco de ensayo o una instalación?}
   Si sí, se incluye en SP4. Los estudios solo simulados o teóricos no entran.
-  Las bombas de calor cuentan si su función es calefacción, agua caliente o calor de proceso. Refrigeradores, congeladores y aire acondicionado sin función de calefacción se excluyen con E4.
+  Las bombas de calor cuentan si su función es calefacción, agua caliente o calor de proceso. Refrigeradores, congeladores y aire acondicionado sin función de calefacción se excluyen con E6.
+  Las bombas de calor publicadas hasta 2024 se excluyen con E7 en la búsqueda, porque se toman de \textcite{F0-166}.
   \item Si ninguna respuesta lleva a una inclusión, se excluye con E4.
 \end{enumerate}
+
+\paragraph{Asignación múltiple.} La asignación es multietiqueta. El orden del árbol fija la etiqueta primaria, pero no la única. Por ejemplo, un banco experimental de batería de Carnot con mezcla recibe SP1, SP2 y SP4. Los conteos se reportan por etiqueta primaria y por etiqueta total.
 
 \paragraph{Año de corte de SP3.}
 Se fija por separado para la ebullición y para la condensación.
@@ -114,7 +140,7 @@ Es el año de búsqueda declarado por la revisión especializada más reciente i
 Si la revisión no declara fecha de búsqueda, se usa su año de publicación menos uno.
 El año de corte se registra en \texttt{registro\_decisiones.md} al terminar el cribado de las revisiones de SP3 y antes de cribar los estudios primarios.
 
-\paragraph{Tipo de documento.} Estudios en revista o en actas con revisión por pares.
+\paragraph{Tipo de documento.} Estudios en revista, en actas con revisión por pares o en servidores de preprints (TechRxiv, SSRN, Research Square, arXiv). Los preprints se marcan con su tipo de documento. Si existe versión publicada, se conserva la publicada.
 Las ecuaciones incluyen mezclas con amoníaco y agua en ciclos de potencia, como Kalina o ZeoPTES.
 
 \subsection{Códigos de exclusión}
@@ -124,9 +150,11 @@ Se asigna el primer código del orden que se cumple con certeza.
 \begin{description}
   \item[E1 · Tipo de documento.] Editorial, fe de erratas, resumen de congreso sin texto completo, o revisión que no trata transferencia de calor ni caída de presión de mezclas.
   \item[E2 · No es mezcla zeotrópica de trabajo.] Fluido puro, mezcla azeotrópica, par de absorción (solución y absorbente en ciclos de absorción) o mezcla usada solo como fluido secundario.
-  \item[E3 · Deslizamiento despreciable.] Mezcla casi azeotrópica con deslizamiento menor a 1~K, tratada como fluido puro y sin análisis de efectos de mezcla. Solo se aplica a texto completo, cuando el deslizamiento es conocido.
-  \item[E4 · Fuera de contexto.] Sin almacenamiento térmico conectado y sin datos medidos de bomba de calor u ORC. También los estudios primarios de transferencia de calor anteriores al año de corte.
+  \item[E3 · Deslizamiento despreciable.] Mezcla casi azeotrópica con deslizamiento menor a 1~K, tratada como fluido puro y sin análisis de efectos de mezcla. Es un código de la etapa de texto completo, cuando el deslizamiento es conocido o reportado. No se aplica con un deslizamiento calculado por la revisión.
+  \item[E4 · Fuera de contexto.] Sin almacenamiento térmico conectado y sin datos medidos de bomba de calor u ORC.
   \item[E5 · Sin texto completo.] No se obtuvo tras búsqueda en bases, repositorios y solicitud a autores. Se lista como no recuperado.
+  \item[E6 · Aplicación fuera de alcance.] Refrigeración, congelación o aire acondicionado sin función de calefacción, y almacenamiento criogénico (LAES).
+  \item[E7 · Anterior al corte.] Estudio primario de transferencia de calor anterior al año de corte de su fenómeno, o estudio experimental de bomba de calor publicado hasta 2024 (cubierto por \textcite{F0-166}).
 \end{description}
 
 \paragraph{Regla de duda.} Ante duda en título y resumen, se incluye para lectura a texto completo.
@@ -143,7 +171,7 @@ En particular, se incluye todo estudio con almacenamiento térmico cuyo resumen 
 \subsection{Ventana e idiomas}
 
 \begin{description}
-  \item[Ventana.] Desde el inicio de cada base hasta la fecha de búsqueda. El núcleo es emergente y los estudios experimentales de SP4 incluyen trabajos antiguos. En Web of Science el índice ESCI solo cubre desde 2021 en la suscripción de la UACh. Se declara como limitación y se compensa con Scopus.
+  \item[Ventana.] Desde el inicio de cada base hasta la fecha de búsqueda. El núcleo es emergente y los estudios experimentales de SP4 incluyen trabajos antiguos. En Web of Science el índice ESCI aparece desde 2021 en la suscripción de la UACh. \pendiente{verificar si es límite de la suscripción o de la interfaz.} Si es de la suscripción, se declara como limitación y se compensa con Scopus.
   \item[Idiomas.] Sin filtro de idioma en la búsqueda. Se incluyen estudios en cualquier idioma con resumen en inglés. La extracción de textos que no estén en inglés, español o portugués se hace con traducción automática y se marca en la matriz.
 \end{description}
 
@@ -151,7 +179,9 @@ En particular, se incluye todo estudio con almacenamiento térmico cuyo resumen 
 
 \begin{itemize}
   \item Bases: Scopus y Web of Science Core Collection (SCI-EXPANDED, SSCI, AHCI, CPCI-S, CPCI-SSH, ESCI).
-  \item Actas de congresos especializados no indexados, revisadas a mano: International Seminar on ORC Power Systems, Purdue Conferences (Compressor, Refrigeration and Air Conditioning, High Performance Buildings), congresos del IIR (ICR, Gustav Lorentzen) y ECOS.
+  \item Servidores de preprints: TechRxiv, SSRN, Research Square y arXiv, con las mismas ecuaciones adaptadas a su buscador.
+  \item Actas de congresos especializados no indexados, revisadas a mano con un procedimiento reproducible: International Seminar on ORC Power Systems (2019--2025), Purdue Conferences de Compressor, Refrigeration and Air Conditioning y High Performance Buildings (2020--2026), ICR del IIR (2019 y 2023), Gustav Lorentzen (2018--2024) y ECOS (2020--2025). Se busca en títulos con los términos de B1 y se registran ediciones, fecha y responsable.
+  \item No se busca en bases chinas (CNKI, Wanfang). Se declara como limitación, con una estimación de la proporción de estudios incluidos de instituciones chinas.
   \item Tesis doctorales: no se buscan de forma sistemática. Las que aparezcan en el snowballing se registran.
   \item Snowballing hacia atrás y hacia adelante (sección~\ref{sec:snow}).
 \end{itemize}
@@ -163,11 +193,11 @@ En particular, se incluye todo estudio con almacenamiento térmico cuyo resumen 
 La ecuación combina bloques con AND.
 Cada bloque une sinónimos con OR.
 \begin{description}
-  \item[B1 · Mezcla zeotrópica.] zeotropic, non-azeotropic, glide, binary or multicomponent mixture or blend junto a working fluid o refrigerant, ammonia-water junto a cycle, Kalina.
-  \item[B2 · Almacenamiento térmico.] thermal energy storage, Carnot battery, pumped thermal electricity storage, PTES, heat storage, thermal battery, storage tank, molten salt, phase change material, thermally integrated.
+  \item[B1 · Mezcla zeotrópica.] zeotropic, non-azeotropic, glide, ZeoPTES, refrigerant mixture, mixture o blend junto a working fluid o refrigerant, mezclas binarias o multicomponentes con contexto de ciclo, variantes de amoníaco y agua junto a cycle o storage, Kalina y códigos R4xx frecuentes.
+  \item[B2 · Almacenamiento térmico.] thermal energy storage, Carnot battery, pumped thermal electricity storage, PTES, ZeoPTES, heat storage, thermal battery, storage tank, thermocline, packed bed, molten salt, phase change material, latent y sensible heat storage, hot water storage, ice storage, thermochemical y sorption storage, thermally integrated.
   \item[B3 · Ciclo.] heat pump, organic Rankine cycle, ORC, power cycle, vapor compression.
   \item[B4 · Experimental.] experiment*, test rig, test bench, prototype, measured, laboratory.
-  \item[B5 · Transferencia de calor.] heat transfer coefficient, flow boiling, condensation, evaporation, mass transfer resistance, Silver-Bell-Ghaly, Schlünder, Thome-Shakir, film theory.
+  \item[B5 · Transferencia de calor.] heat transfer coefficient, flow boiling, convective y pool boiling, condensation heat transfer, mass transfer resistance, film theory, pressure drop y los apellidos sueltos Ghaly, Shakir, Schlunder y Schlünder.
 \end{description}
 
 \begin{itemize}
@@ -176,6 +206,9 @@ Cada bloque une sinónimos con OR.
   \item SP3, estudios primarios: B1 AND B5, limitada a los años posteriores al año de corte de cada fenómeno.
   \item SP4: B1 AND B3 AND B4.
 \end{itemize}
+Las consultas completas de conteo están en el anexo~\ref{sec:conteos}. El filtro de revisión de la fase 0 está en el anexo~\ref{sec:filtro}.
+
+\paragraph{Regla de precisión.} En la rama genérica de mezclas binarias o multicomponentes se exige contexto de fluido de trabajo, para no recuperar sales binarias, eutécticos ni nanofluidos. Además, se inspeccionan los primeros 200 registros de SP1 ordenados por relevancia. Si más del 20\,\% son de materiales, química o corrosión sin ciclo termodinámico, se agrega B3 a SP1. Ambos conteos se registran.
 
 \subsection{Desarrollo y validación}
 
@@ -183,8 +216,11 @@ Las ecuaciones definitivas se construyen en la fase 2 con un procedimiento fijad
 Primero se congela el conjunto de control.
 Luego se cosechan términos de sus títulos y palabras clave.
 Cada estudio del conjunto de control debe recuperarse en al menos una base.
-Los cambios de términos que resulten de este procedimiento son parte del protocolo y no enmiendas.
-Cualquier otro cambio es enmienda.
+Sin enmienda solo se permite agregar sinónimos, variantes ortográficas, códigos de refrigerante y truncamientos cosechados del conjunto de control.
+Requiere enmienda fechada eliminar términos, cambiar operadores o códigos de campo, cambiar la estructura de bloques, o agregar o quitar límites, filtros o bases.
+En ambos casos se registran fecha, responsable, término y estudio que lo motivó.
+Prueba de ítem conocido para B5: la ecuación de SP3 debe recuperar estudios primarios conocidos de transferencia de calor de mezclas presentes en las bases. Se documenta el resultado.
+Las estrategias de cada base se reportan según PRISMA-S, con fechas, límites, filtros, conteos por línea y totales por fuente.
 La ecuación preliminar de Scopus está en el anexo~\ref{sec:ecuacion}.
 
 \paragraph{Revisión de la estrategia (PRESS).}
@@ -193,13 +229,16 @@ Las ecuaciones las redacta el asistente.
 Las revisan dos evaluadores distintos de quien las redactó, cada uno con la lista de verificación PRESS 2015.
 El primero es el investigador.
 El segundo es un agente de inteligencia artificial independiente, que recibe solo la pregunta, los criterios y las ecuaciones, sin el historial de trabajo.
-Las observaciones y correcciones se registran.
+Las observaciones y correcciones se registran, con el nombre y versión del modelo, la fecha y lo que recibió.
+Además se hace una verificación sintáctica ejecutada: cada línea de la ecuación se corre por separado en la interfaz y se registran los errores.
+El dominio de encabezamientos de materia de PRESS se marca como no aplicable, porque Scopus y Web of Science no usan tesauro.
 La falta de un especialista humano se declara como limitación.
 
 \subsection{Conjunto de control}
 
 Vía B, sin red de colegas a ciegas.
-Tamaño objetivo de 10 a 15 estudios, mínimo 6.
+Un conjunto por subpregunta (SP1, SP3 y SP4), de 8 a 15 estudios cada uno.
+Hay candidatos ya identificados, entre ellos preprints de baterías de Carnot con mezclas en TechRxiv y SSRN que no están en Scopus ni en Web of Science.
 Fuentes previstas:
 \begin{itemize}
   \item estudios citados por \textcite{F0-155}, \textcite{F0-195} y \textcite{F0-218} (semi-externo, máximo un tercio);
@@ -221,11 +260,25 @@ Si existen preprint y versión publicada, se conserva la publicada y el preprint
 
 \begin{itemize}
   \item Cribado por título y resumen, y luego a texto completo, con los criterios de la sección 5.
-  \item El asistente aplica los criterios. El investigador verifica a ciegas una muestra estratificada del 20\,\% del cribado por título y resumen y una muestra de las exclusiones a texto completo.
-  \item Umbral de acuerdo $\kappa \geq 0{,}60$, con acuerdo observado y acuerdo en casos dudosos como complemento.
+  \item Claude aplica los criterios a todos los registros. Cada decisión lleva una cita textual del resumen que la justifica.
+  \item Un segundo modelo de lenguaje, de otro proveedor, criba a ciegas una muestra estratificada del 20\,\% en título y resumen. Umbral $\kappa \geq 0{,}80$ para incluir o excluir y $\kappa \geq 0{,}60$ para la subpregunta.
+  \item Auditoría de falsos negativos: el segundo modelo evalúa a ciegas 100 registros excluidos al azar, estratificados por base, año y subpregunta. Se reporta la tasa de exclusión falsa con intervalo de Wilson. Si supera el 3\,\% o su límite superior supera el 5\,\%, se recalibran las instrucciones y se re-criban todas las exclusiones del bloque.
+  \item Texto completo: el segundo modelo verifica el 100\,\% de las inclusiones de SP1 y el 20\,\% de las de SP3 y SP4, y una muestra de las exclusiones.
+  \item El investigador adjudica todos los desacuerdos entre los dos modelos. Prevalece su decisión y se registra la razón.
   \item Re-cribado diferido a ciegas del 10 al 20\,\% cuando se sume la segunda persona.
-  \item Piloto de criterios con 10 títulos y resúmenes antes del registro. Si genera más de dos dudas, se reescriben los criterios.
+  \item Los pilotos de criterios se describen en la sección~\ref{sec:pilotos}.
 \end{itemize}
+
+\section{Uso de inteligencia artificial}
+\label{sec:ia}
+
+\paragraph{Sistemas.} Claude (Anthropic) como ejecutor y un segundo modelo de otro proveedor como verificador. Se registran el nombre y la versión exacta de cada modelo en cada corrida. Si un proveedor retira una versión, se re-corren 50 registros ya decididos con la sucesora y se registra la concordancia antes de seguir.
+
+\paragraph{Registro por corrida.} Fecha, modelo y versión, instrucciones usadas (texto completo, depositado en OSF), campos entregados por registro, tamaño del lote, salida por registro (decisión, código, subpregunta, cita textual y marca de duda), fallos y reintentos. Los parámetros de muestreo que la interfaz no permite fijar se declaran como no controlados.
+
+\paragraph{Estabilidad.} Se re-corren las mismas instrucciones sobre 50 registros en otra fecha. Se exige una autoconcordancia de al menos 95\,\%.
+
+\paragraph{Supervisión humana.} El investigador no verifica muestras a ciegas por falta de tiempo. Supervisa adjudicando los desacuerdos entre modelos y aprobando cada recalibración. Esto se declara como limitación: el acuerdo entre dos modelos no equivale a una verificación humana.
 
 \section{Formulario de extracción}
 \label{sec:conceptos}
@@ -235,9 +288,15 @@ Se piloteó con cinco estudios completos (sección~\ref{sec:pilotos}). Esta es l
 Hay dos formularios: uno para SP1, SP2 y SP4 (\texttt{formulario\_extraccion.csv}) y uno reducido para SP3 (\texttt{formulario\_SP3.csv}), ambos en \texttt{04\_extraccion/}.
 Los valores permitidos y las reglas están en \texttt{04\_extraccion/diccionario\_formulario.md}.
 
-\paragraph{Reglas.} Una fila por estudio. Si compara varias configuraciones o mezclas, se listan todas y los indicadores se reportan para el mejor caso con mezcla y para el caso de referencia.
+\paragraph{Reglas.} Una fila por estudio. Si compara varias configuraciones o mezclas, se listan todas. Los indicadores se reportan para el caso que los propios autores designan como óptimo, con la cita, y para el caso de referencia. La revisión no elige un máximo.
 Los datos ausentes se marcan como no reportado, no reportado pero calculable, o solo en figura o tabla.
-El deslizamiento que no se informa se calcula en la síntesis con REFPROP o CoolProp, como paso declarado.
+El deslizamiento que no se informa se calcula en la síntesis como paso declarado.
+Se usa REFPROP 10 si está disponible, y si no CoolProp, con la versión registrada.
+Se calcula como temperatura de rocío menos temperatura de burbuja, a la presión de evaporación o de condensación informada por el estudio y con la composición nominal de carga.
+Si el par binario no está disponible en el software, se marca como no calculable.
+El valor calculado se marca como tal, no se mezcla con los reportados en los conteos y no se usa para aplicar E3.
+
+\paragraph{Verificación de la extracción.} El segundo modelo re-extrae a ciegas el 20\,\% de los estudios en los campos clave: mezcla, composición, deslizamiento, temperaturas, medio de almacenamiento, categoría P2, indicadores y validación. Se exige una concordancia de al menos 90\,\% por campo. Si no se alcanza, se re-extrae el bloque completo. El investigador adjudica los desacuerdos.
 
 \subsection{Campos generales}
 
@@ -274,6 +333,18 @@ C8 & Evaluación técnico-económica & Costo nivelado, área de intercambio o co
 \bottomrule
 \end{longtable}
 
+\subsection{Criterios de refutación de P1 a P5}
+\label{sec:falsacion}
+
+Se fijan antes de ver los datos. Se reportan las hipótesis refutadas y las confirmadas.
+\begin{description}
+  \item[P1.] Se refuta si al menos cinco estudios de SP1 validan sus resultados contra datos medidos propios, o si hay al menos dos bancos experimentales de batería de Carnot con mezcla.
+  \item[P2.] La parte de aplicación se refuta si al menos un tercio de los estudios de SP1 usa las categorías 3 a 8. La parte fundamental se refuta si SP3 muestra datos experimentales con deslizamiento de al menos 20~K en al menos tres estudios independientes, tanto en ebullición como en condensación.
+  \item[P3.] Se refuta si hay al menos dos demostraciones experimentales de control de composición en línea en una batería de Carnot o en una bomba de calor con almacenamiento, durante ciclos de carga y descarga. Las demostraciones en ORC o bomba de calor sin almacenamiento la matizan pero no la refutan.
+  \item[P4.] Se refuta si al menos dos estudios reportan 100 o más ciclos, o 500 o más horas, con seguimiento de la composición.
+  \item[P5.] Se refuta si al menos dos estudios reportan mediciones experimentales de al menos dos indicadores del trilema en el mismo sistema.
+\end{description}
+
 \section{Tasación}
 
 Bandera de madurez de cuatro categorías.
@@ -287,11 +358,13 @@ Ante duda, la más baja.
 \end{enumerate}
 Un modelo calibrado o validado con datos medidos propios cuenta como categoría 1 solo si la evaluación se hace contra esos datos.
 Piloto de asignación con 10 estudios verificados por el investigador. Acuerdo mínimo del 80\,\%.
-La bandera pondera la síntesis y no excluye estudios.
+La bandera no excluye estudios. Pondera la síntesis así: los conteos de F1 a F6 se reportan también restringidos a las banderas 1 y 2.
 
 \section{Síntesis, indicadores y figuras}
 
-Matriz de conceptos con una fila por estudio.
+Matriz de conceptos con una fila por estudio. La unidad de síntesis es el trabajo: las publicaciones del mismo banco o modelo con datos solapados se agrupan. Se reportan los conteos por trabajo y por artículo.
+Se publica la matriz cruda con los scripts de F1 a F6, para que el lector pueda aplicar otros umbrales.
+No se prevé síntesis cuantitativa.
 \enquote{No reportado} es un valor explícito.
 Mapa por facetas: año, tipo de contribución, tipo de investigación, contexto y aplicación.
 Síntesis narrativa por concepto.
@@ -300,19 +373,23 @@ Síntesis narrativa por concepto.
 Los estudios con fluido puro no forman parte del corpus.
 La línea base de comparación se obtiene de dos fuentes.
 La primera es el caso de referencia con fluido puro dentro de cada estudio incluido (campo \texttt{caso\_referencia}).
-La segunda son los rangos de desempeño con fluidos puros que informan las revisiones de baterías de Carnot de la fase 0.
+La segunda son los rangos de desempeño con fluidos puros que informan las revisiones de baterías de Carnot de la fase 0. Estos rangos son contexto citado, no una comparación ni una tasación. No entran en los conteos de F1 a F6 ni en las figuras V3 y V4.
 
 \paragraph{Indicadores de frontera.} Umbrales fijados antes de ver los datos.
 \begin{description}
   \item[F1 Vacíos.] Celda concepto por contexto con a lo sumo un estudio, cuando el concepto tiene al menos cinco estudios en otro contexto. SP3 y SP4 aportan el contexto de comparación.
-  \item[F2 Frentes activos.] Concepto con al menos el doble de estudios en los últimos tres años que en los tres anteriores, y al menos cinco estudios.
+  \item[F2 Frentes activos.] Concepto con al menos el doble de estudios en los últimos tres años que en los tres anteriores, y al menos cinco estudios. El periodo se ancla en la fecha de búsqueda y se declara el sesgo por retraso de indexación.
   \item[F3 Inmadurez.] Concepto con al menos cinco estudios y más de la mitad con bandera 3 o 4.
-  \item[F4 Laboratorio e industria.] Concepto con al menos cuatro estudios de simulación por cada estudio con datos medidos.
+  \item[F4 Madurez experimental.] Concepto con al menos diez estudios y al menos cuatro de simulación por cada uno con datos medidos. Se reportan los dos conteos, no solo la razón.
   \item[F5 Fragmentación.] Solo si el corpus tiene al menos 50 estudios. Red de co-citación con contraste de acoplamiento bibliográfico. Si no, se marca no evaluable.
-  \item[F6 Obsolescencia.] Concepto cuya mediana de antigüedad supera los ocho años sin estudios en los últimos 24 meses.
+  \item[F6 Obsolescencia.] Concepto con al menos diez estudios, cuya mediana de antigüedad supera los ocho años sin estudios en los últimos 24 meses. Se interpreta junto con F2.
 \end{description}
 
-\paragraph{Figuras.} Mínimo del perfil: V1 (flujo PRISMA), V2 (matriz de conceptos), V3 (mapa de evidencia y vacíos) y V4 (series temporales por concepto). V5 si F5 es evaluable. Todas se generan desde la matriz con scripts guardados en \texttt{05a\_visualizacion/}.
+\paragraph{Análisis de sensibilidad.} Se repiten F1 a F6 excluyendo, por separado, las actas de congresos, los preprints, los estudios extraídos con traducción automática y los estudios con deslizamiento calculado por la revisión. Se reporta si cambia alguna conclusión.
+
+\paragraph{Evaluaciones que no se hacen.} No se evalúa riesgo de sesgo por estudio, sesgo de publicación ni certeza de la evidencia con GRADE. Son propios de revisiones comparativas y no corresponden a un mapa (JBI). La bandera de madurez cumple la función de describir la evidencia.
+
+\paragraph{Figuras.} Mínimo del perfil: V1 (flujo PRISMA, uno por subpregunta y uno consolidado), V2 (matriz de conceptos), V3 (mapa de evidencia y vacíos) y V4 (series temporales por concepto). V5 si F5 es evaluable. Todas se generan desde la matriz con scripts guardados en \texttt{05a\_visualizacion/}.
 
 \section{Snowballing}
 \label{sec:snow}
@@ -325,8 +402,8 @@ Es probable que el núcleo tenga tercios vacíos, porque es emergente.
 
 \section{Calibraciones}
 
-Se usan los valores por defecto del §0.4 del marco: recall del conjunto de control $\geq 0{,}90$, $\kappa \geq 0{,}60$, saturación del 5\,\%, piloto de bandera del 80\,\% y corpus mínimo de 50 para F5.
-Sin desviaciones.
+Se usan los valores por defecto del §0.4 del marco: recall del conjunto de control $\geq 0{,}90$, saturación del 5\,\%, piloto de bandera del 80\,\% y corpus mínimo de 50 para F5.
+Una desviación, justificada a priori: $\kappa \geq 0{,}80$ para la decisión de incluir o excluir, porque el primer cribado lo hace un modelo de lenguaje sin cribado humano completo. Para la subpregunta y las categorías se mantiene $\kappa \geq 0{,}60$.
 
 \section{Esfuerzo estimado}
 
@@ -344,9 +421,11 @@ Las brechas solo se afirman con referencia a celdas de la matriz.
 \section{Limitaciones previstas y actualización}
 
 \begin{itemize}
-  \item Revisión unipersonal con cribado y extracción asistidos por inteligencia artificial, verificados por muestras.
+  \item Revisión unipersonal. El cribado y la extracción los hace un modelo de lenguaje y los verifica otro. No hay verificación humana a ciegas; el investigador adjudica los desacuerdos.
   \item PRESS sin especialista en información humano (sección 7).
-  \item Cobertura de ESCI en Web of Science solo desde 2021.
+  \item Cobertura de ESCI en Web of Science, según la verificación pendiente.
+  \item Sin búsqueda en bases chinas. Se estima la proporción de estudios de instituciones chinas.
+  \item Los estudios experimentales de bombas de calor hasta 2024 dependen de la cobertura de \textcite{F0-166}, que no declara su corpus.
   \item SP3 depende de la cobertura de las revisiones especializadas para los estudios anteriores al año de corte.
   \item Consulta a expertos oportunista, no formal.
   \item La literatura clásica de transferencia de calor de mezclas, anterior a las bases o no indexada, entra como marco conceptual y no como corpus.
@@ -375,8 +454,54 @@ Detalle en \texttt{02\_cribado/piloto\_criterios\_2/}\allowbreak\texttt{informe\
 El detalle está en \texttt{04\_extraccion/piloto/}\allowbreak\texttt{informe\_piloto\_formulario.md}.
 
 \appendix
-\section{Ecuación preliminar de Scopus (SP1 y SP2)}
+\section{Prueba de volumen en Scopus}
+\label{sec:conteos}
+
+Las nueve consultas completas están en la carpeta \texttt{01\_busqueda/F1\_conteos/}, archivo \texttt{consultas\_conteo\_scopus.md}. Son versiones de trabajo de los bloques B1 a B5 y se refinan en la fase 2.
+
+\begin{center}
+\begin{tabular}{@{}l l r@{}}
+\toprule
+Consulta & Qué mide & Registros \\
+\midrule
+C1 & B1 (mezcla zeotrópica) & \pendiente{} \\
+C2 & B2 (almacenamiento térmico) & \pendiente{} \\
+C3 & SP1: B1 AND B2 & \pendiente{} \\
+C4 & SP1 con precisión: B1 AND B2 AND B3 & \pendiente{} \\
+C5 & SP4: B1 AND B3 AND B4 & \pendiente{} \\
+C6 & SP4 desde 2025 & \pendiente{} \\
+C7 & SP3 primarios, todos los años & \pendiente{} \\
+C8 & SP3 primarios desde 2021 (ilustrativo) & \pendiente{} \\
+C9 & SP3 revisiones & \pendiente{} \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\section{Filtro de revisión de la fase 0}
+\label{sec:filtro}
+
+Se usa en SP3 para recuperar revisiones (sintaxis de Scopus).
+
+\begin{verbatim}
+DOCTYPE ( re )
+OR TITLE ( review OR overview OR "state of the art"
+   OR "state-of-the-art" OR survey OR "systematic mapping"
+   OR "scoping review" OR "meta-analys*" OR bibliometric*
+   OR "research progress" OR "recent progress"
+   OR "recent advances" OR "recent developments" )
+OR AUTHKEY ( review* OR "state of the art"
+   OR "state-of-the-art" OR bibliometric* )
+OR ABS ( "this review" OR "this paper reviews"
+   OR "this article reviews" OR "this work reviews"
+   OR "we review" OR "literature review"
+   OR "comprehensive review" OR "critical review"
+   OR "systematic review" OR "scoping review" )
+\end{verbatim}
+
+\section{Ecuación preliminar de Scopus (SP1 y SP2), versión 1.0}
 \label{sec:ecuacion}
+
+Se conserva como registro. La versión de trabajo vigente está en el anexo~\ref{sec:conteos}.
 
 Versión preliminar.
 Se ajusta en la fase 2 con la cosecha de términos del conjunto de control.
