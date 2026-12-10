@@ -8,7 +8,7 @@
 \title{Protocolo de revisión de alcance\\[2pt]
 \large Mezclas zeotrópicas en almacenamiento térmico\\ y en bombas de calor y ciclos Rankine orgánicos}
 \author{Jesús García\\\small Universidad Austral de Chile}
-\date{Borrador v0.4 · 10 de diciembre de 2026 · previo al registro}
+\date{Borrador v0.5 · 10 de diciembre de 2026 · previo al registro}
 
 \begin{document}
 \maketitle
@@ -69,40 +69,73 @@ La propuesta no limita el alcance.
 \begin{description}
   \item[SP1 · Mapa del núcleo.] ¿Qué sistemas de almacenamiento térmico con mezclas zeotrópicas se han estudiado? Interesan las configuraciones, las mezclas, los medios de almacenamiento, los rangos de temperatura, los métodos, los indicadores y el grado de validación.
   \item[SP2 · Transferencia de calor en aplicación.] En los estudios de SP1, ¿cómo se modela o se mide la transferencia de calor de la mezcla en los intercambiadores de carga y descarga?
-  \item[SP3 · Transferencia de calor fundamental.] ¿Qué modelos y bases de datos experimentales existen para la ebullición y la condensación de mezclas zeotrópicas? ¿Para qué rango de deslizamiento se validaron? Se responde desde revisiones especializadas, sin buscar cada estudio primario.
+  \item[SP3 · Transferencia de calor fundamental.] ¿Qué modelos y bases de datos experimentales existen para la ebullición y la condensación de mezclas zeotrópicas? ¿Para qué rango de deslizamiento se validaron? Se responde desde revisiones especializadas, complementadas con los estudios primarios publicados después de la revisión más reciente de cada fenómeno.
   \item[SP4 · Estudios experimentales de ciclos.] ¿Qué estudios experimentales de bombas de calor y ORC con mezclas zeotrópicas existen, en cualquier aplicación? Interesan las mezclas, los deslizamientos, las temperaturas, el control de composición y los indicadores.
 \end{description}
 
 \paragraph{Prueba de acotamiento.}
 La respuesta de cada subpregunta cabe en una tabla o un mapa finito.
 SP2 es un subconjunto de SP1.
-SP3 tiene como corpus revisiones, del orden de decenas.
+SP3 tiene como corpus revisiones, del orden de decenas, y los estudios primarios posteriores a la revisión más reciente, acotados por fecha.
 SP4 es el riesgo de crecimiento, porque en refrigeración hay muchos ensayos con mezclas.
 Si el corpus total supera unos 500 estudios después del cribado, SP4 se separa como sub-corpus o se acota por aplicación, como enmienda fechada (caso borde B.6).
 
 \section{Criterios de elegibilidad}
 
-\subsection{Inclusión}
+\subsection{Árbol de decisión}
 
+Los criterios se aplican como preguntas en orden.
+La subpregunta se asigna al final y no se elige al comienzo.
+Esta forma reemplaza a la versión 0.4, que no superó el piloto de criterios (sección~\ref{sec:pilotos}).
+
+\begin{enumerate}
+  \item \textbf{¿Es una revisión de literatura?}
+  Si trata la transferencia de calor o la caída de presión en cambio de fase de mezclas, se incluye en SP3.
+  Si trata otro tema, se excluye con E1 y se guarda para el snowballing y la prueba 5.
+  \item \textbf{¿Es un estudio primario de transferencia de calor o caída de presión en cambio de fase de mezclas zeotrópicas, con datos medidos o con un modelo de coeficiente local?}
+  Si se publicó después del año de corte de su fenómeno (ver abajo), se incluye en SP3.
+  Si se publicó antes, se excluye con E4.
+  \item \textbf{¿Al menos un caso usa una mezcla zeotrópica como fluido de trabajo de un ciclo de compresión de vapor o de potencia?}
+  Si todos los fluidos son puros, azeotrópicos, pares de absorción o la mezcla es solo fluido secundario, se excluye con E2.
+  Si el resumen no informa el fluido, se sigue a la pregunta 4 por la regla de duda.
+  \item \textbf{¿El sistema tiene almacenamiento térmico conectado al ciclo con mezcla, en la carga, la descarga o ambas?}
+  Si sí, se incluye en SP1. Los estudios de SP1 también responden SP2.
+  \item \textbf{¿Es una bomba de calor o un ORC con datos medidos en un banco de ensayo o una instalación?}
+  Si sí, se incluye en SP4. Los estudios solo simulados o teóricos no entran.
+  \item Si ninguna respuesta lleva a una inclusión, se excluye con E4.
+\end{enumerate}
+
+\paragraph{Año de corte de SP3.}
+Se fija por separado para la ebullición y para la condensación.
+Es el año de búsqueda declarado por la revisión especializada más reciente incluida en SP3 para ese fenómeno.
+Si la revisión no declara fecha de búsqueda, se usa su año de publicación menos uno.
+El año de corte se registra en \texttt{registro\_decisiones.md} al terminar el cribado de las revisiones de SP3 y antes de cribar los estudios primarios.
+
+\paragraph{Tipo de documento.} Estudios en revista o en actas con revisión por pares.
+Las ecuaciones incluyen mezclas con amoníaco y agua en ciclos de potencia, como Kalina o ZeoPTES.
+
+\subsection{Códigos de exclusión}
+
+Cada exclusión lleva exactamente un código.
+Se asigna el primer código del orden que se cumple con certeza.
 \begin{description}
-  \item[I1 · Tipo de documento.] SP1, SP2 y SP4: estudio primario en revista o actas con revisión por pares. SP3: revisión de literatura sobre transferencia de calor o caída de presión en cambio de fase de mezclas.
-  \item[I2 · Fluido.] Al menos un caso usa una mezcla zeotrópica como fluido de trabajo de un ciclo de compresión de vapor o de potencia. Incluye mezclas con amoníaco y agua en ciclos de potencia, como Kalina o ZeoPTES.
-  \item[I3 · Contexto, SP1 y SP2.] El sistema incluye almacenamiento térmico conectado al ciclo con mezcla, en la carga, la descarga o ambas.
-  \item[I4 · Contexto, SP4.] Bomba de calor u ORC con mezcla, con datos medidos en un banco de ensayo o en una instalación.
-\end{description}
-
-\subsection{Exclusión}
-
-Cada exclusión a texto completo lleva exactamente un código, aplicado en este orden.
-\begin{description}
-  \item[E1 · Tipo de documento.] Editorial, fe de erratas, resumen de congreso sin texto completo, o revisión en SP1, SP2 y SP4. Las revisiones excluidas por E1 se usan para el snowballing y para la prueba 5.
+  \item[E1 · Tipo de documento.] Editorial, fe de erratas, resumen de congreso sin texto completo, o revisión que no trata transferencia de calor ni caída de presión de mezclas.
   \item[E2 · No es mezcla zeotrópica de trabajo.] Fluido puro, mezcla azeotrópica, par de absorción (solución y absorbente en ciclos de absorción) o mezcla usada solo como fluido secundario.
-  \item[E3 · Deslizamiento despreciable.] Mezcla casi azeotrópica (deslizamiento menor a 1~K) tratada como fluido puro, sin análisis de efectos de mezcla.
-  \item[E4 · Fuera de contexto.] No hay almacenamiento térmico conectado al ciclo (SP1) ni datos experimentales de bomba de calor u ORC (SP4).
+  \item[E3 · Deslizamiento despreciable.] Mezcla casi azeotrópica con deslizamiento menor a 1~K, tratada como fluido puro y sin análisis de efectos de mezcla. Solo se aplica a texto completo, cuando el deslizamiento es conocido.
+  \item[E4 · Fuera de contexto.] Sin almacenamiento térmico conectado y sin datos medidos de bomba de calor u ORC. También los estudios primarios de transferencia de calor anteriores al año de corte.
   \item[E5 · Sin texto completo.] No se obtuvo tras búsqueda en bases, repositorios y solicitud a autores. Se lista como no recuperado.
 \end{description}
 
 \paragraph{Regla de duda.} Ante duda en título y resumen, se incluye para lectura a texto completo.
+En particular, se incluye todo estudio con almacenamiento térmico cuyo resumen no informa el fluido.
+
+\paragraph{Cómo reconocer el fluido.}
+\begin{itemize}
+  \item Un compuesto nombrado solo, como buteno, n-pentano, R1233zd(E) o R245fa, es un fluido puro.
+  \item Dos o más compuestos con barra o con fracciones, como R245fa/R123 o 0,7/0,3, forman una mezcla.
+  \item Los refrigerantes de la serie R4xx, como R407C o R454C, son mezclas zeotrópicas. Los de la serie R5xx son azeotrópicos.
+  \item Un nombre comercial no identificable, como BY-5 o HG-1, se incluye por la regla de duda.
+\end{itemize}
 
 \subsection{Ventana e idiomas}
 
@@ -136,7 +169,8 @@ Cada bloque une sinónimos con OR.
 
 \begin{itemize}
   \item SP1 y SP2: B1 AND B2. Se agrega B3 solo si el volumen lo exige y el recall no cae.
-  \item SP3: B1 AND B5 AND filtro de revisión, el mismo de la fase 0.
+  \item SP3, revisiones: B1 AND B5 AND filtro de revisión, el mismo de la fase 0.
+  \item SP3, estudios primarios: B1 AND B5, limitada a los años posteriores al año de corte de cada fenómeno.
   \item SP4: B1 AND B3 AND B4.
 \end{itemize}
 
@@ -252,6 +286,12 @@ Matriz de conceptos con una fila por estudio.
 Mapa por facetas: año, tipo de contribución, tipo de investigación, contexto y aplicación.
 Síntesis narrativa por concepto.
 
+\paragraph{Línea base con fluidos puros.}
+Los estudios con fluido puro no forman parte del corpus.
+La línea base de comparación se obtiene de dos fuentes.
+La primera es el caso de referencia con fluido puro dentro de cada estudio incluido (campo \texttt{caso\_referencia}).
+La segunda son los rangos de desempeño con fluidos puros que informan las revisiones de baterías de Carnot de la fase 0.
+
 \paragraph{Indicadores de frontera.} Umbrales fijados antes de ver los datos.
 \begin{description}
   \item[F1 Vacíos.] Celda concepto por contexto con a lo sumo un estudio, cuando el concepto tiene al menos cinco estudios en otro contexto. SP3 y SP4 aportan el contexto de comparación.
@@ -297,13 +337,27 @@ Las brechas solo se afirman con referencia a celdas de la matriz.
   \item Revisión unipersonal con cribado y extracción asistidos por inteligencia artificial, verificados por muestras.
   \item PRESS sin especialista en información humano (sección 7).
   \item Cobertura de ESCI en Web of Science solo desde 2021.
-  \item SP3 depende de la cobertura de las revisiones especializadas.
+  \item SP3 depende de la cobertura de las revisiones especializadas para los estudios anteriores al año de corte.
   \item Consulta a expertos oportunista, no formal.
   \item La literatura clásica de transferencia de calor de mezclas, anterior a las bases o no indexada, entra como marco conceptual y no como corpus.
 \end{itemize}
 Re-búsqueda a los 24 meses de la búsqueda definitiva.
 Registro en OSF con embargo al cerrar la compuerta G1.
 Al cerrar la revisión se depositarán en OSF el protocolo, las enmiendas, los registros de búsqueda, las decisiones de cribado, la matriz y los scripts, según las prácticas de transparencia recomendadas para la investigación en energía \parencite{Huebner2021Improving}.
+
+\section{Pilotos}
+\label{sec:pilotos}
+
+\paragraph{Piloto de criterios 1.} Diez estudios de la colección inicial sorteados por estratos, evaluados a ciegas por el investigador y por el asistente con los criterios v0.4.
+El acuerdo en incluir o excluir fue de 4 en 10, con cinco dudas declaradas.
+El desacuerdo fue sistemático: elegir la subpregunta al comienzo confundía, y no se veían los requisitos de datos medidos ni de fluido.
+Se reescribieron los criterios como árbol de decisión (v0.5).
+Detalle en \texttt{02\_cribado/piloto\_criterios/}\allowbreak\texttt{informe\_piloto\_criterios.md}.
+
+\paragraph{Piloto de criterios 2.} \pendiente{con diez estudios distintos y los criterios v0.5.}
+
+\paragraph{Piloto del formulario de extracción.} Cinco estudios completos.
+El detalle está en \texttt{04\_extraccion/piloto/}\allowbreak\texttt{informe\_piloto\_formulario.md}.
 
 \appendix
 \section{Ecuación preliminar de Scopus (SP1 y SP2)}
