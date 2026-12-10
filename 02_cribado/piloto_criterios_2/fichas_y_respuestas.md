@@ -49,16 +49,16 @@ Responda las preguntas **en orden** y **deténgase en la primera que decide**.
 
 ### Respuestas Q01
 
-1. ¿Revisión? `[ ]` no → 2 · `[ ]` sí, de transferencia de calor → **SP3** · `[ ]` sí, de otro tema → **E1**
-2. ¿Estudio de transferencia de calor de mezclas? `[ ]` no → 3 · `[ ]` sí, desde 2021 → **SP3** · `[ ]` sí, hasta 2020 → **E4**
-3. ¿Mezcla zeotrópica de trabajo? `[ ]` sí → 4 · `[ ]` el resumen no lo dice → 4 · `[ ]` no → **E2**
-4. ¿Almacenamiento térmico conectado? `[ ]` sí → **SP1** · `[ ]` no → 5
-5. ¿Bomba de calor u ORC con datos medidos? `[ ]` sí → **SP4** · `[ ]` no → **E4**
+1. ¿Revisión? `[]` no → 2 · `[]` sí, de transferencia de calor → **SP3** · `[x]` sí, de otro tema → **E1**
+2. ¿Estudio de transferencia de calor de mezclas? `[x]` no → 3 · `[ ]` sí, desde 2021 → **SP3** · `[ ]` sí, hasta 2020 → **E4**
+3. ¿Mezcla zeotrópica de trabajo? `[x]` sí → 4 · `[ ]` el resumen no lo dice → 4 · `[ ]` no → **E2**
+4. ¿Almacenamiento térmico conectado? `[ ]` sí → **SP1** · `[x]` no → 5
+5. ¿Bomba de calor u ORC con datos medidos? `[ ]` sí → **SP4** · `[x]` no → **E4**
 
 - **Resultado:** 
-- **¿Tuvo duda?** `[ ]` no · `[ ]` sí
+- **¿Tuvo duda?** `[ ]` no · `[x]` sí
 - **Comentario:** 
-
+No dice formalmente que es una revisión pero sí dice que discute todos los artículos en el tema, eso me genera duda
 
 ---
 
@@ -74,14 +74,14 @@ Responda las preguntas **en orden** y **deténgase en la primera que decide**.
 
 ### Respuestas Q02
 
-1. ¿Revisión? `[ ]` no → 2 · `[ ]` sí, de transferencia de calor → **SP3** · `[ ]` sí, de otro tema → **E1**
-2. ¿Estudio de transferencia de calor de mezclas? `[ ]` no → 3 · `[ ]` sí, desde 2021 → **SP3** · `[ ]` sí, hasta 2020 → **E4**
-3. ¿Mezcla zeotrópica de trabajo? `[ ]` sí → 4 · `[ ]` el resumen no lo dice → 4 · `[ ]` no → **E2**
-4. ¿Almacenamiento térmico conectado? `[ ]` sí → **SP1** · `[ ]` no → 5
-5. ¿Bomba de calor u ORC con datos medidos? `[ ]` sí → **SP4** · `[ ]` no → **E4**
+1. ¿Revisión? `[x]` no → 2 · `[ ]` sí, de transferencia de calor → **SP3** · `[ ]` sí, de otro tema → **E1**
+2. ¿Estudio de transferencia de calor de mezclas? `[x]` no → 3 · `[ ]` sí, desde 2021 → **SP3** · `[ ]` sí, hasta 2020 → **E4**
+3. ¿Mezcla zeotrópica de trabajo? `[x]` sí → 4 · `[ ]` el resumen no lo dice → 4 · `[ ]` no → **E2**
+4. ¿Almacenamiento térmico conectado? `[ ]` sí → **SP1** · `[x]` no → 5
+5. ¿Bomba de calor u ORC con datos medidos? `[ ]` sí → **SP4** · `[x]` no → **E4**
 
 - **Resultado:** 
-- **¿Tuvo duda?** `[ ]` no · `[ ]` sí
+- **¿Tuvo duda?** `[x]` no · `[ ]` sí
 - **Comentario:** 
 
 
@@ -99,10 +99,10 @@ Responda las preguntas **en orden** y **deténgase en la primera que decide**.
 
 ### Respuestas Q03
 
-1. ¿Revisión? `[ ]` no → 2 · `[ ]` sí, de transferencia de calor → **SP3** · `[ ]` sí, de otro tema → **E1**
-2. ¿Estudio de transferencia de calor de mezclas? `[ ]` no → 3 · `[ ]` sí, desde 2021 → **SP3** · `[ ]` sí, hasta 2020 → **E4**
-3. ¿Mezcla zeotrópica de trabajo? `[ ]` sí → 4 · `[ ]` el resumen no lo dice → 4 · `[ ]` no → **E2**
-4. ¿Almacenamiento térmico conectado? `[ ]` sí → **SP1** · `[ ]` no → 5
+1. ¿Revisión? `[x]` no → 2 · `[ ]` sí, de transferencia de calor → **SP3** · `[ ]` sí, de otro tema → **E1**
+2. ¿Estudio de transferencia de calor de mezclas? `[x]` no → 3 · `[ ]` sí, desde 2021 → **SP3** · `[ ]` sí, hasta 2020 → **E4**
+3. ¿Mezcla zeotrópica de trabajo? `[x]` sí → 4 · `[ ]` el resumen no lo dice → 4 · `[ ]` no → **E2**
+4. ¿Almacenamiento térmico conectado? `[x]` sí → **SP1** · `[ ]` no → 5
 5. ¿Bomba de calor u ORC con datos medidos? `[ ]` sí → **SP4** · `[ ]` no → **E4**
 
 - **Resultado:** 
@@ -124,14 +124,14 @@ Responda las preguntas **en orden** y **deténgase en la primera que decide**.
 
 ### Respuestas Q04
 
-1. ¿Revisión? `[ ]` no → 2 · `[ ]` sí, de transferencia de calor → **SP3** · `[ ]` sí, de otro tema → **E1**
-2. ¿Estudio de transferencia de calor de mezclas? `[ ]` no → 3 · `[ ]` sí, desde 2021 → **SP3** · `[ ]` sí, hasta 2020 → **E4**
-3. ¿Mezcla zeotrópica de trabajo? `[ ]` sí → 4 · `[ ]` el resumen no lo dice → 4 · `[ ]` no → **E2**
-4. ¿Almacenamiento térmico conectado? `[ ]` sí → **SP1** · `[ ]` no → 5
-5. ¿Bomba de calor u ORC con datos medidos? `[ ]` sí → **SP4** · `[ ]` no → **E4**
+1. ¿Revisión? `[x]` no → 2 · `[ ]` sí, de transferencia de calor → **SP3** · `[ ]` sí, de otro tema → **E1**
+2. ¿Estudio de transferencia de calor de mezclas? `[x]` no → 3 · `[ ]` sí, desde 2021 → **SP3** · `[ ]` sí, hasta 2020 → **E4**
+3. ¿Mezcla zeotrópica de trabajo? `[x]` sí → 4 · `[ ]` el resumen no lo dice → 4 · `[ ]` no → **E2**
+4. ¿Almacenamiento térmico conectado? `[ ]` sí → **SP1** · `[x]` no → 5
+5. ¿Bomba de calor u ORC con datos medidos? `[x]` sí → **SP4** · `[ ]` no → **E4**
 
 - **Resultado:** 
-- **¿Tuvo duda?** `[ ]` no · `[ ]` sí
+- **¿Tuvo duda?** `[x]` no · `[ ]` sí
 - **Comentario:** 
 
 
@@ -149,14 +149,14 @@ Responda las preguntas **en orden** y **deténgase en la primera que decide**.
 
 ### Respuestas Q05
 
-1. ¿Revisión? `[ ]` no → 2 · `[ ]` sí, de transferencia de calor → **SP3** · `[ ]` sí, de otro tema → **E1**
-2. ¿Estudio de transferencia de calor de mezclas? `[ ]` no → 3 · `[ ]` sí, desde 2021 → **SP3** · `[ ]` sí, hasta 2020 → **E4**
-3. ¿Mezcla zeotrópica de trabajo? `[ ]` sí → 4 · `[ ]` el resumen no lo dice → 4 · `[ ]` no → **E2**
-4. ¿Almacenamiento térmico conectado? `[ ]` sí → **SP1** · `[ ]` no → 5
-5. ¿Bomba de calor u ORC con datos medidos? `[ ]` sí → **SP4** · `[ ]` no → **E4**
+1. ¿Revisión? `[x]` no → 2 · `[ ]` sí, de transferencia de calor → **SP3** · `[ ]` sí, de otro tema → **E1**
+2. ¿Estudio de transferencia de calor de mezclas? `[x]` no → 3 · `[ ]` sí, desde 2021 → **SP3** · `[ ]` sí, hasta 2020 → **E4**
+3. ¿Mezcla zeotrópica de trabajo? `[x]` sí → 4 · `[ ]` el resumen no lo dice → 4 · `[ ]` no → **E2**
+4. ¿Almacenamiento térmico conectado? `[ ]` sí → **SP1** · `[x]` no → 5
+5. ¿Bomba de calor u ORC con datos medidos? `[x]` sí → **SP4** · `[ ]` no → **E4**
 
 - **Resultado:** 
-- **¿Tuvo duda?** `[ ]` no · `[ ]` sí
+- **¿Tuvo duda?** `[x]` no · `[ ]` sí
 - **Comentario:** 
 
 
@@ -174,14 +174,14 @@ Responda las preguntas **en orden** y **deténgase en la primera que decide**.
 
 ### Respuestas Q06
 
-1. ¿Revisión? `[ ]` no → 2 · `[ ]` sí, de transferencia de calor → **SP3** · `[ ]` sí, de otro tema → **E1**
-2. ¿Estudio de transferencia de calor de mezclas? `[ ]` no → 3 · `[ ]` sí, desde 2021 → **SP3** · `[ ]` sí, hasta 2020 → **E4**
+1. ¿Revisión? `[x]` no → 2 · `[ ]` sí, de transferencia de calor → **SP3** · `[ ]` sí, de otro tema → **E1**
+2. ¿Estudio de transferencia de calor de mezclas? `[ ]` no → 3 · `[ ]` sí, desde 2021 → **SP3** · `[x]` sí, hasta 2020 → **E4**
 3. ¿Mezcla zeotrópica de trabajo? `[ ]` sí → 4 · `[ ]` el resumen no lo dice → 4 · `[ ]` no → **E2**
 4. ¿Almacenamiento térmico conectado? `[ ]` sí → **SP1** · `[ ]` no → 5
 5. ¿Bomba de calor u ORC con datos medidos? `[ ]` sí → **SP4** · `[ ]` no → **E4**
 
 - **Resultado:** 
-- **¿Tuvo duda?** `[ ]` no · `[ ]` sí
+- **¿Tuvo duda?** `[x]` no · `[ ]` sí
 - **Comentario:** 
 
 
@@ -199,16 +199,16 @@ Responda las preguntas **en orden** y **deténgase en la primera que decide**.
 
 ### Respuestas Q07
 
-1. ¿Revisión? `[ ]` no → 2 · `[ ]` sí, de transferencia de calor → **SP3** · `[ ]` sí, de otro tema → **E1**
-2. ¿Estudio de transferencia de calor de mezclas? `[ ]` no → 3 · `[ ]` sí, desde 2021 → **SP3** · `[ ]` sí, hasta 2020 → **E4**
-3. ¿Mezcla zeotrópica de trabajo? `[ ]` sí → 4 · `[ ]` el resumen no lo dice → 4 · `[ ]` no → **E2**
-4. ¿Almacenamiento térmico conectado? `[ ]` sí → **SP1** · `[ ]` no → 5
-5. ¿Bomba de calor u ORC con datos medidos? `[ ]` sí → **SP4** · `[ ]` no → **E4**
+1. ¿Revisión? `[x]` no → 2 · `[ ]` sí, de transferencia de calor → **SP3** · `[ ]` sí, de otro tema → **E1**
+2. ¿Estudio de transferencia de calor de mezclas? `[x]` no → 3 · `[ ]` sí, desde 2021 → **SP3** · `[ ]` sí, hasta 2020 → **E4**
+3. ¿Mezcla zeotrópica de trabajo? `[ ]` sí → 4 · `[x]` el resumen no lo dice → 4 · `[ ]` no → **E2**
+4. ¿Almacenamiento térmico conectado? `[ ]` sí → **SP1** · `[x]` no → 5
+5. ¿Bomba de calor u ORC con datos medidos? `[ ]` sí → **SP4** · `[x]` no → **E4**
 
 - **Resultado:** 
-- **¿Tuvo duda?** `[ ]` no · `[ ]` sí
+- **¿Tuvo duda?** `[ ]` no · `[x]` sí
 - **Comentario:** 
-
+no sé si esa mezcla de refrigerantes da como resultado una mezcla zeotrópica
 
 ---
 
@@ -224,14 +224,14 @@ Responda las preguntas **en orden** y **deténgase en la primera que decide**.
 
 ### Respuestas Q08
 
-1. ¿Revisión? `[ ]` no → 2 · `[ ]` sí, de transferencia de calor → **SP3** · `[ ]` sí, de otro tema → **E1**
-2. ¿Estudio de transferencia de calor de mezclas? `[ ]` no → 3 · `[ ]` sí, desde 2021 → **SP3** · `[ ]` sí, hasta 2020 → **E4**
-3. ¿Mezcla zeotrópica de trabajo? `[ ]` sí → 4 · `[ ]` el resumen no lo dice → 4 · `[ ]` no → **E2**
-4. ¿Almacenamiento térmico conectado? `[ ]` sí → **SP1** · `[ ]` no → 5
-5. ¿Bomba de calor u ORC con datos medidos? `[ ]` sí → **SP4** · `[ ]` no → **E4**
+1. ¿Revisión? `[x]` no → 2 · `[ ]` sí, de transferencia de calor → **SP3** · `[ ]` sí, de otro tema → **E1**
+2. ¿Estudio de transferencia de calor de mezclas? `[x]` no → 3 · `[ ]` sí, desde 2021 → **SP3** · `[ ]` sí, hasta 2020 → **E4**
+3. ¿Mezcla zeotrópica de trabajo? `[ ]` sí → 4 · `[ ]` el resumen no lo dice → 4 · `[x]` no → **E2**
+4. ¿Almacenamiento térmico conectado? `[]` sí → **SP1** · `[ ]` no → 5
+5. ¿Bomba de calor u ORC con datos medidos? `[ ]` sí → **SP4** · `[]` no → **E4**
 
 - **Resultado:** 
-- **¿Tuvo duda?** `[ ]` no · `[ ]` sí
+- **¿Tuvo duda?** `[x]` no · `[ ]` sí
 - **Comentario:** 
 
 
@@ -249,16 +249,16 @@ Responda las preguntas **en orden** y **deténgase en la primera que decide**.
 
 ### Respuestas Q09
 
-1. ¿Revisión? `[ ]` no → 2 · `[ ]` sí, de transferencia de calor → **SP3** · `[ ]` sí, de otro tema → **E1**
-2. ¿Estudio de transferencia de calor de mezclas? `[ ]` no → 3 · `[ ]` sí, desde 2021 → **SP3** · `[ ]` sí, hasta 2020 → **E4**
-3. ¿Mezcla zeotrópica de trabajo? `[ ]` sí → 4 · `[ ]` el resumen no lo dice → 4 · `[ ]` no → **E2**
-4. ¿Almacenamiento térmico conectado? `[ ]` sí → **SP1** · `[ ]` no → 5
+1. ¿Revisión? `[x]` no → 2 · `[ ]` sí, de transferencia de calor → **SP3** · `[ ]` sí, de otro tema → **E1**
+2. ¿Estudio de transferencia de calor de mezclas? `[x]` no → 3 · `[ ]` sí, desde 2021 → **SP3** · `[ ]` sí, hasta 2020 → **E4**
+3. ¿Mezcla zeotrópica de trabajo? `[ ]` sí → 4 · `[x]` el resumen no lo dice → 4 · `[]` no → **E2**
+4. ¿Almacenamiento térmico conectado? `[x]` sí → **SP1** · `[ ]` no → 5
 5. ¿Bomba de calor u ORC con datos medidos? `[ ]` sí → **SP4** · `[ ]` no → **E4**
 
 - **Resultado:** 
-- **¿Tuvo duda?** `[ ]` no · `[ ]` sí
+- **¿Tuvo duda?** `[ ]` no · `[x]` sí
 - **Comentario:** 
-
+no estoy seguro de que sea una mezcla zeotrópica
 
 ---
 
@@ -274,12 +274,12 @@ Responda las preguntas **en orden** y **deténgase en la primera que decide**.
 
 ### Respuestas Q10
 
-1. ¿Revisión? `[ ]` no → 2 · `[ ]` sí, de transferencia de calor → **SP3** · `[ ]` sí, de otro tema → **E1**
-2. ¿Estudio de transferencia de calor de mezclas? `[ ]` no → 3 · `[ ]` sí, desde 2021 → **SP3** · `[ ]` sí, hasta 2020 → **E4**
+1. ¿Revisión? `[x]` no → 2 · `[ ]` sí, de transferencia de calor → **SP3** · `[ ]` sí, de otro tema → **E1**
+2. ¿Estudio de transferencia de calor de mezclas? `[ ]` no → 3 · `[x]` sí, desde 2021 → **SP3** · `[ ]` sí, hasta 2020 → **E4**
 3. ¿Mezcla zeotrópica de trabajo? `[ ]` sí → 4 · `[ ]` el resumen no lo dice → 4 · `[ ]` no → **E2**
 4. ¿Almacenamiento térmico conectado? `[ ]` sí → **SP1** · `[ ]` no → 5
 5. ¿Bomba de calor u ORC con datos medidos? `[ ]` sí → **SP4** · `[ ]` no → **E4**
 
 - **Resultado:** 
-- **¿Tuvo duda?** `[ ]` no · `[ ]` sí
+- **¿Tuvo duda?** `[x]` no · `[ ]` sí
 - **Comentario:** 
