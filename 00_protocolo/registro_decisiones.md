@@ -35,6 +35,8 @@ Decisiones tomadas **antes** de la compuerta G1. Desde que el protocolo se regis
 | 2026-12-10 | Ciclos con mezclas solo simulados y sin almacenamiento quedan **fuera** | Decisión del investigador. Evita que el corpus crezca a cientos de estudios de selección de fluidos. |
 | 2026-12-10 | Estudios primarios de transferencia de calor o caída de presión de mezclas entran a SP3 solo si son **posteriores** al año de corte de su fenómeno (ebullición, condensación), fijado por la revisión especializada más reciente de SP3 | Decisión del investigador. Completa las revisiones sin rehacerlas. El año de corte se registra antes de cribar estudios primarios. |
 | 2026-12-10 | Línea base con fluidos puros desde el caso de referencia de cada estudio incluido y desde las revisiones de baterías de Carnot de F0, no incluyendo estudios con fluido puro | El investigador incluyó estudios con fluido puro en el piloto para tener línea base. Se resuelve sin cambiar la pregunta. |
+| 2026-12-10 | Formulario de extracción v0.2 con los once cambios del piloto: dos formularios (principal y SP3), campos `ubicacion_mezcla`, `integracion_termica`, `validacion`, `reconoce_limitacion_htc`, categorías P2 1a/1b y 8a/8b, reglas de una fila por estudio y de datos ausentes | Aprobado por el investigador. Detalle en `04_extraccion/diccionario_formulario.md`. |
+| 2026-12-10 | Piloto de criterios 2 con diez estudios nuevos (semilla 20261210), formato de árbol con casilleros en el mismo documento y año de corte provisional 2021 para SP3, solo para el piloto | Pedido del investigador: ver los criterios de forma más fácil al decidir. El año de corte definitivo se fija en F3. |
 
 ## Borrador de pregunta PCC (superado por el protocolo v0.2)
 

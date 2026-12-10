@@ -8,7 +8,7 @@
 \title{Protocolo de revisión de alcance\\[2pt]
 \large Mezclas zeotrópicas en almacenamiento térmico\\ y en bombas de calor y ciclos Rankine orgánicos}
 \author{Jesús García\\\small Universidad Austral de Chile}
-\date{Borrador v0.5 · 10 de diciembre de 2026 · previo al registro}
+\date{Borrador v0.6 · 10 de diciembre de 2026 · previo al registro}
 
 \begin{document}
 \maketitle
@@ -228,12 +228,19 @@ Si existen preprint y versión publicada, se conserva la publicada y el preprint
 \label{sec:conceptos}
 
 El formulario sigue la plantilla B.4 del marco y agrega columnas de conceptos.
-Se pilotea con 3 a 5 estudios completos antes del registro.
-La versión de trabajo está en \texttt{04\_extraccion/formulario\_extraccion.csv}.
+Se piloteó con cinco estudios completos (sección~\ref{sec:pilotos}). Esta es la versión 0.2, que aplica los cambios del piloto.
+Hay dos formularios: uno para SP1, SP2 y SP4 (\texttt{formulario\_extraccion.csv}) y uno reducido para SP3 (\texttt{formulario\_SP3.csv}), ambos en \texttt{04\_extraccion/}.
+Los valores permitidos y las reglas están en \texttt{04\_extraccion/diccionario\_formulario.md}.
+
+\paragraph{Reglas.} Una fila por estudio. Si compara varias configuraciones o mezclas, se listan todas y los indicadores se reportan para el mejor caso con mezcla y para el caso de referencia.
+Los datos ausentes se marcan como no reportado, no reportado pero calculable, o solo en figura o tabla.
+El deslizamiento que no se informa se calcula en la síntesis con REFPROP o CoolProp, como paso declarado.
 
 \subsection{Campos generales}
 
-ID, referencia, año, revista o congreso, subpregunta, tipo de contribución, tipo de investigación (simulación, experimental, mixto), configuración del sistema, mezcla y composición, deslizamiento en K, temperaturas de fuente, sumidero y almacenamiento, medio de almacenamiento, indicadores reportados, caso de referencia, fuente de propiedades, código o datos disponibles, bandera de madurez y notas.
+ID, referencia, año, revista o congreso, subpregunta, tipo de contribución, tipo de investigación (simulación, experimental, mixto), configuración del sistema, ubicación de la mezcla (bomba de calor, ciclo de potencia o ambos, con la composición en cada uno), mezcla y composición, deslizamiento en K, temperaturas de fuente, sumidero y almacenamiento, medio de almacenamiento, integración térmica, indicadores reportados, caso de referencia, tipo de validación (datos medidos propios, datos medidos de otros, otra simulación, ninguna), fuente de propiedades, código o datos disponibles, bandera de madurez y notas.
+
+\paragraph{Formulario de SP3.} Tipo de documento, fenómeno, geometría, método de búsqueda declarado y número de estudios (revisiones), modelos o correlaciones, categoría del modelo, fluidos y composiciones de los datos, condiciones de los datos, rango de deslizamiento y si es reportado o calculado, desempeño de las correlaciones y vacíos declarados.
 
 \subsection{Columnas de conceptos}
 
@@ -244,7 +251,7 @@ ID, referencia, año, revista o congreso, subpregunta, tipo de contribución, ti
 \endhead
 \multicolumn{3}{@{}l}{\textit{Hipótesis de la propuesta Fondecyt}} \\
 P1 & Validación experimental & Tipo de investigación y supuestos del modelo (intercambiador ideal, caída de presión, eficiencias isentrópicas fijas). \\
-P2 & Transferencia de calor & Modelo usado, en una de ocho categorías: (1) no calcula el coeficiente; (2) correlación de fluido puro; (3) corrección por mezcla en ebullición; (4) método de equilibrio; (5) modelo de película con transferencia de masa; (6) correlación propia; (7) simulación detallada; (8) medición. En SP3, rango de deslizamiento de los datos de ajuste. \\
+P2 & Transferencia de calor & Modelo usado: (1a) pinch fijo; (1b) U o UA fijo; (2) correlación de fluido puro; (3) corrección por mezcla en ebullición; (4) método de equilibrio; (5) modelo de película con transferencia de masa; (6) correlación propia; (7) simulación detallada; (8a) medición local; (8b) medición global. Además, si el estudio reconoce la limitación del coeficiente de mezclas. En SP3, rango de deslizamiento de los datos de ajuste. \\
 P3 & Ajuste y control de composición & Si hay ajuste, método (separación de líquido, tanque flash, otro), escala y si es simulado o demostrado. \\
 P4 & Confiabilidad & Horas o ciclos de operación, cambio de composición, aceite, sellos, estabilidad química. \\
 P5 & Trilema & Indicadores reportados (ida y vuelta, densidad de almacenamiento, aprovechamiento de la fuente, costo) y si hay optimización multiobjetivo. \\
@@ -354,9 +361,9 @@ El desacuerdo fue sistemático: elegir la subpregunta al comienzo confundía, y 
 Se reescribieron los criterios como árbol de decisión (v0.5).
 Detalle en \texttt{02\_cribado/piloto\_criterios/}\allowbreak\texttt{informe\_piloto\_criterios.md}.
 
-\paragraph{Piloto de criterios 2.} \pendiente{con diez estudios distintos y los criterios v0.5.}
+\paragraph{Piloto de criterios 2.} Diez estudios distintos, con los criterios v0.5 y un año de corte provisional (2021) para SP3. \pendiente{resultado.}
 
-\paragraph{Piloto del formulario de extracción.} Cinco estudios completos.
+\paragraph{Piloto del formulario de extracción.} Cinco estudios completos. Se detectaron once problemas, todos aplicados en la versión 0.2.
 El detalle está en \texttt{04\_extraccion/piloto/}\allowbreak\texttt{informe\_piloto\_formulario.md}.
 
 \appendix
