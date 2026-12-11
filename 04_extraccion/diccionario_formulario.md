@@ -1,6 +1,6 @@
-# Diccionario del formulario de extracción · v0.2
+# Diccionario del formulario de extracción · v0.3
 
-Versión 0.2 del 10 de diciembre de 2026. Aplica los once cambios del piloto del formulario (`piloto/informe_piloto_formulario.md`).
+Versión 0.3 del 11 de diciembre de 2026 (protocolo v1.3): dos campos de deslizamiento y campo `cubierto_por_revision` en SP3. La versión 0.2 del 10 de diciembre de 2026 Aplica los once cambios del piloto del formulario (`piloto/informe_piloto_formulario.md`).
 La versión 0.1 queda en el historial de git.
 
 Hay dos formularios:
@@ -15,7 +15,8 @@ Hay dos formularios:
    - `no reportado (calculable)`: no lo da, pero se puede calcular con REFPROP o CoolProp a partir de la mezcla, la composición y la presión;
    - `no reportado en texto (ver figura N)` o `(ver tabla N)`: el dato solo está en una figura o tabla extensa. No se leen valores de figuras sin marcarlos;
    - `n.a.`: no aplica a ese estudio.
-3. **Deslizamiento calculado.** Cuando el deslizamiento es calculable, se calcula en la síntesis como paso declarado, con la fuente de propiedades indicada. Nunca se mezcla en la misma columna un valor reportado con uno calculado sin marcarlo.
+3. **Deslizamiento en dos campos.** `deslizamiento_evap_K` y `deslizamiento_cond_K`, a la presión de evaporación y de condensación. Si el estudio solo informa uno, el otro queda `no reportado`.
+4. **Deslizamiento calculado.** Cuando el deslizamiento es calculable, se calcula en la síntesis como paso declarado, con la fuente de propiedades indicada. Nunca se mezcla en la misma columna un valor reportado con uno calculado sin marcarlo.
 
 ## Formulario principal (SP1, SP2, SP4)
 
@@ -63,3 +64,4 @@ Un estudio puede tener más de un código (ej. `1a; 1b` si usa pinch fijo para e
 | `origen_deslizamiento` | `reportado` o `calculado (fuente de propiedades)` |
 | `desempeno_correlaciones` | error medio que informa el estudio, si lo hay |
 | `vacios_declarados` | vacíos que declaran los autores |
+| `cubierto_por_revision` | Solo estudios primarios. ID de la revisión de SP3 que ya lo cubre, o `no`. Se usa si no hay año de corte (C8 < 800) |

@@ -1,5 +1,5 @@
 # FICHA — Marco ESR-Ingeniería v1.3 (diseño congelado)
-# Estado: v1.0 (2026-12-10). G0 aprobada; protocolo listo para registro (G1 pendiente del DOI). Se cierra en la compuerta G1, antes de ejecutar la búsqueda.
+# Estado: v1.3 (2026-12-11). G0 aprobada; protocolo listo para registro (G1 pendiente de conteos, ESCI y DOI). Se cierra en la compuerta G1, antes de ejecutar la búsqueda.
 # Los valores marcados PENDIENTE (conjunto de control y snowballing) se fijan en la fase 2. Cambios después de G1 = enmienda en 07_enmiendas.md.
 
 tema:            Mezclas zeotrópicas en sistemas de almacenamiento térmico
