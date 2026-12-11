@@ -55,6 +55,7 @@ Decisiones tomadas **antes** de la compuerta G1. Desde que el protocolo se regis
 | 2026-12-11 | Criterio estricto de P2 fundamental con rango 278–493 K y hasta 40 bar, tomado de las condiciones de diseño de la propuesta Fondecyt | Aceptado por el investigador. Fijado antes de la extracción. |
 | 2026-12-11 | Traducción automática de textos completos con Claude, en la sesión aislada de extracción, con versión registrada | Aceptado por el investigador. |
 | 2026-12-11 | Año de corte de SP3 decidido por conteo: si C8 < 800 registros, sin corte y campo `cubierto_por_revision`; si no, corte por fenómeno | Aceptado por el investigador. |
+| 2026-12-11 | ESCI en WoS cubre solo desde 2021 por la suscripción de la UACh (menú de ediciones verificado por el investigador); se declara como limitación y se compensa con Scopus | El selector de años filtra la búsqueda pero no amplía lo contratado. |
 
 ## Borrador de pregunta PCC (superado por el protocolo v0.2)
 

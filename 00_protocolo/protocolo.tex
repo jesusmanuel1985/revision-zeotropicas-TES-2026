@@ -175,7 +175,7 @@ En particular, se incluye todo estudio con almacenamiento térmico cuyo resumen 
 \subsection{Ventana e idiomas}
 
 \begin{description}
-  \item[Ventana.] Desde el inicio de cada base hasta la fecha de búsqueda. El núcleo es emergente y los estudios experimentales de SP4 incluyen trabajos antiguos. En Web of Science el índice ESCI aparece desde 2021 en la suscripción de la UACh. \pendiente{verificar si es límite de la suscripción o de la interfaz.} Si es de la suscripción, se declara como limitación y se compensa con Scopus.
+  \item[Ventana.] Desde el inicio de cada base hasta la fecha de búsqueda. El núcleo es emergente y los estudios experimentales de SP4 incluyen trabajos antiguos. En Web of Science, la suscripción de la UACh cubre ESCI solo desde 2021; los demás índices cubren desde 1975 (SCI-EXPANDED, SSCI, AHCI) o 1990 (CPCI-S, CPCI-SSH). Se verificó en el menú de ediciones el 11 de diciembre de 2026. Se declara como limitación y se compensa con Scopus.
   \item[Idiomas.] La búsqueda no filtra por idioma, pero exigir resumen en inglés es un filtro de idioma y se declara como tal (código E8). Su efecto esperado es pequeño, porque Scopus y Web of Science exigen resumen en inglés para indexar y las actas revisadas a mano son en inglés. La extracción de textos completos que no estén en inglés, español o portugués se hace con traducción automática por Claude, en la misma sesión aislada de extracción, con la versión registrada. Los textos traducidos se conservan y se marcan en la matriz.
 \end{description}
 
@@ -485,7 +485,7 @@ Las brechas solo se afirman con referencia a celdas de la matriz.
 \begin{itemize}
   \item Revisión unipersonal. El cribado y la extracción los hace un modelo de lenguaje. La verificación combina un segundo modelo en una muestra, adjudicación humana de desacuerdos, una muestra humana a ciegas de 40 decisiones concordantes y la lectura humana de todo SP1 y de lo publicado. Fuera de eso, los errores en que ambos modelos coinciden no se detectan.
   \item PRESS sin especialista en información humano (sección 7).
-  \item Cobertura de ESCI en Web of Science, según la verificación pendiente.
+  \item Cobertura de ESCI en Web of Science solo desde 2021, por la suscripción de la UACh. Las revistas que solo indexa ESCI quedan cubiertas antes de 2021 únicamente por Scopus.
   \item Sesgo de idioma e indexación: exigencia de resumen en inglés (E8) y sin búsqueda en bases chinas. Se estima con la muestra de fuga y con la proporción de estudios de instituciones chinas.
   \item SP3 depende de la cobertura de las revisiones especializadas para los estudios anteriores al año de corte.
   \item Consulta a expertos oportunista, no formal.
