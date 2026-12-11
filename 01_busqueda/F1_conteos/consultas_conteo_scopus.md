@@ -330,7 +330,7 @@ TITLE-ABS-KEY( zeotrop* OR "non-azeotrop*" OR nonazeotrop*
 | C2 | B1ht · mezcla, versión de transferencia de calor (bloque solo) | 10796 | 2026-12-11 | La rama de transferencia de calor agrega 964 registros a C1 |
 | C3 | B2 · almacenamiento térmico (bloque solo) | 186101 | 2026-12-11 | Bloque amplio esperado; solo diagnóstico |
 | C4 | SP1 · B1c AND B2 | 285 | 2026-12-11 | Volumen manejable para cribado completo |
-| C5 | SP1, variante de precisión · B1c AND B2 AND B3e |  |  |  |
+| C5 | SP1, variante de precisión · B1c AND B2 AND B3e | 136 | 2026-12-11 | Recorta 149 de 285 (52 %); con C4 manejable, la variante no parece necesaria |
 | C6 | SP4 amplia · B1c AND B3 AND B4 |  |  |  |
 | C7 | SP4 estrecha · B1c AND B3e AND B4e |  |  |  |
 | C8 | SP3 primarios, todos los años · B1ht AND B5 |  |  |  |
