@@ -57,6 +57,7 @@ Decisiones tomadas **antes** de la compuerta G1. Desde que el protocolo se regis
 | 2026-12-11 | Año de corte de SP3 decidido por conteo: si C8 < 800 registros, sin corte y campo `cubierto_por_revision`; si no, corte por fenómeno | Aceptado por el investigador. |
 | 2026-12-11 | ESCI en WoS cubre solo desde 2021 por la suscripción de la UACh (menú de ediciones verificado por el investigador); se declara como limitación y se compensa con Scopus | El selector de años filtra la búsqueda pero no amplía lo contratado. |
 | 2026-12-11 | Prueba de volumen en Scopus completa (C1–C12). SP1 = 285 (se prevé sin variante de precisión, C5 = 136); SP4 = 1483 amplia y 953 estrecha (variante según conjunto de control; no se activa la escalera); C8 = 2606 ≥ 800, por lo que SP3 usa año de corte por fenómeno (C9 = 684 con corte ilustrativo 2021); SP3 revisiones = 82; R-contexto = 16. Total estimado ~2500, bajo el presupuesto de 6000 | Conteos ejecutados por el investigador en la búsqueda avanzada de Scopus. Un primer intento en Scopus AI dio 100 y se descartó. |
+| 2026-12-11 | Financiamiento: se agrega SERC-Chile (ANID/CIN250043). Plazo: hasta 6,5 meses después del registro, término planificado 2027-09-30 | Decisión del investigador al completar el formulario de OSF; el protocolo se ajusta para que coincida con el registro. |
 
 ## Borrador de pregunta PCC (superado por el protocolo v0.2)
 
