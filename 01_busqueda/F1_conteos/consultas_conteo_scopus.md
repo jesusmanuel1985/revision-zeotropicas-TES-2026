@@ -334,7 +334,7 @@ TITLE-ABS-KEY( zeotrop* OR "non-azeotrop*" OR nonazeotrop*
 | C6 | SP4 amplia · B1c AND B3 AND B4 | 1483 | 2026-12-11 | Dentro del presupuesto de 6000; no activa la escalera de recorte |
 | C7 | SP4 estrecha · B1c AND B3e AND B4e | 953 | 2026-12-11 | Recorta 530 de 1483 (36 %); se elige con el conjunto de control de SP4 |
 | C8 | SP3 primarios, todos los años · B1ht AND B5 | 2606 | 2026-12-11 | ≥ 800: se aplica el año de corte por fenómeno (regla del protocolo) |
-| C9 | SP3 primarios desde 2021 (ilustrativo) · C8 AND PUBYEAR > 2020 |  |  |  |
+| C9 | SP3 primarios desde 2021 (ilustrativo) · C8 AND PUBYEAR > 2020 | 684 | 2026-12-11 | Con corte en 2021 queda el 26 % de C8; el corte real se fija en F3 |
 | C10 | SP3 revisiones · B1ht AND B5 AND filtro de revisión |  |  |  |
 | C11 | R-contexto · B1c AND B2 AND filtro de revisión |  |  |  |
 | C12 | B5 solo (diagnóstico) |  |  |  |
