@@ -327,7 +327,7 @@ TITLE-ABS-KEY( zeotrop* OR "non-azeotrop*" OR nonazeotrop*
 | Consulta | Qué mide | Resultados | Fecha | Observaciones |
 |---|---|---|---|---|
 | C1 | B1c · mezcla, versión de ciclos (bloque solo) | 9832 | 2026-12-11 | Primer intento en Scopus AI dio 100 (no válido); repetido en Advanced document search |
-| C2 | B1ht · mezcla, versión de transferencia de calor (bloque solo) |  |  |  |
+| C2 | B1ht · mezcla, versión de transferencia de calor (bloque solo) | 10796 | 2026-12-11 | La rama de transferencia de calor agrega 964 registros a C1 |
 | C3 | B2 · almacenamiento térmico (bloque solo) |  |  |  |
 | C4 | SP1 · B1c AND B2 |  |  |  |
 | C5 | SP1, variante de precisión · B1c AND B2 AND B3e |  |  |  |
