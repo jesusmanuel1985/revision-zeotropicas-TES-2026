@@ -1,5 +1,5 @@
 # FICHA — Marco ESR-Ingeniería v1.3 (diseño congelado)
-# Estado: v1.3 (2026-12-11). G0 aprobada; protocolo listo para registro (G1 pendiente de conteos, ESCI y DOI). Se cierra en la compuerta G1, antes de ejecutar la búsqueda.
+# Estado: v1.3 registrada (2026-12-11). G0 y G1 aprobadas. Congelada en G1; los cambios posteriores son enmiendas.
 # Los valores marcados PENDIENTE (conjunto de control y snowballing) se fijan en la fase 2. Cambios después de G1 = enmienda en 07_enmiendas.md.
 
 tema:            Mezclas zeotrópicas en sistemas de almacenamiento térmico
@@ -42,7 +42,7 @@ equipo:
   adaptaciones:  re-cribado diferido a ciegas 10–20 % + validación externa de muestra cuando se sume la segunda persona (§3.1)
   press:         investigador + agente IA independiente, ambos con lista PRESS 2015; sin especialista humano (limitación)
 esfuerzo_estimado: ~2.5–4.5 meses (perfil cartográfico, primer uso, §0.3)
-registro:        OSF con embargo, solo autor Jesús García; al cerrar G1   # 2026-12-04
+registro:        https://osf.io/9hdca (2026-12-11), embargo hasta 2028-12-31, autor Jesús García
 actualizacion:   24 meses después de la búsqueda definitiva
 relacion_otros_productos: >
   Verifica como hipótesis las brechas P1–P5 de la propuesta Fondecyt 2026. A1 es un

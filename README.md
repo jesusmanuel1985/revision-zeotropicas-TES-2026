@@ -9,8 +9,9 @@ Perfil cartográfico (PRISMA-ScR). Iniciada el 2026-12-04.
 | Fase | Estado |
 |---|---|
 | F0 Diagnóstico | **Cerrada** (G0 aprobada el 2026-12-04). Revisión nueva, perfil cartográfico. `00_protocolo/F0_diagnostico.pdf` |
-| F1 Protocolo | En curso. Borrador v0.2 en `00_protocolo/protocolo.pdf` |
-| F2–F5 | No iniciadas |
+| F1 Protocolo | **Cerrada** (G1 aprobada el 2026-12-11). Protocolo v1.3 registrado en OSF: https://osf.io/9hdca (embargo hasta 2028-12-31) |
+| F2 Búsqueda | Por iniciar |
+| F3–F5 | No iniciadas |
 
 ## Estructura (§0.1 del marco)
 
