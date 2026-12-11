@@ -518,28 +518,36 @@ El detalle está en \texttt{04\_extraccion/piloto/}\allowbreak\texttt{informe\_p
 \section{Prueba de volumen en Scopus}
 \label{sec:conteos}
 
-Las consultas combinan los bloques del anexo~\ref{sec:bloques}. El texto completo de cada una está también en \texttt{01\_busqueda/F1\_conteos/}.
+Las consultas combinan los bloques del anexo~\ref{sec:bloques}. El texto completo de cada una está también en \texttt{01\_busqueda/F1\_conteos/}. Conteos en Scopus del 11 de diciembre de 2026, en la búsqueda avanzada de documentos.
 
 \begin{center}
 \begin{tabular}{@{}l l r@{}}
 \toprule
 Consulta & Qué mide & Registros \\
 \midrule
-C1 & B1c (bloque solo) & \pendiente{} \\
-C2 & B1ht (bloque solo) & \pendiente{} \\
-C3 & B2 (bloque solo) & \pendiente{} \\
-C4 & SP1: B1c AND B2 & \pendiente{} \\
-C5 & SP1 con precisión: B1c AND B2 AND B3e & \pendiente{} \\
-C6 & SP4 amplia: B1c AND B3 AND B4 & \pendiente{} \\
-C7 & SP4 estrecha: B1c AND B3e AND B4e & \pendiente{} \\
-C8 & SP3 primarios: B1ht AND B5 & \pendiente{} \\
-C9 & SP3 primarios desde 2021 & \pendiente{} \\
-C10 & SP3 revisiones & \pendiente{} \\
-C11 & R-contexto: B1c AND B2 AND filtro & \pendiente{} \\
-C12 & B5 (bloque solo) & \pendiente{} \\
+C1 & B1c (bloque solo) & 9832 \\
+C2 & B1ht (bloque solo) & 10\,796 \\
+C3 & B2 (bloque solo) & 186\,101 \\
+C4 & SP1: B1c AND B2 & 285 \\
+C5 & SP1 con precisión: B1c AND B2 AND B3e & 136 \\
+C6 & SP4 amplia: B1c AND B3 AND B4 & 1483 \\
+C7 & SP4 estrecha: B1c AND B3e AND B4e & 953 \\
+C8 & SP3 primarios: B1ht AND B5 & 2606 \\
+C9 & SP3 primarios desde 2021 & 684 \\
+C10 & SP3 revisiones & 82 \\
+C11 & R-contexto: B1c AND B2 AND filtro & 16 \\
+C12 & B5 (bloque solo) & 450\,077 \\
 \bottomrule
 \end{tabular}
 \end{center}
+
+\paragraph{Consecuencias.}
+\begin{itemize}
+  \item SP1 (C4) tiene 285 registros. La variante de precisión (C5) recortaría a la mitad, con riesgo de perder estudios que no usan los términos estrechos de ciclo. Se prevé usar C4 completa; la decisión final se toma con la regla de precisión en la fase 2.
+  \item SP4 cabe en el presupuesto en sus dos variantes (C6 y C7). No se activa la escalera de recorte. La variante se elige con el conjunto de control de SP4.
+  \item C8 supera los 800 registros, así que en SP3 se aplica el año de corte por fenómeno. Con un corte ilustrativo en 2021 quedarían 684 estudios primarios (C9).
+  \item El total estimado en Scopus para título y resumen es de unos 2500 registros, por debajo del presupuesto de 6000.
+\end{itemize}
 
 \section{Filtro de revisión de la fase 0}
 \label{sec:filtro}

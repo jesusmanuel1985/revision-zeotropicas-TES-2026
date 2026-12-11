@@ -337,7 +337,7 @@ TITLE-ABS-KEY( zeotrop* OR "non-azeotrop*" OR nonazeotrop*
 | C9 | SP3 primarios desde 2021 (ilustrativo) · C8 AND PUBYEAR > 2020 | 684 | 2026-12-11 | Con corte en 2021 queda el 26 % de C8; el corte real se fija en F3 |
 | C10 | SP3 revisiones · B1ht AND B5 AND filtro de revisión | 82 | 2026-12-11 | Del orden previsto (decenas) |
 | C11 | R-contexto · B1c AND B2 AND filtro de revisión | 16 | 2026-12-11 | Pocas revisiones del cruce, coherente con F0 |
-| C12 | B5 solo (diagnóstico) |  |  |  |
+| C12 | B5 solo (diagnóstico) | 450077 | 2026-12-11 | Bloque amplio esperado; solo diagnóstico |
 
 ## Comprobación de ESCI en Web of Science
 
