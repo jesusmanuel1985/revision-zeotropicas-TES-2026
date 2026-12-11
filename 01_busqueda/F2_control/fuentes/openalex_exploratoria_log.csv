@@ -1,0 +1,12 @@
+sp,consulta,recuperados,total
+SP1,mixed working fluid Carnot battery,40,1417
+SP1,binary working fluid pumped thermal electricity storage,40,7862
+SP1,non-isothermal phase change working fluid electricity storage,error HTTP Error 429: Too Many Requests,
+SP1,heat pump organic Rankine cycle hot water storage mixture,error HTTP Error 429: Too Many Requests,
+SP1,two-component working fluid power-to-heat-to-power,40,299456
+SP3,two-component refrigerant condensation heat transfer measurement tube,40,6866
+SP3,binary mixture evaporation heat transfer coefficient experiment,error HTTP Error 429: Too Many Requests,
+SP3,mixed refrigerant flow boiling heat transfer data,error HTTP Error 429: Too Many Requests,
+SP4,blend refrigerant test rig high temperature heat pump,error HTTP Error 429: Too Many Requests,
+SP4,mixture working fluid organic Rankine cycle test bench,error HTTP Error 429: Too Many Requests,
+SP4,two-component refrigerant heat pump measured coefficient of performance,error HTTP Error 429: Too Many Requests,
