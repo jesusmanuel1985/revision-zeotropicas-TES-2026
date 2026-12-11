@@ -346,4 +346,6 @@ TITLE-ABS-KEY( zeotrop* OR "non-azeotrop*" OR nonazeotrop*
 3. Anote qué ediciones aparecen y el rango de años de cada una, en especial ESCI.
 4. Si ve un selector de rango de años (por ejemplo *Custom year range*), anote si permite elegir años anteriores a 2021 para ESCI.
 
-Resultado: ESCI disponible desde ____ (  ) límite de la suscripción  (  ) opción de la pantalla que se puede cambiar
+**Resultado (verificado por el investigador el 11 de diciembre de 2026).** ESCI disponible desde **2021**: (x) límite de la suscripción  ( ) opción de la pantalla que se puede cambiar.
+
+Ediciones que muestra el menú: SCI-EXPANDED, SSCI y AHCI desde 1975; CPCI-S y CPCI-SSH desde 1990; ESCI desde 2021. El selector de años filtra la búsqueda, pero no amplía lo contratado.
