@@ -103,6 +103,7 @@ Si SP4 hace superar el presupuesto, se aplican en orden los pasos siguientes, ha
 \end{enumerate}
 
 \section{Criterios de elegibilidad}
+\label{sec:criterios}
 
 \subsection{Árbol de decisión}
 
@@ -192,6 +193,7 @@ En particular, se incluye todo estudio con almacenamiento térmico cuyo resumen 
 \end{itemize}
 
 \section{Estrategia de búsqueda}
+\label{sec:estrategia}
 
 \subsection{Bloques conceptuales}
 
@@ -274,7 +276,7 @@ Si existen preprint y versión publicada, se conserva la publicada y el preprint
 \section{Selección de estudios}
 
 \begin{itemize}
-  \item Cribado por título y resumen, y luego a texto completo, con los criterios de la sección 5.
+  \item Cribado por título y resumen, y luego a texto completo, con los criterios de la sección~\ref{sec:criterios}.
   \item Claude aplica los criterios a todos los registros. Cada decisión lleva una cita textual del resumen que la justifica.
   \item Un segundo modelo de lenguaje, de otro proveedor, criba a ciegas una muestra de 200 registros en título y resumen: 100 incluidos y 100 excluidos por Claude, estratificados por base, año y subpregunta. Se opera a mano, en lotes de 25. Si falta tiempo, el estrato de incluidos baja a 50 y se conservan las 100 exclusiones. Umbral $\kappa \geq 0{,}80$ para incluir o excluir y $\kappa \geq 0{,}60$ para la subpregunta. La muestra es balanceada por diseño, así que su $\kappa$ no es el de la población: se reporta la tasa de desacuerdo por estrato y una estimación ponderada por la prevalencia real.
   \item Las 100 exclusiones de esa muestra son la auditoría de desacuerdos en exclusiones. Se reporta la tasa de desacuerdo adjudicada con intervalo de Wilson y el número proyectado de exclusiones falsas (tasa por total de exclusiones), se supere o no el umbral. Si la tasa supera el 3\,\% o su límite superior supera el 5\,\%, se recalibran las instrucciones, se re-criban las exclusiones del bloque y la auditoría se repite una sola vez. Si vuelve a fallar, se activa el paso siguiente de la escalera de recorte de SP4.
@@ -386,6 +388,7 @@ Dos estudios son independientes si provienen de grupos o instalaciones experimen
 \end{description}
 
 \section{Tasación}
+\label{sec:tasacion}
 
 Bandera de madurez de cuatro categorías.
 Se asigna la categoría más alta cuyo criterio se cumpla completo.
@@ -482,10 +485,11 @@ Las comparaciones se reportan como \enquote{se reporta con mejores indicadores e
 Las brechas solo se afirman con referencia a celdas de la matriz.
 
 \section{Limitaciones previstas y actualización}
+\label{sec:limitaciones}
 
 \begin{itemize}
   \item Revisión unipersonal. El cribado y la extracción los hace un modelo de lenguaje. La verificación combina un segundo modelo en una muestra, adjudicación humana de desacuerdos, una muestra humana a ciegas de 40 decisiones concordantes y la lectura humana de todo SP1 y de lo publicado. Fuera de eso, los errores en que ambos modelos coinciden no se detectan.
-  \item PRESS sin especialista en información humano (sección 7).
+  \item PRESS sin especialista en información humano (sección~\ref{sec:estrategia}).
   \item Cobertura de ESCI en Web of Science solo desde 2021, por la suscripción de la UACh. Las revistas que solo indexa ESCI quedan cubiertas antes de 2021 únicamente por Scopus.
   \item Sesgo de idioma e indexación: exigencia de resumen en inglés (E8) y sin búsqueda en bases chinas. Se estima con la muestra de fuga y con la proporción de estudios de instituciones chinas.
   \item SP3 depende de la cobertura de las revisiones especializadas para los estudios anteriores al año de corte.
@@ -574,7 +578,7 @@ OR ABS ( "this review" OR "this paper reviews"
 \section{Bloques vigentes (versión de trabajo)}
 \label{sec:bloques}
 
-Sintaxis de Scopus. Se refinan en la fase 2 según la gobernanza de la sección 7. Las ramas que combinan proximidad y AND tienen anidamiento explícito.
+Sintaxis de Scopus. Se refinan en la fase 2 según la gobernanza de la sección~\ref{sec:estrategia}. Las ramas que combinan proximidad y AND tienen anidamiento explícito.
 
 \begin{verbatim}
 B1c = TITLE-ABS-KEY( zeotrop* OR "non-azeotrop*" OR nonazeotrop*
@@ -747,7 +751,7 @@ Versión & Fecha & Cambio y motivo \\
 \midrule
 \endhead
 1 Identificación & Título \\
-2 Registro & Secciones 7 y 17 (OSF, número al registrar) \\
+2 Registro & Secciones~\ref{sec:estrategia} y~\ref{sec:limitaciones} (OSF, número al registrar) \\
 3 Autores y contacto & Versión y roles \\
 4 Enmiendas & Desarrollo y validación; historial (anexo~\ref{sec:historial}) \\
 5 Financiamiento & Financiamiento, patrocinio y conflictos de interés \\
