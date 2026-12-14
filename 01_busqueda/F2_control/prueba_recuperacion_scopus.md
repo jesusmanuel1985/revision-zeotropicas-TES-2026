@@ -198,6 +198,12 @@ TITLE-ABS-KEY( zeotrop* OR "non-azeotrop*" OR nonazeotrop*
 | P3c | SP3: revisiones recuperadas por B1ht AND B5 AND filtro de revisión (de 3) | 3 | 2026-12-14 |
 | P4a | SP4: estudios de control presentes en Scopus | 9 | 2026-12-14 |
 | P4b | SP4: recuperados por la variante amplia B1c AND B3 AND B4 | 9 | 2026-12-14 |
-| P4c | SP4: recuperados por la variante estrecha B1c AND B3e AND B4e |  |  |
+| P4c | SP4: recuperados por la variante estrecha B1c AND B3e AND B4e | 9 | 2026-12-14 |
 
 **Nota P4a (2026-12-14).** Falta en Scopus 10.1016/j.csite.2026.107985 (Case Studies in Thermal Engineering, 2026, ORC con mezcla zeotrópica fuera de diseño), probablemente aún no indexado. No es un fallo de la ecuación. El denominador de SP4 en Scopus es 9; ese estudio se verifica en Web of Science y en OpenAlex.
+
+## Conclusión (2026-12-14)
+
+- SP1: 10/10. Pasa.
+- SP3: 12/12, y las 3 revisiones con el filtro de revisión. Pasa. Los dos estudios sin término de fenómeno en el título se recuperan: la restricción de B5 al título se mantiene.
+- SP4: 9/9 en ambas variantes (un estudio de 2026 no indexado en Scopus). Pasa. Por la regla del protocolo se usa la **variante estrecha** (B1c AND B3e AND B4e).
