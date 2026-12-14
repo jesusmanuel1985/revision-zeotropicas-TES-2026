@@ -192,7 +192,7 @@ TITLE-ABS-KEY( zeotrop* OR "non-azeotrop*" OR nonazeotrop*
 | Consulta | Qué mide | Resultado | Fecha |
 |---|---|---|---|
 | P1a | SP1: estudios de control presentes en Scopus | 10 | 2026-12-14 |
-| P1b | SP1: recuperados por B1c AND B2 |  |  |
+| P1b | SP1: recuperados por B1c AND B2 | 10 | 2026-12-14 |
 | P3a | SP3: estudios de control presentes en Scopus |  |  |
 | P3b | SP3: recuperados por B1ht AND B5 |  |  |
 | P3c | SP3: revisiones recuperadas por B1ht AND B5 AND filtro de revisión (de 3) |  |  |
