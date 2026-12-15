@@ -105,7 +105,7 @@ DT=(Review) OR TI=( review OR overview OR "state of the art" OR "state-of-the-ar
 | Línea | Qué es | Resultados | Fecha | Observaciones |
 |---|---|---|---|---|
 | #1 | B1c, mezcla zeotrópica | 33681 | 2026-12-15 |  |
-| #2 | Rama de transferencia de calor de B1ht |  |  |  |
+| #2 | Rama de transferencia de calor de B1ht | 828 | 2026-12-15 |  |
 | #3 | B2, almacenamiento térmico |  |  |  |
 | #4 | B3e, ciclo (estrecho) |  |  |  |
 | #5 | B4e, experimental (estrecho) |  |  |  |
