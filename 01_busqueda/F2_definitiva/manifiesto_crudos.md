@@ -14,7 +14,7 @@ Scopus exportado el 2026-12-15 entre 10:17 y 10:25 (hora de Chile), según la ma
 
 ## Web of Science
 
-Exportado el 2026-12-15 entre 11:05 y 11:22 (hora local de los archivos). Plain text, Full Record and Cited References, tandas de 500. Archivos sin modificar.
+Exportado el 2026-12-15 entre 11:05 y 11:33 (hora local de los archivos). Plain text, Full Record and Cited References, tandas de 500. Archivos sin modificar.
 
 | Archivo | Registros | SHA-256 |
 |---|---|---|
@@ -32,8 +32,8 @@ Exportado el 2026-12-15 entre 11:05 y 11:22 (hora local de los archivos). Plain 
 | `F2_SP4_wos_0001-0500_ref.txt` | 500 | `014b802666699584…` |
 | `F2_SP4_wos_0501-1000_ref.txt` | 500 | `668680bb5b5b684b…` |
 | `F2_SP4_wos_1001-1179_ref.txt` | 179 | `0b776c6d9e2aa54f…` |
-| `F2_SP4dif_wos_0001-0500_ref.txt` | 500 | `4e7ce983bea41436…` |
-| `F2_SP4dif_wos_0501-0752_ref.txt` | 341 | `a0d7f7e05814cb9e…` |
+| `F2_SP4dif_wos_0001-0500_ref.txt` | 500 | `6c3d0726265c4c02…` |
+| `F2_SP4dif_wos_0501-0752_ref.txt` | 252 | `06149e5500822ef6…` |
 
-Nota: la línea #18 dio 752 al ejecutarla, pero sus dos tandas suman 841 registros únicos, sin solapamiento con #14. Pendiente de aclarar.
+Nota sobre #18: la primera exportación (841 registros, commit 3f2d87f) se hizo con un texto desarrollado de la línea en que el bloque B1c venía alterado ("zeohtes" en vez de ZeoPTES y lista de códigos R4xx sin guion cambiada). Se descartó. #18 se reejecutó el mismo día a las 11:32 como `(#1 AND (#4 OR #16) AND (#5 OR #17)) NOT #14`: 752 registros, sin solapamiento con #14. Las demás líneas usaron el texto del archivo de instrucciones y no se ven afectadas.
 
