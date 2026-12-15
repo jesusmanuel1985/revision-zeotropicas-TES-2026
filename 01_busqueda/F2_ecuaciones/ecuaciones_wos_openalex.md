@@ -117,7 +117,7 @@ Web of Science muestra una sugerencia ortográfica (*Did you mean?*) que reempla
 | #9 | SP1: #1 AND #3 | 412 | 2026-12-15 | Ejecutada pegando el texto de #1 y #3 unidos con AND (equivalente) |
 | #10 | B1ht: #1 OR #2 | 34378 | 2026-12-15 | La rama #2 agrega 697 registros a #1 |
 | #11 | B5: #6 OR #7 | 324387 | 2026-12-15 |  |
-| #12 | SP3 primarios: #10 AND #11 |  |  |  |
+| #12 | SP3 primarios: #10 AND #11 | 2350 | 2026-12-15 | Sin año de corte (Scopus: 2606) |
 | #13 | SP3 revisiones: #12 AND #8 |  |  |  |
 | #14 | SP4 estrecha: #1 AND #4 AND #5 |  |  |  |
 | #15 | R-contexto: #9 AND #8 |  |  |  |
