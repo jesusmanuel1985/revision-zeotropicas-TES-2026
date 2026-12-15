@@ -10,7 +10,7 @@ Lee los archivos *_ref.csv (Scopus) y *_ref.txt (WoS) cuyo nombre empieza con el
 Reglas de deduplicación (en este orden):
   1. DOI igual (minúsculas, sin prefijo https://doi.org/).
   2. Sin DOI en alguno: título normalizado igual y año a ±1.
-Verificación: se listan para revisión manual
+Verificación (en bloques de títulos con las mismas 3 primeras o 3 últimas palabras): se listan para revisión manual
   - pares unidos por DOI cuyo título difiere (similitud < 0.85),
   - pares NO unidos con títulos muy parecidos (similitud >= 0.90).
 
@@ -31,7 +31,8 @@ csv.field_size_limit(10**9)
 
 def norm_doi(d):
     d = (d or "").strip().lower()
-    return re.sub(r"^https?://(dx\.)?doi\.org/", "", d)
+    d = re.sub(r"^https?://(dx\.)?doi\.org/", "", d)
+    return d if d.startswith("10.") else ""  # WoS a veces trae números de artículo (artn, unsp) en vez de DOI
 
 
 def norm_titulo(t):
@@ -79,13 +80,13 @@ def main(carpeta, salida, prefijo="F0_"):
         eq, base = m.groups()
         regs += leer_scopus(ruta, eq) if base == "scopus" else leer_wos(ruta, eq)
 
-    unicos, por_doi, por_tit = [], {}, {}
+    unicos, por_doi, por_tit = [], {}, {}  # por_tit: título normalizado -> [(año, registro)]
     for r in regs:
         nt = norm_titulo(r["titulo"])
         destino = por_doi.get(r["doi"]) if r["doi"] else None
         if destino is None:
-            for (t, a), u in por_tit.items():
-                if t == nt and r["anio"] and a and abs(int(r["anio"]) - int(a)) <= 1 and (not r["doi"] or not u["doi"]):
+            for a, u in por_tit.get(nt, []):
+                if r["anio"] and a and abs(int(r["anio"]) - int(a)) <= 1 and (not r["doi"] or not u["doi"]):
                     destino = u
                     break
         if destino is None:
@@ -105,11 +106,12 @@ def main(carpeta, salida, prefijo="F0_"):
         destino["titulos_vistos"].add(r["titulo"])
         if destino["doi"]:
             por_doi[destino["doi"]] = destino
-        por_tit[(nt, r["anio"])] = destino
+        if all(u is not destino for _, u in por_tit.get(nt, [])):
+            por_tit.setdefault(nt, []).append((r["anio"], destino))
 
     unicos.sort(key=lambda u: (u["anio"], norm_titulo(u["titulo"])))
     for i, u in enumerate(unicos, 1):
-        u["id"] = f"F0-{i:03d}"
+        u["id"] = f"{prefijo.rstrip('_')}-{i:04d}" if len(unicos) > 999 else f"{prefijo.rstrip('_')}-{i:03d}"
 
     # Verificación
     dudosos_unidos = []
@@ -120,12 +122,25 @@ def main(carpeta, salida, prefijo="F0_"):
             if s < 0.85:
                 dudosos_unidos.append((u["id"], round(s, 2), tv))
     dudosos_separados = []
-    nts = [(u["id"], norm_titulo(u["titulo"]), u) for u in unicos]
-    for i in range(len(nts)):
-        for j in range(i + 1, len(nts)):
-            s = difflib.SequenceMatcher(None, nts[i][1], nts[j][1]).ratio()
-            if s >= 0.90:
-                dudosos_separados.append((nts[i][0], nts[j][0], round(s, 2), nts[i][2]["titulo"], nts[j][2]["titulo"]))
+    # Comparación por bloques (mismas 3 primeras o 3 últimas palabras del título) para que escale a miles de registros
+    bloques = {}
+    for u in unicos:
+        w = norm_titulo(u["titulo"]).split()
+        for k in {("i",) + tuple(w[:3]), ("f",) + tuple(w[-3:])}:
+            bloques.setdefault(k, []).append(u)
+    vistos = set()
+    for grupo in bloques.values():
+        for i in range(len(grupo)):
+            for j in range(i + 1, len(grupo)):
+                a, b = grupo[i], grupo[j]
+                par = tuple(sorted((a["id"], b["id"])))
+                if par in vistos:
+                    continue
+                vistos.add(par)
+                s = difflib.SequenceMatcher(None, norm_titulo(a["titulo"]), norm_titulo(b["titulo"])).ratio()
+                if s >= 0.90:
+                    dudosos_separados.append((par[0], par[1], round(s, 2), a["titulo"], b["titulo"]))
+    dudosos_separados.sort()
 
     cols = ["id", "doi", "titulo", "anio", "autores", "revista", "tipo_doc", "fuentes", "ids_base", "n_refs",
             "kw_autor", "kw_indice", "resumen"]
