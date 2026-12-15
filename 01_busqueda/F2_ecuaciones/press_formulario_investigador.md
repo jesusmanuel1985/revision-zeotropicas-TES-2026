@@ -22,9 +22,9 @@ Scopus y Web of Science no usan un tesauro controlado. Se marca como **no aplica
 
 ## 4. Términos libres
 
-4.1 ¿Conoce algún sinónimo o término que se use en su campo para mezclas zeotrópicas y que no esté? (por ejemplo, nombres comerciales, códigos de refrigerante, expresiones en otro idioma escritas en inglés)  `[ ]` no · `[ ]` sí:
-4.2 ¿Algún término de almacenamiento térmico que falte?  `[ ]` no · `[ ]` sí:
-4.3 ¿Algún término de transferencia de calor que falte?  `[ ]` no · `[ ]` sí:
+4.1 ¿Conoce algún sinónimo o término que se use en su campo para mezclas zeotrópicas y que no esté? (por ejemplo, nombres comerciales, códigos de refrigerante, expresiones en otro idioma escritas en inglés)  `[x]` no · `[ ]` sí:
+4.2 ¿Algún término de almacenamiento térmico que falte?  `[x]` no · `[ ]` sí:
+4.3 ¿Algún término de transferencia de calor que falte?  `[x]` no · `[ ]` sí:
 
 ## 5. Ortografía, sintaxis y números de línea
 
@@ -32,12 +32,12 @@ Hecho al ejecutar las líneas en Web of Science (15 líneas sin errores) y las c
 
 ## 6. Límites y filtros
 
-6.1 ¿Le parece bien que los términos generales de transferencia de calor (boiling, condensation, evaporation) se busquen solo en el título?  `[ ]` sí · `[ ]` no · `[ ]` no sé
-6.2 ¿Le parece bien usar la variante estrecha de SP4 (sin "measured" ni "laboratory")?  `[ ]` sí · `[ ]` no · `[ ]` no sé
+6.1 ¿Le parece bien que los términos generales de transferencia de calor (boiling, condensation, evaporation) se busquen solo en el título?  `[x]` sí · `[ ]` no · `[ ]` no sé
+6.2 ¿Le parece bien usar la variante estrecha de SP4 (sin "measured" ni "laboratory")?  `[x]` sí · `[ ]` no · `[ ]` no sé
 6.3 ¿Algún otro límite le preocupa?  Comentario:
 
 ## Veredicto
 
-`[ ]` sin revisiones · `[ ]` revisión sugerida · `[ ]` revisión requerida
+`[x]` sin revisiones · `[ ]` revisión sugerida · `[ ]` revisión requerida
 
-Fecha: ____
+Fecha: 15/12/2026
