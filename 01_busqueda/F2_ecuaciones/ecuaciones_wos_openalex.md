@@ -164,7 +164,7 @@ DO=(10.1016/j.energy.2026.140352 OR 10.1016/j.energy.2025.137333 OR 10.1016/j.ap
 
 | Consulta | Qué mide | Resultado | Fecha |
 |---|---|---|---|
-| W1a | SP1 presentes |  |  |
+| W1a | SP1 presentes | 10 | 2026-12-15 |
 | W1b | SP1 recuperados |  |  |
 | W3a | SP3 presentes |  |  |
 | W3b | SP3 recuperados |  |  |
