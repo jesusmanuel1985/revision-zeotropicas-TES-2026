@@ -109,7 +109,7 @@ DT=(Review) OR TI=( review OR overview OR "state of the art" OR "state-of-the-ar
 | #3 | B2, almacenamiento térmico | 147427 | 2026-12-15 |  |
 | #4 | B3e, ciclo (estrecho) | 57028 | 2026-12-15 |  |
 | #5 | B4e, experimental (estrecho) | 9271365 | 2026-12-15 | Bloque muy amplio (experiment* en todas las áreas); solo se usa combinado |
-| #6 | B5, frases en tema |  |  |  |
+| #6 | B5, frases en tema | 63044 | 2026-12-15 |  |
 | #7 | B5, términos generales en título |  |  |  |
 | #8 | Filtro de revisión |  |  |  |
 | #9 | SP1: #1 AND #3 |  |  |  |
