@@ -100,6 +100,26 @@ DT=(Review) OR TI=( review OR overview OR "state of the art" OR "state-of-the-ar
 | #14 SP4 (variante estrecha) | `#1 AND #4 AND #5` |
 | #15 R-contexto | `#9 AND #8` |
 
+### Resultados por línea en Web of Science
+
+| Línea | Qué es | Resultados | Fecha | Observaciones |
+|---|---|---|---|---|
+| #1 | B1c, mezcla zeotrópica | 33681 | 2026-12-15 |  |
+| #2 | Rama de transferencia de calor de B1ht |  |  |  |
+| #3 | B2, almacenamiento térmico |  |  |  |
+| #4 | B3e, ciclo (estrecho) |  |  |  |
+| #5 | B4e, experimental (estrecho) |  |  |  |
+| #6 | B5, frases en tema |  |  |  |
+| #7 | B5, términos generales en título |  |  |  |
+| #8 | Filtro de revisión |  |  |  |
+| #9 | SP1: #1 AND #3 |  |  |  |
+| #10 | B1ht: #1 OR #2 |  |  |  |
+| #11 | B5: #6 OR #7 |  |  |  |
+| #12 | SP3 primarios: #10 AND #11 |  |  |  |
+| #13 | SP3 revisiones: #12 AND #8 |  |  |  |
+| #14 | SP4 estrecha: #1 AND #4 AND #5 |  |  |  |
+| #15 | R-contexto: #9 AND #8 |  |  |  |
+
 ## Prueba de recuperación en Web of Science
 
 Igual que en Scopus: *a* cuenta los estudios de control presentes; *b* los que encuentra la combinación. Ejecutar después de las líneas #1 a #15.
