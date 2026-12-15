@@ -8,17 +8,17 @@ Tiempo estimado: 20 minutos.
 
 ## 1. Traducción de la pregunta
 
-1.1 ¿Los bloques (mezcla, almacenamiento, ciclo, experimental, transferencia de calor) cubren lo que usted quiere encontrar?  `[ ]` sí · `[ ]` no · `[ ]` no sé
+1.1 ¿Los bloques (mezcla, almacenamiento, ciclo, experimental, transferencia de calor) cubren lo que usted quiere encontrar?  `[x]` sí · `[ ]` no · `[ ]` no sé
 1.2 ¿Falta algún concepto importante del tema? Comentario:
 
 ## 2. Operadores (AND, OR, cercanía)
 
-2.1 ¿Le parece razonable exigir que "mixture" esté a 3 palabras de "working fluid", "refrigerant", "cycle" o "heat pump"?  `[ ]` sí · `[ ]` no · `[ ]` no sé
+2.1 ¿Le parece razonable exigir que "mixture" esté a 3 palabras de "working fluid", "refrigerant", "cycle" o "heat pump"?  `[x]` sí · `[ ]` no · `[ ]` no sé
 Comentario:
 
 ## 3. Encabezamientos de materia
 
-Scopus y Web of Science no usan un tesauro controlado. Se marca como **no aplicable** salvo que el agente sugiera algo.  `[ ]` de acuerdo · `[ ]` no
+Scopus y Web of Science no usan un tesauro controlado. Se marca como **no aplicable** salvo que el agente sugiera algo.  `[x]` de acuerdo · `[ ]` no
 
 ## 4. Términos libres
 
