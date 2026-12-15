@@ -102,6 +102,8 @@ DT=(Review) OR TI=( review OR overview OR "state of the art" OR "state-of-the-ar
 
 ### Resultados por línea en Web of Science
 
+Web of Science muestra una sugerencia ortográfica (*Did you mean?*) que reemplaza ZeoPTES y varios códigos R4xx. No se aceptó: los conteos corresponden a las cadenas originales.
+
 | Línea | Qué es | Resultados | Fecha | Observaciones |
 |---|---|---|---|---|
 | #1 | B1c, mezcla zeotrópica | 33681 | 2026-12-15 |  |
@@ -112,7 +114,7 @@ DT=(Review) OR TI=( review OR overview OR "state of the art" OR "state-of-the-ar
 | #6 | B5, frases en tema | 63044 | 2026-12-15 |  |
 | #7 | B5, términos generales en título | 295013 | 2026-12-15 |  |
 | #8 | Filtro de revisión | 5010590 | 2026-12-15 | Sin errores de sintaxis; bloque amplio, solo se usa combinado |
-| #9 | SP1: #1 AND #3 |  |  |  |
+| #9 | SP1: #1 AND #3 | 412 | 2026-12-15 | Ejecutada pegando el texto de #1 y #3 unidos con AND (equivalente) |
 | #10 | B1ht: #1 OR #2 |  |  |  |
 | #11 | B5: #6 OR #7 |  |  |  |
 | #12 | SP3 primarios: #10 AND #11 |  |  |  |
