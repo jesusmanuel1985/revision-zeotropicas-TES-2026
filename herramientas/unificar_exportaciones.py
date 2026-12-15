@@ -73,7 +73,7 @@ def leer_wos(ruta, eq):
 def main(carpeta, salida, prefijo="F0_"):
     regs = []
     for ruta in sorted(glob.glob(os.path.join(carpeta, prefijo + "*_ref.*"))):
-        m = re.match(rf"{prefijo}(E\d+)_(scopus|wos)_", os.path.basename(ruta))
+        m = re.match(rf"{prefijo}([A-Za-z0-9]+)_(scopus|wos)_", os.path.basename(ruta))
         if not m:
             continue
         eq, base = m.groups()
