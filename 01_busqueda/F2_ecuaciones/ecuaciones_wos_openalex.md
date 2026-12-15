@@ -119,7 +119,7 @@ Web of Science muestra una sugerencia ortográfica (*Did you mean?*) que reempla
 | #11 | B5: #6 OR #7 | 324387 | 2026-12-15 |  |
 | #12 | SP3 primarios: #10 AND #11 | 2350 | 2026-12-15 | Sin año de corte (Scopus: 2606) |
 | #13 | SP3 revisiones: #12 AND #8 | 85 | 2026-12-15 | Scopus: 82 |
-| #14 | SP4 estrecha: #1 AND #4 AND #5 |  |  |  |
+| #14 | SP4 estrecha: #1 AND #4 AND #5 | 927 | 2026-12-15 | Scopus: 953 (B1c anterior) |
 | #15 | R-contexto: #9 AND #8 |  |  |  |
 
 ## Prueba de recuperación en Web of Science
