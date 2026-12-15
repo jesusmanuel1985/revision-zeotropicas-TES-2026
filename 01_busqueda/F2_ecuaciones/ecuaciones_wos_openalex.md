@@ -169,7 +169,9 @@ DO=(10.1016/j.energy.2026.140352 OR 10.1016/j.energy.2025.137333 OR 10.1016/j.ap
 | W3a | SP3 presentes | 12 | 2026-12-15 |
 | W3b | SP3 recuperados | 12 | 2026-12-15 |
 | W4a | SP4 presentes | 10 | 2026-12-15 | incluye 10.1016/j.csite.2026.107985, ausente en Scopus |
-| W4b | SP4 recuperados |  |  |
+| W4b | SP4 recuperados | 10 | 2026-12-15 |
+
+**Conclusión (2026-12-15).** Las 15 líneas corrieron sin errores de sintaxis (se ignoró la sugerencia ortográfica de WoS). Recuperación: SP1 10/10, SP3 12/12, SP4 10/10. Pasa en Web of Science.
 
 ## OpenAlex · preprints
 
