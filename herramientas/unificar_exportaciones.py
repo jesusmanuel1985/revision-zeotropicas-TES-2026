@@ -4,7 +4,7 @@
 Uso:
     python3 -I herramientas/unificar_exportaciones.py <carpeta_exportaciones> <carpeta_salida> [prefijo]
 
-Lee los archivos *_ref.csv (Scopus) y *_ref.txt (WoS) cuyo nombre empieza con el prefijo
+Lee los archivos *_ref.csv (Scopus), *_ref.txt (WoS) y *_ref.json (OpenAlex) cuyo nombre empieza con el prefijo
 (por defecto "F0_"). El id de ecuación y la base se toman del nombre: F0_E1_scopus_..._ref.csv.
 
 Reglas de deduplicación (en este orden):
@@ -71,14 +71,31 @@ def leer_wos(ruta, eq):
     return out
 
 
+def leer_openalex(ruta, eq):
+    import json
+    d = json.load(open(ruta))
+    out = []
+    for w in d["results"]:
+        inv = w.get("abstract_inverted_index") or {}
+        resumen = " ".join(t for _, t in sorted((p, t) for t, ps in inv.items() for p in ps))
+        loc = (w.get("primary_location") or {}).get("source") or {}
+        out.append(dict(base="OpenAlex", ecuacion=eq, id_base=w["id"], doi=norm_doi(w.get("doi")),
+                        titulo=w.get("title") or "", anio=str(w.get("publication_year") or ""),
+                        autores="; ".join(a["author"]["display_name"] for a in w.get("authorships", [])),
+                        revista=loc.get("display_name") or "", tipo_doc=w.get("type") or "",
+                        resumen=resumen, kw_autor="; ".join(k.get("display_name", "") for k in w.get("keywords", [])),
+                        kw_indice="", n_refs=len(w.get("referenced_works", []))))
+    return out
+
+
 def main(carpeta, salida, prefijo="F0_"):
     regs = []
     for ruta in sorted(glob.glob(os.path.join(carpeta, prefijo + "*_ref.*"))):
-        m = re.match(rf"{prefijo}([A-Za-z0-9]+)_(scopus|wos)_", os.path.basename(ruta))
+        m = re.match(rf"{prefijo}([A-Za-z0-9]+)_(scopus|wos|openalex)_", os.path.basename(ruta))
         if not m:
             continue
         eq, base = m.groups()
-        regs += leer_scopus(ruta, eq) if base == "scopus" else leer_wos(ruta, eq)
+        regs += {"scopus": leer_scopus, "wos": leer_wos, "openalex": leer_openalex}[base](ruta, eq)
 
     unicos, por_doi, por_tit = [], {}, {}  # por_tit: título normalizado -> [(año, registro)]
     for r in regs:
@@ -157,7 +174,7 @@ def main(carpeta, salida, prefijo="F0_"):
     solo = Counter()
     for u in unicos:
         bases = {x.split(":")[0] for x in u["fuentes"]}
-        solo["ambas" if len(bases) == 2 else next(iter(bases))] += 1
+        solo[" + ".join(sorted(bases))] += 1
     with open(os.path.join(salida, "dedup_informe.md"), "w") as f:
         f.write("# Informe de deduplicación\n\nGenerado por `herramientas/unificar_exportaciones.py`.\n\n")
         f.write("## Registros leídos\n\n| Base | Ecuación | n |\n|---|---|---|\n")
@@ -165,7 +182,7 @@ def main(carpeta, salida, prefijo="F0_"):
             f.write(f"| {b} | {e} | {n} |\n")
         f.write(f"| **Total** | | **{len(regs)}** |\n\n")
         f.write(f"## Resultado\n\n- Registros únicos: **{len(unicos)}**\n- Duplicados eliminados: {len(regs) - len(unicos)}\n")
-        f.write(f"- En ambas bases: {solo['ambas']} · solo Scopus: {solo['Scopus']} · solo WoS: {solo['WoS']}\n")
+        f.write("- Por combinación de bases: " + " · ".join(f"{k}: {v}" for k, v in sorted(solo.items())) + "\n")
         f.write(f"- Sin DOI: {sum(1 for u in unicos if not u['doi'])}\n\n")
         f.write("## Verificación A · unidos por DOI con títulos distintos (similitud < 0.85)\n\n")
         if not dudosos_unidos:

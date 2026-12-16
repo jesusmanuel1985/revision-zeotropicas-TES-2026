@@ -37,3 +37,13 @@ Exportado el 2026-12-15 entre 11:05 y 11:33 (hora local de los archivos). Plain 
 
 Nota sobre #18: la primera exportación (841 registros, commit 3f2d87f) se hizo con un texto desarrollado de la línea en que el bloque B1c venía alterado ("zeohtes" en vez de ZeoPTES y lista de códigos R4xx sin guion cambiada). Se descartó. #18 se reejecutó el mismo día a las 11:32 como `(#1 AND (#4 OR #16) AND (#5 OR #17)) NOT #14`: 752 registros, sin solapamiento con #14. Las demás líneas usaron el texto del archivo de instrucciones y no se ven afectadas.
 
+
+## OpenAlex
+
+Ejecutado por Claude el 2026-12-16 (registro en `openalex_registro.md`). Respuesta JSON cruda de la API, sin modificar.
+
+| Archivo | Registros | SHA-256 |
+|---|---|---|
+| `F2_OASP1_openalex_ref.json` | 23 | `222d08c77b09e290…` |
+| `F2_OASP3_openalex_ref.json` | 16 | `c71af6655e3930d5…` |
+| `F2_OASP4_openalex_ref.json` | 13 | `54eaaba7d05f8b05…` |
