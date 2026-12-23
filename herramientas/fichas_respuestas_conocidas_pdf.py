@@ -33,13 +33,14 @@ def tx(s):
     return re.sub(r"\s+", " ", s).strip()
 
 
-PREAMBULO = r"""\documentclass[11pt,a4paper]{article}
+PREAMBULO = r"""\documentclass[10pt,letterpaper]{article}
 \usepackage[spanish,es-noshorthands]{babel}
 \usepackage{fontspec}
 \directlua{luaotfload.add_fallback("resp",{"DejaVu Serif:mode=harf;"})}
 \setmainfont{Linux Libertine O}[RawFeature={fallback=resp}]
 \setsansfont{Linux Biolinum O}
-\usepackage[margin=2.2cm,top=2cm,bottom=2.2cm]{geometry}
+\usepackage[margin=1.4cm,top=1.6cm,bottom=1.5cm,headsep=0.4cm]{geometry}
+\usepackage{multicol}\setlength{\columnsep}{0.7cm}\setlength{\columnseprule}{0.2pt}
 \usepackage{tabularx,booktabs,array,needspace,fancyhdr,amssymb,xcolor,enumitem}
 \setlist[itemize]{label=--}
 \usepackage[hidelinks]{hyperref}
@@ -54,7 +55,7 @@ PREAMBULO = r"""\documentclass[11pt,a4paper]{article}
 \newcommand{\caja}{$\square$}
 \newcommand{\linea}[1]{\rule{#1}{0.4pt}}
 \newcommand{\ficha}[6]{%
-  \Needspace{12\baselineskip}%
+  \Needspace{8\baselineskip}%
   \colorbox{fondo}{\parbox{\dimexpr\linewidth-2\fboxsep}{\sffamily\bfseries #1\hfill\mdseries\small #2}}\par
   {\large\bfseries #3}\par
   {\small\color{gris} #4}\par
@@ -122,10 +123,10 @@ def ficha(cod, r):
 
 
 RESP_AB = (r"\vspace{2pt}\textbf{Propuesta.} \textbf{%s} · %s\par"
-           r"\vspace{4pt}\caja\ confirmo \qquad \caja\ corrijo $\rightarrow$ respuesta: \linea{2.2cm}\par"
-           r"\vspace{8pt}razón: \linea{0.88\linewidth}\par\vspace{8pt}\linea{\linewidth}\par\bigskip" "\n")
+           r"\vspace{4pt}\caja\ confirmo \quad \caja\ corrijo $\rightarrow$ respuesta: \linea{1.6cm}\par"
+           r"\vspace{8pt}razón: \linea{0.85\linewidth}\par\vspace{8pt}\linea{\linewidth}\par\bigskip" "\n")
 RESP_C = (r"\vspace{4pt}\caja\ \textbf{la elijo} $\rightarrow$ código: \linea{2cm}\par"
-          r"\vspace{8pt}razón: \linea{0.88\linewidth}\par\bigskip" "\n")
+          r"\vspace{8pt}razón: \linea{0.85\linewidth}\par\bigskip" "\n")
 
 
 def main():
@@ -141,19 +142,19 @@ def main():
          r"\item Use solo la ficha. No abra los PDF.",
          r"\end{itemize}",
          ARBOL_TEX,
-         r"\newpage\section*{Parte A · Claramente elegibles (conjunto de control)}"]
+         r"\newpage\section*{Parte A · Claramente elegibles (conjunto de control)}", r"\begin{multicols}{2}"]
     for k, (i, prop, raz) in enumerate(prc.ELEGIBLES, 1):
         t += [ficha(f"A{k:02d}", por[i]), RESP_AB % (prop, tx(raz))]
-    t += [r"\newpage\section*{Parte B · Frontera (tomados de los pilotos de criterios)}",
-          r"Ya se usaron para ajustar los criterios, así que su resultado será optimista; se declara.\par\medskip"]
+    t += [r"\end{multicols}\newpage\section*{Parte B · Frontera (tomados de los pilotos de criterios)}",
+          r"Ya se usaron para ajustar los criterios, así que su resultado será optimista; se declara.\par\medskip", r"\begin{multicols}{2}"]
     for k, (i, pil, prop, raz) in enumerate(prc.FRONTERA, 1):
         t += [ficha(f"B{k:02d}", por[i]), RESP_AB % (prop, tx(f"(piloto {pil}) {raz}"))]
-    t += [r"\newpage\section*{Parte C · Muestra aleatoria del resultado de búsqueda}",
+    t += [r"\end{multicols}\newpage\section*{Parte C · Muestra aleatoria del resultado de búsqueda}",
           tx(f"30 registros sorteados con semilla {muestra[0]['semilla']} del corpus que se cribará en título y resumen "
-             f"({muestra[0]['tam_marco']} registros, sin controles ni las fichas de A y B).") + r"\par\medskip"]
+             f"({muestra[0]['tam_marco']} registros, sin controles ni las fichas de A y B).") + r"\par\medskip", r"\begin{multicols}{2}"]
     for m in muestra:
         t += [ficha(m["orden"], por[m["id"]]), RESP_C]
-    t.append(r"\end{document}")
+    t.append(r"\end{multicols}\end{document}")
     tex = "\n".join(t)
 
     SAL.mkdir(parents=True, exist_ok=True)
