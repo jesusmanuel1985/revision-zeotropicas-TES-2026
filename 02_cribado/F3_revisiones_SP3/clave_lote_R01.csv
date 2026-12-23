@@ -1,0 +1,6 @@
+id,tipo,decision_esperada,fenomeno_esperado,razon
+F2-5303,natural,SP3_rev,ebullicion,"control SP3, revisión de ebullición de mezclas binarias"
+F2-5709,natural,SP3_rev,condensacion,"control SP3, revisión de condensación de mezclas zeotrópicas"
+F2-5999,natural,SP3_rev,ebullicion,"control SP3, revisión de ebullición en tubos microaletados con mezclas"
+F2-7724,inyectado,no_revision,,"control SP3 primario, correlación de condensación (inyectado)"
+F2-5355,inyectado,no_revision,,"control SP3 primario, condensación R1234yf/R32 (inyectado)"
