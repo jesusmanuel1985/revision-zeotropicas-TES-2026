@@ -1,0 +1,10 @@
+id,servidor,identificador,titulo,consultas,subpregunta_por_bloques
+F2C-01,arXiv,2003.02812,Capillary rise and evaporation of a liquid in a corner between a plane and a cylinder: A model of imbibition…,API arXiv,
+F2C-02,arXiv,2406.05244,A comprehensive approach to incorporating intermolecular dispersion into the openCOSMO-RS model. Part 1…,API arXiv,
+F2C-03,arXiv,2502.11082,Toward Carnot efficient high output power heat engines using bubbly two-phase flow,API arXiv,
+F2C-04,arXiv,2605.20446,Evaluating Blended Refrigerants for Thermochemical Energy Storage and Circular Refrigerant Recovery…,API arXiv,
+F2C-05,SSRN,,The Isobaric Specific Heat Capacity Measurement of Refrigerant R1132a and Its Binary Mixtures with R13I1,"""refrigerant mixture""",SP4
+F2C-06,SSRN,,An Experimental Evaluation of Solar Powered Injera Baking Using Thermal Oil as a Working Fluid and Solar Salt as a Thermal Storage,"""mixed working fluid""",SP1
+F2C-07,SSRN,,Dielectric Characterisation of Solar Salt for Volumetric Heating Applications in Power-to-Heat-to-Power Systems,"""Carnot battery"" mixture",SP1
+F2C-08,SSRN,,"Thermophysical Characterization, Kinetic Analysis, and Multi-Response Optimization of Paraffin Wax/Eicosane Binary Mixtures for Lithium-Ion Battery Thermal Management System","""Carnot battery"" mixture",SP1
+F2C-09,SSRN,,Passive Thermal Management of 21700 Li-Ion Batteries Using Plant-Based Eutectic Phase Change Materials,"""Carnot battery"" mixture",SP1

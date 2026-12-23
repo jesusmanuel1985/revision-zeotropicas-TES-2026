@@ -1,0 +1,67 @@
+Resultados para zeotropic: 4
+
+1 - 4 of 4 Preprints
+
+Articleposted May 06, 2025
+
+Continuous Tuning of Ejector Parameters via Zeotropic Component Migration for Optimising High-Temperature Heat Pump
+
+Zhibin Yu, Zhengyong Li, Youcai Liang, Yan Zhu, Shunchun Yao
+
+Published
+
+at
+communications-engineering
+
+Researchposted Jan 05, 2022
+
+Energy, Conventional and Advanced Exergy Analysis of Low Temperature Geothermal Binary-flashing Cycle Using Zeotropic Mixtures
+
+Yuan Zhao, Bowen Du, Shunyi Chen, Jun Zhao, Lingbao Wang
+
+Posted
+
+at
+researchsquare
+
+Researchposted Oct 07, 2020
+
+Thermodynamic performance analysis and optimization of a power and hydrogen generation system based on geothermal flash, dual-pressure organic Rankine cycle using zeotropic mixtures, and PEM electrolyzer
+
+Seyed Saman Ashraf Talesh
+
+Posted
+
+at
+researchsquare
+
+Articleposted Sep 06, 2022
+
+Thermodynamic performance judgment of organic Rankine cycle based on Gibbs free energy change
+
+Shujuan Bu, Xinle Yang, Weikang Li, Xin Wang, Xunan Liu
+
+Posted
+
+at
+researchsquare
+
+
+
+
+
+
+
+
+
+Resultados para "non-azeotropic": 77758
+
+Resultados para "temperature glide": 26903
+
+Resultados para "refrigerant mixture": 4927
+
+Resultados para "mixed working fluid": 77838
+
+Resultados para "Carnot battery" mixture: 7668
+
+

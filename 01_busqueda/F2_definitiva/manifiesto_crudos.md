@@ -47,3 +47,13 @@ Ejecutado por Claude el 2026-12-16 (registro en `openalex_registro.md`). Respues
 | `F2_OASP1_openalex_ref.json` | 23 | `222d08c77b09e290…` |
 | `F2_OASP3_openalex_ref.json` | 16 | `c71af6655e3930d5…` |
 | `F2_OASP4_openalex_ref.json` | 13 | `54eaaba7d05f8b05…` |
+
+## Servidores de preprints (búsqueda manual)
+
+Copiados por el investigador el 2026-12-23 desde las páginas de resultados. Sin modificar.
+
+| Archivo | SHA-256 |
+|---|---|
+| `F2_preprints_researchsquare.txt` | `0bcc8b6fab33f7a5…` |
+| `F2_preprints_ssrn.txt` | `5d404bbdba61d87f…` |
+| `F2_preprints_techrxiv.txt` | `a48aa07d79a0c404…` |

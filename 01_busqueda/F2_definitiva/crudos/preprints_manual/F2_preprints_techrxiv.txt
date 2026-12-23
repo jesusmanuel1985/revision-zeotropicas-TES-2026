@@ -1,0 +1,76 @@
+Resultados para zeotropic: 4
+
+18 November 2025
+MODELLING STRATEGY FOR EFFICIENCY OPTIMIZATION OF CARNOT BATTERIES WITH SENSIBLE STORAGES AND ZEOTROPIC MIXTURES
+
+    Alexandra Welpand Burak Atakan 
+
+Carnot Batteries (CB), consisting of a heat pump (HP) for charging and an organic Rankine cycle (ORC) for discharging, are often modelled with relatively simple approaches. However, accurate performance predictions require a design with detailed models ...
+27 February 2026
+Experimental investigation of a heat pump coupled to a thermal storage for charging a Carnot battery
+
+    Simon Schmeing, Alexandra Welpand Burak Atakan 
+
+Carnot batteries (CBs) are commonly charged using heat pumps, yet experimental data for model validation remain limited. We designed and commissioned a flexible, highly instrumented, laboratory-scale test bench and report initial CB charging experiments. ...
+15 December 2025
+Techno-economic Analysis of Hydrocarbon-CO 2  Binary Mixtures in Heat Pump-based Thermal Energy Storages
+
+    Majid Zarif Sabbaghniaand Burak Atakan 
+
+The transition to renewable energy increases the demand for efficient energy storage technologies, such as Carnot batteries (CB), to balance supply and demand. This study investigates the heat pump for CB charging starting at ambient temperature and ...
+8 October 2024
+Triply Periodic Minimal Surface hybridization and novel thin walled AlSi10Mg heat exchanger modeling for sustainable energy applications
+
+    Kabo Letlhare-Wastikcand Xinle Yang 
+
+The pursuit for industrial energy efficiency and the mitigation of greenhouse gas emissions motivate researchers to develop or restructure energy materials that can lower the global energy carbon footprint. This study hybridizes three basic Triply ...
+
+
+
+Resultados para "non-azeotropic": 0
+
+Resultados para "temperature glide": 1
+
+
+27 February 2026
+Experimental investigation of a heat pump coupled to a thermal storage for charging a Carnot battery
+
+    Simon Schmeing, Alexandra Welpand Burak Atakan 
+
+Carnot batteries (CBs) are commonly charged using heat pumps, yet experimental data for model validation remain limited. We designed and commissioned a flexible, highly instrumented, laboratory-scale test bench and report initial CB charging experiments. ...
+
+Resultados para "refrigerant mixture": 1
+
+27 February 2026
+Experimental investigation of a heat pump coupled to a thermal storage for charging a Carnot battery
+
+    Simon Schmeing, Alexandra Welpand Burak Atakan 
+
+Carnot batteries (CBs) are commonly charged using heat pumps, yet experimental data for model validation remain limited. We designed and commissioned a flexible, highly instrumented, laboratory-scale test bench and report initial CB charging experiments. ...
+
+Resultados para "mixed working fluid": 0
+
+Resultados para "Carnot battery" mixture: 3
+
+27 February 2026
+Experimental investigation of a heat pump coupled to a thermal storage for charging a Carnot battery
+
+    Simon Schmeing, Alexandra Welpand Burak Atakan 
+
+Carnot batteries (CBs) are commonly charged using heat pumps, yet experimental data for model validation remain limited. We designed and commissioned a flexible, highly instrumented, laboratory-scale test bench and report initial CB charging experiments. ...
+15 December 2025
+Techno-economic Analysis of Hydrocarbon-CO 2  Binary Mixtures in Heat Pump-based Thermal Energy Storages
+
+    Majid Zarif Sabbaghniaand Burak Atakan 
+
+The transition to renewable energy increases the demand for efficient energy storage technologies, such as Carnot batteries (CB), to balance supply and demand. This study investigates the heat pump for CB charging starting at ambient temperature and ...
+18 November 2025
+MODELLING STRATEGY FOR EFFICIENCY OPTIMIZATION OF CARNOT BATTERIES WITH SENSIBLE STORAGES AND ZEOTROPIC MIXTURES
+
+    Alexandra Welpand Burak Atakan 
+
+Carnot Batteries (CB), consisting of a heat pump (HP) for charging and an organic Rankine cycle (ORC) for discharging, are often modelled with relatively simple approaches. However, accurate performance predictions require a design with detailed models ...
+
+
+
+
