@@ -26,3 +26,9 @@ La prueba de aislamiento está en `constancia/prueba_aislamiento.md`.
 3. Si falla un control de revisión, recalibrar las instrucciones antes de seguir.
 4. Para las revisiones más recientes de ebullición y de condensación, leer el texto completo y anotar el año de búsqueda declarado (o el año de publicación menos uno).
 5. Registrar los dos años de corte en `registro_decisiones.md` antes de cribar los estudios primarios.
+
+## Resultado (2026-12-23)
+
+- Lote R01: 62 revisiones SP3, 90 E1, 35 no revisiones, 5/5 controles acertados (`validacion_lote_R01.md`).
+- Años de corte aprobados: **ebullición 2020** (F2-5303) y **condensación 2021** (F2-5709), con la regla de la Enmienda 3. Lectura en `textos_completos/indice_corte.csv`.
+- Los PDF de `textos_completos/` no se versionan (derechos de autor).
