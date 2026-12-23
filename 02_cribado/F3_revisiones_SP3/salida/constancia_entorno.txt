@@ -1,0 +1,17 @@
+fecha_utc: 2026-12-23T19:03:11Z
+claude_code: 2.1.357 (Claude Code)
+--- archivos de la carpeta
+total 440
+drwxrwxr-x 2 jesus jesus   4096 dic 23 16:03 .
+drwxrwxr-x 3 jesus jesus   4096 dic 23 15:57 ..
+-rw-rw-r-- 1 jesus jesus     94 dic 23 16:03 constancia_entorno.txt
+-rwxr-xr-x 1 jesus jesus   1419 dic 23 15:57 ejecutar.sh
+-rw-rw-r-- 1 jesus jesus   4105 dic 23 15:57 instrucciones.md
+-rw-rw-r-- 1 jesus jesus    406 dic 23 15:57 permisos.json
+-rw-rw-r-- 1 jesus jesus 418123 dic 23 15:57 registros.md
+--- sha256
+2e423000f1051395cc8110c2285c6f8fe6a8a196b83dc281cf231ce8565e0bdc  instrucciones.md
+70eb1a69d4ddd2ba198813fa4b1952308bb117047a20cd65464fb01c2357becd  registros.md
+cd9c17df4e963c8e15940a10adcb1e53930a9fb45585b3945dd85b9dbfcfe3a2  permisos.json
+--- CLAUDE.md en la carpeta, sus padres y ~/.claude
+sin ~/.claude/CLAUDE.md
