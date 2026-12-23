@@ -59,7 +59,7 @@ PREAMBULO = r"""\documentclass[10pt,letterpaper]{article}
   \colorbox{fondo}{\parbox{\dimexpr\linewidth-2\fboxsep}{\sffamily\bfseries #1\hfill\mdseries\small #2}}\par
   {\large\bfseries #3}\par
   {\small\color{gris} #4}\par
-  {\small\textit{Palabras clave.} #5}\par
+  {\small\textit{Palabras clave (originales).} #5}\par
   {\small #6}\par}
 \begin{document}
 """
@@ -117,9 +117,16 @@ def kw(r):
     return tx("; ".join(lista) or "(sin palabras clave)")
 
 
+TRAD = {}
+
+
 def ficha(cod, r):
     res = r["resumen"].strip() or "(sin resumen)"
-    return f"\\ficha{{{cod}}}{{{r['id']}}}{{{tx(r['titulo'])}}}{{{meta(r)}}}{{{kw(r)}}}{{{tx(res)}}}\n"
+    tit, m = r["titulo"], meta(r)
+    if r["id"] in TRAD:
+        tit, res = TRAD[r["id"]]["t"], TRAD[r["id"]]["r"]
+        m = r"\textit{Título original.} " + tx(r["titulo"]) + r"\par " + m
+    return f"\\ficha{{{cod}}}{{{r['id']}}}{{{tx(tit)}}}{{{m}}}{{{kw(r)}}}{{{tx(res)}}}\n"
 
 
 RESP_AB = (r"\vspace{2pt}\textbf{Propuesta.} \textbf{%s} · %s\par"
@@ -131,6 +138,10 @@ RESP_C = (r"\vspace{4pt}\caja\ \textbf{la elijo} $\rightarrow$ código: \linea{2
 
 def main():
     por = {r["id"]: r for r in csv.DictReader(open(UNIF, encoding="utf-8"))}
+    ft = SAL / "traducciones_es.json"
+    if ft.exists():
+        import json
+        TRAD.update(json.load(open(ft, encoding="utf-8")))
     muestra = list(csv.DictReader(open(D / "muestra_no_elegibles.csv", encoding="utf-8")))
     t = [PREAMBULO,
          r"\begin{center}{\LARGE\sffamily\bfseries Respuestas conocidas}\\[2pt]{\large\sffamily Fichas para etiquetar · cribado F3}\\[2pt]"
@@ -140,6 +151,7 @@ def main():
          r"\item \textbf{Partes A y B} (15 fichas). Traen una respuesta propuesta. Marque \emph{confirmo} o \emph{corrijo}; si corrige, escriba su respuesta y su razón.",
          r"\item \textbf{Parte C} (30 fichas al azar). Recórralas en orden. Marque \emph{la elijo} solo en las \textbf{claramente no elegibles}, con su código y una razón breve. Deténgase al llegar a \textbf{10 elegidas}. Las que generen cualquier duda no se eligen.",
          r"\item Use solo la ficha. No abra los PDF.",
+         r"\item \textbf{Traducción.} Títulos y resúmenes traducidos al español por Claude (Anthropic), de forma literal, solo para esta ficha. Bajo cada título va el original en inglés. Las palabras clave quedan en el idioma original. Ante cualquier ambigüedad, coteje el resumen original en \texttt{fichas\_respuestas\_conocidas.md}.",
          r"\end{itemize}",
          ARBOL_TEX,
          r"\newpage\section*{Parte A · Claramente elegibles (conjunto de control)}", r"\begin{multicols}{2}"]
