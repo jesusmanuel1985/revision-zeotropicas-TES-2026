@@ -19,3 +19,6 @@
 
 # PDFs de artículos de terceros (derechos de autor). Se versionan solo los PDFs que genera el proyecto.
 01_busqueda/F0_exploratoria/revisiones_previas_pdf/*.pdf
+
+# PDFs de textos completos del cribado (derechos de autor)
+02_cribado/**/textos_completos/*.pdf
