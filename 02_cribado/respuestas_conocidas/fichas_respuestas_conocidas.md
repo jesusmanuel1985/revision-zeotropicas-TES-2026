@@ -49,7 +49,7 @@ Para reconocer el fluido: un compuesto solo es puro; dos o más con barra o frac
 
 **Propuesta.** SP1 · Batería de Carnot con mezclas zeotrópicas; almacenamiento conectado al ciclo con mezcla
 
-`[ ]` confirmo · `[ ]` corrijo → respuesta: ______ · razón: ______
+`[x]` confirmo · `[ ]` corrijo → respuesta: ______ · razón: ______
 
 ---
 
@@ -65,7 +65,7 @@ Para reconocer el fluido: un compuesto solo es puro; dos o más con barra o frac
 
 **Propuesta.** SP1 · Bomba de calor para agua caliente con mezcla zeotrópica y acumulador de PCM
 
-`[ ]` confirmo · `[ ]` corrijo → respuesta: ______ · razón: ______
+`[x]` confirmo · `[ ]` corrijo → respuesta: ______ · razón: ______
 
 ---
 
@@ -81,7 +81,7 @@ Para reconocer el fluido: un compuesto solo es puro; dos o más con barra o frac
 
 **Propuesta.** SP1 · Bomba de calor de alta temperatura transcrítica con mezcla zeotrópica y almacenamiento térmico
 
-`[ ]` confirmo · `[ ]` corrijo → respuesta: ______ · razón: ______
+`[x]` confirmo · `[ ]` corrijo → respuesta: ______ · razón: ______
 
 ---
 
@@ -97,7 +97,7 @@ Para reconocer el fluido: un compuesto solo es puro; dos o más con barra o frac
 
 **Propuesta.** SP1 · Batería de Carnot térmicamente integrada con mezclas zeotrópicas
 
-`[ ]` confirmo · `[ ]` corrijo → respuesta: ______ · razón: ______
+`[x]` confirmo · `[ ]` corrijo → respuesta: ______ · razón: ______
 
 ---
 
@@ -113,7 +113,7 @@ Para reconocer el fluido: un compuesto solo es puro; dos o más con barra o frac
 
 **Propuesta.** SP4 · ORC con mezcla zeotrópica y datos medidos en banco
 
-`[ ]` confirmo · `[ ]` corrijo → respuesta: ______ · razón: ______
+`[x]` confirmo · `[ ]` corrijo → respuesta: ______ · razón: ______
 
 ---
 
@@ -129,7 +129,7 @@ Para reconocer el fluido: un compuesto solo es puro; dos o más con barra o frac
 
 **Propuesta.** SP4 · Bomba de calor de secado con mezcla zeotrópica, ensayo experimental
 
-`[ ]` confirmo · `[ ]` corrijo → respuesta: ______ · razón: ______
+`[x]` confirmo · `[ ]` corrijo → respuesta: ______ · razón: ______
 
 ---
 
@@ -145,7 +145,7 @@ Para reconocer el fluido: un compuesto solo es puro; dos o más con barra o frac
 
 **Propuesta.** SP4 · Bomba de calor con mezclas de alto deslizamiento, comparación experimental
 
-`[ ]` confirmo · `[ ]` corrijo → respuesta: ______ · razón: ______
+`[x]` confirmo · `[ ]` corrijo → respuesta: ______ · razón: ______
 
 ---
 
@@ -161,7 +161,7 @@ Para reconocer el fluido: un compuesto solo es puro; dos o más con barra o frac
 
 **Propuesta.** SP3 · Ebullición en flujo de R290/R601a medida en minicanal, 2025 (posterior al corte de ebullición, 2020)
 
-`[ ]` confirmo · `[ ]` corrijo → respuesta: ______ · razón: ______
+`[x]` confirmo · `[ ]` corrijo → respuesta: ______ · razón: ______
 
 ---
 
@@ -177,7 +177,7 @@ Para reconocer el fluido: un compuesto solo es puro; dos o más con barra o frac
 
 **Propuesta.** SP3 · Ebullición en flujo y caída de presión de R455A en minicanales, 2025
 
-`[ ]` confirmo · `[ ]` corrijo → respuesta: ______ · razón: ______
+`[x]` confirmo · `[ ]` corrijo → respuesta: ______ · razón: ______
 
 ---
 
@@ -193,7 +193,7 @@ Para reconocer el fluido: un compuesto solo es puro; dos o más con barra o frac
 
 **Propuesta.** SP3 · Condensación de R487A medida en tubo microaletado, 2026 (posterior al corte de condensación, 2021)
 
-`[ ]` confirmo · `[ ]` corrijo → respuesta: ______ · razón: ______
+`[x]` confirmo · `[ ]` corrijo → respuesta: ______ · razón: ______
 
 ---
 
@@ -213,7 +213,7 @@ Ya se usaron para ajustar los criterios, así que su resultado será optimista; 
 
 **Piloto.** Q08 · **Propuesta.** SP1 · Almacenamiento con bomba de calor y ORC reversible; el resumen no nombra el fluido, así que sigue a la pregunta 4 y se incluye
 
-`[ ]` confirmo · `[ ]` corrijo → respuesta: ______ · razón: ______
+`[x]` confirmo · `[ ]` corrijo → respuesta: ______ · razón: ______
 
 ---
 
@@ -229,7 +229,7 @@ Ya se usaron para ajustar los criterios, así que su resultado será optimista; 
 
 **Piloto.** P05 · **Propuesta.** SP4 · Bomba de calor de alta temperatura con BY-5, nombre comercial no identificable; datos medidos; regla de duda
 
-`[ ]` confirmo · `[ ]` corrijo → respuesta: ______ · razón: ______
+`[ ]` confirmo · `[x]` corrijo → respuesta: E2 · razón: Al ser una mezcla casi azeotrópica se va a comportar como un fluido puro
 
 ---
 
@@ -245,7 +245,7 @@ Ya se usaron para ajustar los criterios, así que su resultado será optimista; 
 
 **Piloto.** Q01 · **Propuesta.** E1 · Revisión de ORC con mezclas zeotrópicas; no trata transferencia de calor de mezclas como tema ni el cruce con almacenamiento
 
-`[ ]` confirmo · `[ ]` corrijo → respuesta: ______ · razón: ______
+`[x]` confirmo · `[ ]` corrijo → respuesta: ______ · razón: ______
 
 ---
 
@@ -261,7 +261,7 @@ Ya se usaron para ajustar los criterios, así que su resultado será optimista; 
 
 **Piloto.** Q07 · **Propuesta.** E6 · Mezclas de hidrocarburos en un refrigerador doméstico; refrigeración sin función de calefacción
 
-`[ ]` confirmo · `[ ]` corrijo → respuesta: ______ · razón: ______
+`[x]` confirmo · `[ ]` corrijo → respuesta: ______ · razón: ______
 
 ---
 
@@ -277,7 +277,7 @@ Ya se usaron para ajustar los criterios, así que su resultado será optimista; 
 
 **Piloto.** P09 · **Propuesta.** E7 · Condensación de R1234yf/R32 medida, publicada en 2021; no es posterior al corte de condensación (2021)
 
-`[ ]` confirmo · `[ ]` corrijo → respuesta: ______ · razón: ______
+`[ ]` confirmo · `[x]` corrijo → respuesta: SP3 · razón: Considero que al estar sobre el borde del año escogido debería incluirse, además el resumen parce indicar que tiene varias cosas en común
 
 ---
 
@@ -295,7 +295,7 @@ Ya se usaron para ajustar los criterios, así que su resultado será optimista; 
 
 **Resumen.** The organic Rankine cycle coupled vapor compression refrigeration system is an attractive refrigeration technology that converts low-grade thermal energy into cooling capacity to improve waste heat utilization efficiency. Due to the inevitable change in ambient temperature and cooling demand, the dynamic characteristics of the combined system are worth studying. In this paper, a small experimental apparatus with a common condenser is designed and developed. The dynamic characteristic experiments under different disturbances are carried out to understand the response characteristics of operating parameters and the variation of system performance. The results show that the maximum response time of the system under different disturbances ranges from 493 s to 694 s. The impact of throttle opening on the response characteristics of refrigeration subsystem parameters is significantly higher than that of the organic Rankine cycle. The mass flow rate of organic Rankine cycle has the fastest response to pump frequency, while the compressor inlet temperature changes rapidly with the cooling water temperature. Under a step cooling water temperature, it is important to control the compressor inlet temperature to avoid liquid droplets in its inlet. In addition, the mass flow rate of organic Rankine cycle should be controlled reasonably to achieve the maximum coefficient of system performance. The cooling capacity of the system is mainly affected by the cooling water temperature and the throttle valve opening. During the experiment, the maximum cooling capacity and performance coefficient of the system are 3.75 kW and 0.275, respectively. This work can provide guidance for the design of the control strategy of the combined system. © 2024 Elsevier Ltd
 
-`[ ]` la elijo → código: ______ · razón: ______
+`[x]` la elijo → código: E6 · razón: Ciclo de refrigeración sin almacenamiento
 
 ---
 
@@ -309,7 +309,7 @@ Ya se usaron para ajustar los criterios, así que su resultado será optimista; 
 
 **Resumen.** We study the modulation instability in a three-component Bose-Einstein condensate and the impact of higher-order interactions brought on by shape-dependent confinement. Using the modified Gross-Pitaevskii equation that accounts for the higher-order residual nonlinearity and the linear stability method, we analyze the dispersion relations and the gain spectrum for instability. In particular, we investigate the role of higher-order interactions over the MI in miscible and immiscible condensates. The observed MI spectrum shows a new regime for soliton generation in a ternary mixture of Bose-Einstein condensates. Our results show that the residual nonlinearity can effectively control the MI gain profile in both miscible and immiscible condensates. This allows one manipulate the MI in a ternary mixture of Bose-Einstein condensates to control the dynamics. © 2023 IOP Publishing Ltd.
 
-`[ ]` la elijo → código: ______ · razón: ______
+`[x]` la elijo → código: E2 · razón: No es de mezclas zeotrópicas
 
 ---
 
@@ -323,7 +323,7 @@ Ya se usaron para ajustar los criterios, así que su resultado será optimista; 
 
 **Resumen.** Carbon capture by cryogenic treatment is one of the emerging methods in curbing carbon dioxide (CO2) emissions, because it not only offers energy-saving, but also environmental benefits due to the absence of chemicals as used by other methods. However, the cryogenic system used for CO2 capture demands a high-effectiveness heat exchanger. In this case, a plate-fin heat exchanger (PFHE) is used. In this study, PFHE is analyzed for decreasing the temperature of CO2 and N2 mixture with cold N2 gas. The study consists of three parts that are (i) a comparative study of Aspen EDR with heat exchanger parameter evaluation correlations such as Joshi & Webb, Manglik & Bergles, and Maiti & Sarangi, and (ii) validation of Aspen EDR software with experimental results which is available from open literature. Hence, validation of heat exchanger design is indirectly done with experimental results. (iii) Besides this, the research is aimed at studying the influence of the gas mixture inlet temperature, the concentration of CO2, pressure drop, and the mass flow rate on PFHE's effectiveness. The study results are analyzed and presented in this research article. © 2022 John Wiley & Sons Ltd.
 
-`[ ]` la elijo → código: ______ · razón: ______
+`[x]` la elijo → código: E2 · razón: No es mezcla zeotrópica
 
 ---
 
@@ -337,7 +337,7 @@ Ya se usaron para ajustar los criterios, así que su resultado será optimista; 
 
 **Resumen.** To solve the problem of poor heat transfer effect in the subcooled region of integrated condenser, a combined condenser for instant heat pump water heater (IHPWH) was proposed and designed based on the condenser design model, aiming at obtaining an optimal design method of condenser. The off-design performances of heat pump water heater (HPWH) with a combined condenser (HPWHCC) and HPWH with an integrated condenser (HPWHIC) were investigated and compared based on the Mopt IHPWH test unit, aiming at verifying the feasibility of using a combined condenser replacement of an integrated condenser in the IHPWH. The results show that the heat transfer area of combined condenser is only 83.33 % of that of integrated condenser. Compared with the HPWHIC, the HPWHCC achieves basically equivalent COP and heating capacities and slightly higher discharge temperatures under variable heat sink outlet temperature (HSOT) condition and variable heat sink inlet temperature (HSIT) condition. Therefore, the combined condenser has the obvious potential to replace the integrated condenser in the IHPWH. The HSOT has a remarkable influence on the COP of HPWHIC and HPWHCC but a small influence on their heat capacities, while the HSIT has a small influence on their COP and heat capacities.
 
-`[ ]` la elijo → código: ______ · razón: ______
+`[x]` la elijo → código: E2 · razón: Fluidos puros
 
 ---
 
@@ -351,7 +351,7 @@ Ya se usaron para ajustar los criterios, así que su resultado será optimista; 
 
 **Resumen.** The distribution and abundance of phytoplankton communities off east Antarctica were surveyed using CHEMTAX analysis of HPLC pigment profiles, supplemented by microscopy. Eight north-south transects were surveyed between 80°E and 150°E, from approximately 63°S to the sea-ice, during Jan.-Mar. 1996. Spatial resolution of 1-16 km along the shelf break allowed fine-scale resolution of features associated with the ice edge and the Antarctic Slope Front. The maximum concentration of chlorophyll a (Chl a) was 3.4 μg l-1, although most transects had maxima ≤ 1.0 μg l-1. Five 'low chlorophyll' transects had average integrated abundances of chl a < 38 mg m-2, while three 'high chlorophyll' transects had average abundances > 52 mg m-2. CHEMTAX software was used to estimate the contribution of the different algal classes to total chl a. Eight algal categories were operationally defined by their pigment content: Diatoms, Dinoflagellates, Cryptophytes, Prasinophytes, Chlorophytes, Cyanobacteria, and two categories of haptophytes: Hapto3s (typified by coccolithophorids) and Hapto4s (including Phaeocystis antarctica plus Parmales and other chrysophytes). Regions with melting pack ice typically had an algal bloom that was variable in composition and usually fairly uniform above a deep pycnocline. Significant quantities of detrital matter sank from beneath the melting ice. At each ice edge, there was a local minimum in surface Chl a concentration associated with krill and, in one case, salps. Most algal categories had concentration minima there, but Cryptophytes and often Dinoflagellates and Cyanobacteria had local maxima, perhaps due to selective grazing. North of the ice edge, strong subsurface Chl a maxima were the norm, with concentrations on average 170% of surface values (495% max.) Chlorophyll concentrations were lower in the eastern half of the survey area than the west, although the composition of communities was similar. The composition, concentration and vertical distribution of algal stocks appeared related to the degree of thermal stratification of the mixed layer. Stratified waters had the highest concentrations of Chl a and were associated with high concentrations of Diatoms, whereas well-mixed regions were associated with Hapto4s. Maximum concentrations of most algal groups were principally found on the seasonal pycnocline. However, in stations with well-mixed surface waters, a community dominated by Prasinophytes and Hapto4s was consistently found in the T(min) layer whereas other algal groups were found on the pycnocline. Subduction of communities from the T(min) layer was apparent at the Antarctic Slope Front. Significant local grazing effects were noted, and it is likely that regional differences in dominant zooplankton may be related to differences in algal stocks. (C) 2000 Elsevier Science Ltd.
 
-`[ ]` la elijo → código: ______ · razón: ______
+`[x]` la elijo → código: E2 · razón: totalmente fuera del tema
 
 ---
 
@@ -365,7 +365,7 @@ Ya se usaron para ajustar los criterios, así que su resultado será optimista; 
 
 **Resumen.** This paper presents a numerical and experimental study of a heating system that consists of hot air generator driven by biomass pellet burner to drive the NH3-water absorption heat pump made by Robur. The aim of this work is to fully test the system of hot air generator for thermal potential, by developing a thermal field, while driving the absorption heat pump of medium capacities for residential purposes, and to make model of predicting the efficiencies of heating comparing to conveyed heat in desorber of absorption heat pump. Numerical simulations of the hot air generator were performed in the commercial software ANSYS FLUENT and CFX. The experimental part was carried out in the laboratory of the Faculty of Mechanical Engineering in Niš, where the temperature and velocity measurements were obtained and compared to numerical results. Results were obtained for mass air-flow through the hot air generator and desorber of 0.17 and 0.2552 kg/s, pellet burner power of 15 kW, 18 kW, 21 kW, 24 kW, 27 kW, and 30 kW, with air inlet temperature in desorber of around 89-140 °C. The heating efficiency of the absorption heat pump goes from 1.01 to 1.37. The heat loss over the surfaces of hot air generator goes from 0.6-0.9 kW depending on ambient air and surface temperatures. The system has the potential to be applied in low temperature heating and the spare heat from combustion products and residual hot air can be used for different purposes. © 2023 Society of Thermal Engineers of Serbia
 
-`[ ]` la elijo → código: ______ · razón: ______
+`[x]` la elijo → código: E2 · razón: No es de mezclas zeotrópicas
 
 ---
 
@@ -393,7 +393,7 @@ Ya se usaron para ajustar los criterios, así que su resultado será optimista; 
 
 **Resumen.** The urgent need to reduce CO2 emissions has prompted increased interest in carbon capture technologies, particularly for applications in energy-intensive industries using fossil fuels. This study explores the performance of potassium carbonate (K2CO3)-doped lithium orthosilicate (Li4SiO4) sorbents for high-temperature CO2 capture in a fixed bed reactor to simulate a real adsorption process. Li4SiO4 sorbents were produced through a solid-state synthesis, and different amounts of K2CO3 were added as alkali promoter. Cylindrical pellets were fabricated via mechanical compression and tested for CO2 capture in a lab-scale packed bed system at low CO2 concentration. The effect of the adsorption temperature, the gas flow velocity, and the CO2 concentration on the pellets adsorption and regeneration capacities was investigated. The breakthrough profiles evidenced that pellets containing 30 wt% of K2CO3 achieved the highest CO2 adsorption capacity of 205.5 mg/g sorbent and a breakthrough time of approximately 80 min at 515 °C with 4 vol% CO2 concentration thanks to the formation of a molten carbonate mixture that greatly enhanced CO2 diffusivity. Long-term stability tests in the fixed bed reactor demonstrated that the pellets maintained a CO2 removal efficiency above 96 % for over 20 consecutive adsorption/desorption cycles. Additionally, a recycling method was developed, restoring macro-porosity in spent cycled pellets, which led to improved adsorption capacity (244.8 mg CO2/g sorbent) and breakthrough time (up to 120 min). These findings highlight the feasibility of using K2CO3-doped Li4SiO4 pellets in fixed bed applications for high-temperature CO2 capture, indicating their potential for scalable implementation in industrial settings. © 2025 Elsevier Ltd
 
-`[ ]` la elijo → código: ______ · razón: ______
+`[x]` la elijo → código: E2 · razón: totalmente fuera del tema
 
 ---
 
@@ -407,7 +407,7 @@ Ya se usaron para ajustar los criterios, así que su resultado será optimista; 
 
 **Resumen.** Theory1From a similar paper reprinted with permission from S. Licht, J. Phys. Chem., B 107 (2003) 4253. Copyright 2003 American Chemical Society. and experiment2From a similar paper reprinted with permission from S. Licht, Halperin, L. Kalina, M. Halperin, N. Chem. Commun. 2003, 3006 - Reproduced by permission of The Royal Society of Chemistry. are derived for highly efficient photothermal electrochemical solar water splitting to provide clean, renewable sources of hydrogen fuel. The theory derives semiconductor band-gap-restricted, thermal enhanced, solar water splitting efficiencies, combining photodriven charge transfer, with excess sub-band-gap insolation to lower the water potential. Fundamental water thermodynamics and solar photosensitizer constraints determine solar to hydrogen fuel conversion efficiencies in the 50% range over a wide range of insolation, temperature, pressure and photosensitizer band-gap conditions. Experimentally, a novel physical chemical process within molten NaOH is demonstrated, in which an external single, small band-gap photosentizer, such as Si, can drive the energetics of water cleavage. This is accomplished by tuning (decreasing) the water splitting electrochemical potential, EH2O, rather than tuning the photosensitizer band gap; this diminished potential is due to (i) thermodynamic temperature induced decrease of EH2O with increasing temperature, and (ii) partial recombination of the cleavage products. © 2004 International Association for Hydrogen Energy. Published by Elsevier Ltd. All rights reserved.
 
-`[ ]` la elijo → código: ______ · razón: ______
+`[x]` la elijo → código: E2 · razón: fuera del tema totalmente
 
 ---
 
@@ -421,7 +421,7 @@ Ya se usaron para ajustar los criterios, así que su resultado será optimista; 
 
 **Resumen.** The solubility of urea in supercritical CO2 and CO2 + ethanol was measured over the pressure and temperature ranges 100-300 bar and 313-373 K, respectively, and ethanol concentrations of 0-25 mass% (urea free basis). The solubility in CO2 was measured by a once-through packed bed gravimetric method at a laboratory and pilot scale. The solubility in CO2 + ethanol was measured using two different methods: antisolvent precipitation and a gravimetric packed bed method. The solubility of urea in pure CO2 is very low, ranging from 1.1 × 10-6 mol fraction at 100 bar, 333 K to 3.1 × 10-5 at 300 bar, 353 K. The solubility increases exponentially with a linear increase in ethanol content. The highest solubility measured was ∼1 × 10-2 mol fraction at 333 K, 150 bar and 26% ethanol. At high ethanol contents, the solubility was almost independent of pressure at a fixed temperature. The solubility was correlated by the Peng-Robinson equation of state with standard mixing rules for the repulsive and attractive parameters; and mixing rules that incorporated the formation of a complex between urea and ethanol. The solubility of urea in ethanol, and ethanol in CO2 was also modelled to obtain interaction parameters for the model. It was not possible to find pairs of interaction parameters that modelled both the solubility in pure CO2, and CO 2 + ethanol using the standard Peng-Robinson mixing rules. However, the solubility of urea in pure CO2, and CO2 + ethanol, was well modelled using the Peng-Robinson EOS that incorporated complex formation between urea and ethanol. Assuming an ethanol/urea complex stoichiometry of 2:1 gave a good fit between model predictions and experimental results. © 2005 Elsevier B.V. All rights reserved.
 
-`[ ]` la elijo → código: ______ · razón: ______
+`[x]` la elijo → código: E2 · razón: Totalmente fuera del tema
 
 ---
 
@@ -449,7 +449,7 @@ Ya se usaron para ajustar los criterios, así que su resultado será optimista; 
 
 **Resumen.** Based on the assumption that a liquid jet has momentum conservation when flowing through the end effect area of a rotating packed bed, the Navier-Stokes equation was established and simplified in order to calculate the length of the end effect area for different liquid jet velocities and rotor speeds. The calculations showed that the length of the end effect area was directly proportional to the liquid jet velocity and inversely proportional to the rotor speed. Ink marks experiments were carried out for different packing thicknesses in order to observe the capture of the liquid. Comparison of the experimental length of the end effect area with the calculation results showed a maximum deviation of 10%. A gas mixture of CO2 (10%)+N2 (90%) and an aqueous solution of NaOH were employed in the experiments. Plots of rate of decarburization as a function of packing layer number were obtained. The experimental results showed that the rate of decarburization gradually reached a constant value once the thickness of the packing was larger than the length of the end effect area.
 
-`[ ]` la elijo → código: ______ · razón: ______
+`[x]` la elijo → código: E2 · razón: fuera del tema totalmente
 
 ---
 

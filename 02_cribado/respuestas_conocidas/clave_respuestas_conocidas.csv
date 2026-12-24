@@ -1,0 +1,26 @@
+codigo_ficha,id,grupo,decision_esperada,etiqueta_esperada,criterio_comparacion,razon,origen
+A01,F2-7550,elegible,incluir,SP1,decision_y_subpregunta,Batería de Carnot con mezclas zeotrópicas; almacenamiento conectado al ciclo con mezcla,propuesta confirmada por el investigador
+A02,F2-7018,elegible,incluir,SP1,decision_y_subpregunta,Bomba de calor para agua caliente con mezcla zeotrópica y acumulador de PCM,propuesta confirmada por el investigador
+A03,F2-8049,elegible,incluir,SP1,decision_y_subpregunta,Bomba de calor de alta temperatura transcrítica con mezcla zeotrópica y almacenamiento térmico,propuesta confirmada por el investigador
+A04,F2-6839,elegible,incluir,SP1,decision_y_subpregunta,Batería de Carnot térmicamente integrada con mezclas zeotrópicas,propuesta confirmada por el investigador
+A05,F2-6177,elegible,incluir,SP4,decision_y_subpregunta,ORC con mezcla zeotrópica y datos medidos en banco,propuesta confirmada por el investigador
+A06,F2-6653,elegible,incluir,SP4,decision_y_subpregunta,"Bomba de calor de secado con mezcla zeotrópica, ensayo experimental",propuesta confirmada por el investigador
+A07,F2-6673,elegible,incluir,SP4,decision_y_subpregunta,"Bomba de calor con mezclas de alto deslizamiento, comparación experimental",propuesta confirmada por el investigador
+A08,F2-7187,elegible,incluir,SP3,decision_y_subpregunta,"Ebullición en flujo de R290/R601a medida en minicanal, 2025 (posterior al corte de ebullición, 2020)",propuesta confirmada por el investigador
+A09,F2-7210,elegible,incluir,SP3,decision_y_subpregunta,"Ebullición en flujo y caída de presión de R455A en minicanales, 2025",propuesta confirmada por el investigador
+A10,F2-7727,elegible,incluir,SP3,decision_y_subpregunta,"Condensación de R487A medida en tubo microaletado, 2026 (posterior al corte de condensación, 2021)",propuesta confirmada por el investigador
+B01,F2-4540,frontera (Q08),incluir,SP1,decision_y_codigo,"Almacenamiento con bomba de calor y ORC reversible; el resumen no nombra el fluido, así que sigue a la pregunta 4 y se incluye",propuesta confirmada por el investigador
+B02,F2-3965,frontera (P05),incluir,SP4,decision_y_codigo,"Bomba de calor de alta temperatura con BY-5, nombre comercial no identificable; datos medidos; regla de duda",el investigador propuso E2 (casi azeotrópica se comporta como pura); se mantiene SP4 porque el protocolo evalúa las mezclas casi azeotrópicas con E3 solo a texto completo; aceptado por el investigador
+B03,F2-4110,frontera (Q01),excluir,E1,decision_y_codigo,Revisión de ORC con mezclas zeotrópicas; no trata transferencia de calor de mezclas como tema ni el cruce con almacenamiento,propuesta confirmada por el investigador
+B04,F2-1925,frontera (Q07),excluir,E6,decision_y_codigo,Mezclas de hidrocarburos en un refrigerador doméstico; refrigeración sin función de calefacción,propuesta confirmada por el investigador
+B05,F2-5355,frontera (P09),excluir,E7,decision_y_codigo,"Condensación de R1234yf/R32 medida, publicada en 2021; no es posterior al corte de condensación (2021)","el investigador propuso SP3 (en el borde del año de corte); se mantiene E7 por el corte aprobado y porque F2-5709, que fija el corte, cita este estudio (ref. 21); aceptado por el investigador"
+C02,F2-6129,no_elegible,excluir,E2,solo_decision,No es de mezclas zeotrópicas,elegido por el investigador
+C03,F2-5933,no_elegible,excluir,E2,solo_decision,No es mezcla zeotrópica,elegido por el investigador
+C05,F2-1391,no_elegible,excluir,E2,solo_decision,totalmente fuera del tema,elegido por el investigador
+C06,F2-6162,no_elegible,excluir,E2,solo_decision,No es de mezclas zeotrópicas,elegido por el investigador
+C08,F2-7238,no_elegible,excluir,E2,solo_decision,totalmente fuera del tema,elegido por el investigador
+C09,F2-1980,no_elegible,excluir,E2,solo_decision,fuera del tema totalmente,elegido por el investigador
+C10,F2-1961,no_elegible,excluir,E2,solo_decision,Totalmente fuera del tema,elegido por el investigador
+C12,F2-3054,no_elegible,excluir,E2,solo_decision,fuera del tema totalmente,elegido por el investigador
+C13,F2-8102,no_elegible,excluir,,solo_decision,elegido como reemplazo; fuera del tema (carbono duro para baterías de sodio),reemplazo elegido por el investigador tras sacar C01 y C04
+C21,F2-4987,no_elegible,excluir,,solo_decision,elegido como reemplazo; fuera del tema (automatización de lácteos),reemplazo elegido por el investigador tras sacar C01 y C04
