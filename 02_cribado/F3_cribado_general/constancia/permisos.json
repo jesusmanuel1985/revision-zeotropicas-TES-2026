@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "defaultMode": "dontAsk",
+    "allow": [
+      "Read(./registros.md)",
+      "Read(./instrucciones.md)",
+      "Edit(./decisiones.csv)"
+    ],
+    "deny": [
+      "Read(//home/jesus/Nubes/**)",
+      "Read(//home/jesus/repos/**)",
+      "Read(~/.claude/**)",
+      "Read(./permisos.json)",
+      "Read(./ejecutar.sh)",
+      "Bash",
+      "WebFetch",
+      "WebSearch"
+    ]
+  }
+}
