@@ -60,7 +60,7 @@ Cuentan los estudios cuyo objeto principal es el coeficiente, la caída de presi
 - Si es anterior a esos años: `excluir`, etiqueta `E7`. Si estudia ambos fenómenos, basta que uno cumpla su año para incluir.
 - La caída de presión sigue el año del fenómeno de cambio de fase que estudia.
 - Use el año de la ficha.
-- Una mezcla de un fluido con aceite lubricante no es mezcla zeotrópica: cuenta como fluido puro y termina en `E2` (vea la pregunta 3).
+- El aceite lubricante no cuenta para decidir si hay mezcla: se juzga solo el refrigerante (vea "Cómo reconocer el fluido y la mezcla").
 - La transferencia de calor supercrítica (sin ebullición ni condensación), aunque sea de una mezcla, no es un estudio de este tipo: `excluir`, etiqueta `E4`.
 - Si no es un estudio así, pase a la 3.
 
@@ -92,7 +92,7 @@ Si el título y el resumen no están en inglés y no permiten aplicar el árbol:
 - Un nombre comercial no identificable (BY-5, HG-1) cuenta como posible mezcla: siga el árbol con regla de duda.
 - El amoníaco con agua en ciclos de potencia (Kalina, ZeoPTES) es mezcla zeotrópica de trabajo.
 - Los híbridos de compresión y resorción cuentan si la mezcla pasa por un compresor mecánico.
-- Un fluido con aceite lubricante (por ejemplo, R134a con aceite, R410A con aceite, mezcla refrigerante-aceite) se trata como fluido puro: `excluir`, etiqueta `E2`, en cualquier pregunta del árbol.
+- El aceite lubricante no cuenta para decidir si hay mezcla: se juzga solo el refrigerante, en cualquier pregunta del árbol. Un refrigerante puro con aceite (por ejemplo, R134a, R32 o R290 con aceite) es fluido puro: `excluir`, etiqueta `E2`. Una mezcla zeotrópica con aceite (por ejemplo, R407C, R454C o R290/R600a con aceite) sigue el árbol como mezcla zeotrópica.
 - Una mezcla de gases que no cambia de fase en el ciclo (por ejemplo, helio con xenón en un ciclo Brayton) no es mezcla zeotrópica: `excluir`, etiqueta `E2`.
 
 ## Asignación múltiple

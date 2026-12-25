@@ -27,14 +27,14 @@ La primera corrida de G01 (2026-12-24, instrucciones v1) pasó la validación, p
 
 | Caso | Decisión |
 |---|---|
-| Fluido con aceite lubricante | Fluido puro, E2 |
+| Fluido con aceite lubricante | Se juzga solo el refrigerante: puro con aceite es E2, mezcla zeotrópica con aceite sigue el árbol (v3) |
 | Mezcla de gases sin cambio de fase (Brayton) | E2 |
 | Estudio solo de materiales de almacenamiento (PCM, sales) sin ciclo | E4 |
 | Transferencia de calor supercrítica de mezclas | E4 |
 | Volumen de actas (Conference review) | E1 |
 | Refrigeración o aire acondicionado sin calefacción, medido o simulado | E6 |
 
-G01 se corrió de nuevo con la v2. La corrida v1 queda en `calibracion_G01_v1/` con sus instrucciones.
+G01 se corrió de nuevo con la v2. La v2 trataba todo fluido con aceite como puro, lo que excluía mezclas zeotrópicas cuyo resumen menciona el aceite. Se corrigió en la v3 y G01 se corrió por tercera vez. Las corridas v1 y v2 quedan en `calibracion_G01_v1/` y `calibracion_G01_v2/` con sus instrucciones.
 
 ## Pasos
 
