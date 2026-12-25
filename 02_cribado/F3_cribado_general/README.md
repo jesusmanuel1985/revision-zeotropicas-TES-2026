@@ -21,6 +21,21 @@ Los primarios de SP3 publicados hasta 2020 quedan fuera por el año de corte de 
 
 `~/cribado_aislado_zeotropicas_TES/Gnn/`, una por lote, con las mismas opciones que R01 (`--safe-mode --restricted`, permisos que niegan el repositorio y `~/.claude`). Instrucciones efectivas, permisos y órdenes en `constancia/`.
 
+## Calibración con G01
+
+La primera corrida de G01 (2026-12-24, instrucciones v1) pasó la validación, pero la sesión declaró seis criterios propios donde las instrucciones dejaban margen. El investigador los resolvió y se agregaron a las instrucciones v2 de los 21 lotes.
+
+| Caso | Decisión |
+|---|---|
+| Fluido con aceite lubricante | Fluido puro, E2 |
+| Mezcla de gases sin cambio de fase (Brayton) | E2 |
+| Estudio solo de materiales de almacenamiento (PCM, sales) sin ciclo | E4 |
+| Transferencia de calor supercrítica de mezclas | E4 |
+| Volumen de actas (Conference review) | E1 |
+| Refrigeración o aire acondicionado sin calefacción, medido o simulado | E6 |
+
+G01 se corrió de nuevo con la v2. La corrida v1 queda en `calibracion_G01_v1/` con sus instrucciones.
+
 ## Pasos
 
 1. Correr G01 solo: `bash ~/cribado_aislado_zeotropicas_TES/ejecutar_lotes.sh G01 G01`.
