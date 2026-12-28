@@ -49,7 +49,7 @@ def main():
     por_lote = {}
     for c in clave:
         por_lote.setdefault(c["lote_gemini"], []).append(c)
-    problemas, filas, hechos = [], {}, []
+    problemas, filas, hechos, elididas = [], {}, [], []
     for lote, regs in sorted(por_lote.items()):
         p = SAL / "respuestas" / f"{lote}.csv"
         txt = p.read_text(encoding="utf-8").strip() if p.exists() else ""
@@ -78,14 +78,21 @@ def main():
             d, e = r.get("decision", "").strip(), r.get("etiqueta", "").strip()
             if d not in ETIQ or e not in ETIQ[d]:
                 problemas.append((lote, i, f"decisión o etiqueta inválida: {d} {e}"))
-            if norm(r.get("cita", "")) not in textos.get(i, ""):
+            trozos = [t for t in re.split(r"\.\.\.|\u2026", r.get("cita", "")) if norm(t).strip(" .;,")]
+            malos = [t for t in trozos if norm(t).strip(" .;,") not in textos.get(i, "")]
+            if malos or not trozos:
                 problemas.append((lote, i, "cita no textual"))
+            elif len(trozos) > 1:
+                elididas.append((lote, i))
             filas[i] = r
 
     out = ["# Comparación de Gemini con Claude en la muestra de 200", ""]
     out.append(f"Lotes con respuesta: {', '.join(hechos) or 'ninguno'} ({len(filas)} registros comparables).")
     out += ["", "## Problemas de formato y citas", ""]
     out += [f"- {l} {i}: {m}" for l, i, m in problemas] or ["Ninguno."]
+    if elididas:
+        out.append("")
+        out.append(f"Citas con fragmentos textuales unidos por puntos suspensivos (válidas, cada fragmento verificado): {len(elididas)} ({', '.join(i for _, i in elididas)}).")
     comp = [c for c in clave if c["id"] in filas]
     dec = [(c["decision_claude"], filas[c["id"]]["decision"].strip()) for c in comp]
     sub = [(c["etiqueta_claude"], filas[c["id"]]["etiqueta"].strip()) for c in comp
