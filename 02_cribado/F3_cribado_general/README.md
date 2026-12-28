@@ -42,3 +42,7 @@ G01 se corrió de nuevo con la v2. La v2 trataba todo fluido con aceite como pur
 2. Validar: `python3 -I herramientas/revisar_lotes_cribado.py`. Revisa formato, citas, respuestas conocidas y la alarma de recalibración (dos o más elegibles fallados en un lote).
 3. Si G01 está bien, correr el resto: `bash ~/cribado_aislado_zeotropicas_TES/ejecutar_lotes.sh G02 G21`, y validar.
 4. Después: estabilidad (50 registros re-corridos en otra fecha), muestra de 200 para el segundo modelo y muestra A de 40 registros para el investigador.
+
+## Estabilidad
+
+El 2026-12-28 se re-corrieron 50 registros al azar (semilla 20261228) con las instrucciones v3, en la carpeta aislada `S01_estabilidad` (`herramientas/preparar_estabilidad.py`). La concordancia de decisión fue 49/50 (98 %), sobre el mínimo de 95 % del protocolo. Muestra, salida y comparación en `estabilidad/`.
