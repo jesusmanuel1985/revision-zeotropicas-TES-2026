@@ -1,3 +1,5 @@
 lote_gemini,id,decision_claude,etiqueta_claude,decision_gemini,etiqueta_gemini,cita_gemini,nota_gemini,adjudicacion,razon
 M01,F2-3539,incluir,SP4,excluir,E4,This article presents the facility established to study the thermodynamic cycles using CO2 based mixtures. ... First results are planned for mid 2015.,,,
 M01,F2-5771,incluir,SP4,excluir,E4,it allows to predict the performance of the heat pump when considering different refrigerants as the low-GWP alternatives R454B and R452B. The model shows,,,
+M02,F2-1996,incluir,SP3,excluir,E1,"Assembling reviews of the scattered literature on the subject and reflecting two decades of research by the authors, Vapor Compression Heat Pumps with Refrigerant Mixtures prepares you to design and implement systems",,,
+M02,F2-8076,excluir,E6,incluir,SP1,"This study develops an integrated, model-based engineering design for an on-shore seawater-based ice-slurry production, storage, and distribution system",,,
